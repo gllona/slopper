@@ -1,0 +1,142 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {},
+  "elements": [
+    {
+      "id": "mathematician",
+      "component": "human",
+      "at": {
+        "x": 0.17,
+        "y": 0.78
+      },
+      "scale": 0.68,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "kind": "adult",
+        "holds": "book",
+        "color": "body"
+      }
+    },
+    {
+      "id": "padlock",
+      "component": "raw",
+      "at": {
+        "x": 0.32,
+        "y": 0.4
+      },
+      "scale": 1,
+      "props": {
+        "width": 240,
+        "height": 300
+      },
+      "svg": "<g><path class=\"r-line\" d=\"M65,150 L65,88 A55,55 0 0 1 108,36\"/><path class=\"r-line\" d=\"M175,150 L175,88 A55,55 0 0 0 132,36\"/><rect class=\"r-accent\" x=\"18\" y=\"150\" width=\"92\" height=\"118\" rx=\"14\"/><rect class=\"r-accent\" x=\"130\" y=\"150\" width=\"92\" height=\"118\" rx=\"14\"/><path class=\"r-line\" d=\"M120,150 L108,180 L128,205 L104,232 L122,258 L112,268\"/></g>"
+    },
+    {
+      "id": "escapee",
+      "component": "robot",
+      "attachTo": "padlock",
+      "side": "right",
+      "scale": 0.45,
+      "props": {
+        "mood": "happy",
+        "arms": "down",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "lock-tag",
+      "component": "label",
+      "attachTo": "padlock",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "ENCRYPTION",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    },
+    {
+      "id": "building-a",
+      "component": "datacenter",
+      "at": {
+        "x": 0.66,
+        "y": 0.78
+      },
+      "scale": 0.78,
+      "props": {
+        "racks": 3,
+        "lights": "on",
+        "steam": false,
+        "fans": false
+      }
+    },
+    {
+      "id": "pole-a",
+      "component": "raw",
+      "attachTo": "building-a",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "width": 14,
+        "height": 90
+      },
+      "svg": "<rect class=\"r-ink\" x=\"0\" y=\"0\" width=\"14\" height=\"90\"/>"
+    },
+    {
+      "id": "flag-bot",
+      "component": "robot",
+      "attachTo": "pole-a",
+      "side": "top",
+      "scale": 0.4,
+      "props": {
+        "mood": "proud",
+        "arms": "up",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "building-b",
+      "component": "datacenter",
+      "at": {
+        "x": 0.85,
+        "y": 0.78
+      },
+      "scale": 0.55,
+      "props": {
+        "racks": 2,
+        "lights": "off",
+        "steam": false,
+        "fans": false
+      }
+    },
+    {
+      "id": "pole-b",
+      "component": "raw",
+      "attachTo": "building-b",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 60
+      },
+      "svg": "<rect class=\"r-line\" x=\"1\" y=\"1\" width=\"8\" height=\"58\" rx=\"2\"/>"
+    },
+    {
+      "id": "left-out-tag",
+      "component": "label",
+      "attachTo": "pole-b",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "LEFT OUT",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    }
+  ],
+  "alt": "Split scene: on the left a small pink AI robot steps casually out of a giant cracked padlock labeled ENCRYPTION while a worried mathematician points at it in alarm. On the right a walled building flies a small pink AI robot like a flag from its roof pole, while a smaller building beside it has only a bare pole labeled LEFT OUT."
+}
