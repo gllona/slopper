@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"shrug-bot\" is cut off by the artboard edge in the final frame (x 847…1088, y 636…968)"
+        ],
+        "warnings": [
+          "\"evicted-label\" (label) was moved 40 px, 0 px to stay inside the safe area",
+          "\"shrug-bot\" (robot) was moved -19 px, 0 px to stay inside the artboard"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"evicted-label\" (label) was moved 40 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "A marginal pass: the human-tenant/robot cast split is handled correctly and the gag is legible, but overlapping elements (bubble covering the magnifier), a half-finished strikethrough, and a cramped, unbalanced right side keep it from feeling polished or fresh.",
+        "revisionNotes": [
+          "The 'we did not' speech bubble overlaps and obscures the magnifying-glass circle above shrug-bot; move the bubble right or shrink/relocate the magnifier so the lens and handle are fully visible and not read as a stray circle.",
+          "The cross-out line on 'pay later' only slashes through 'pay', leaving 'later' uncrossed; extend the line edge-to-edge across the full bubble with a heavier stroke so the strikethrough reads instantly.",
+          "Advice-bot and shrug-bot are crowded together in the center with almost no gap, collapsing the brief's two-scene split into one cluttered row; widen the gap between them and anchor the office building closer to shrug-bot so left (tenant) and right (company) read as distinct beats.",
+          "Office building is scaled down (0.75) and pushed to the far right edge, making the 'company' side feel like an afterthought; scale it up to ~1.0 and bring it a bit left/center-right to balance visual weight against the door+tenant on the left.",
+          "Ground is one continuous flat horizon under all five elements; add a subtle seam, gap, or background value shift between the eviction scene and the office scene to sell 'meanwhile, across town' rather than one unified street.",
+          "This split-scene-with-robots-and-building-plus-text-tag layout closely echoes several recent sloppers (RESIGNED/YOUR PROBLEM, Jobs Cut/Power Approved); vary the ground silhouette or bot poses next time for freshness."
+        ]
+      },
+      "average": 3.57,
+      "passed": true
+    }
+  ]
+}
