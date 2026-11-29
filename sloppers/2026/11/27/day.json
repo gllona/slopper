@@ -1,0 +1,207 @@
+{
+  "date": "2026-11-27",
+  "number": 59,
+  "mode": "fresh",
+  "motto": "Cracked Codes, Closed Borders",
+  "phrase": "Mathematicians warn AI may soon crack the encryption that secures the internet. Meanwhile, one country pushes homegrown AI to block foreign values, and a continent fears being left out entirely.",
+  "phraseAlternatives": [
+    "Mathematicians say AI could soon break the locks that protect the internet. Elsewhere, one country wants homegrown AI, and a continent worries it has none of its own.",
+    "AI may soon crack the encryption that keeps the internet locked. Meanwhile, nations are racing to build their own AI instead of trusting anyone else's.",
+    "Encryption may not survive AI, mathematicians warn. Meanwhile, countries everywhere want their own AI before someone else's shapes their lives."
+  ],
+  "alt": "Split scene: on the left a small pink AI robot steps casually out of a giant cracked padlock labeled ENCRYPTION while a worried mathematician points at it in alarm. On the right a walled building flies a small pink AI robot like a flag from its roof pole, while a smaller building beside it has only a bare pole labeled LEFT OUT.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 2,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-threat-to-cryptography",
+    "ai-sovereignty-race",
+    "google-school-ai-overviews-backlash",
+    "openai-apple-ai-lawsuit",
+    "ai-agents-for-daily-life"
+  ],
+  "topStories": [
+    {
+      "title": "Mathematicians Warn AI Could Soon Break Online Encryption",
+      "itemIds": [
+        "hackernews:8d3363766b47"
+      ],
+      "dimensions": [
+        "safety",
+        "science"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "Russia And Europe Both Push For Their Own 'Sovereign' AI",
+      "itemIds": [
+        "gdelt:26d26d4cff68",
+        "gdelt:e8c9f24c51a4",
+        "gdelt:e697ef72140c",
+        "gdelt:540d6a03241f"
+      ],
+      "dimensions": [
+        "policy",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-sovereignty-race"
+    },
+    {
+      "title": "Los Angeles Schools Block Google's AI From Search Results",
+      "itemIds": [
+        "gdelt:5282b9056006"
+      ],
+      "dimensions": [
+        "education",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-school-ai-overviews-backlash"
+    },
+    {
+      "title": "AI Lab Countersues Device Maker Over AI Technology Dispute",
+      "itemIds": [
+        "gdelt:44900771f811"
+      ],
+      "dimensions": [
+        "law",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "openai-apple-ai-lawsuit"
+    },
+    {
+      "title": "AI Agent Completes First Cardless Purchase In The UK",
+      "itemIds": [
+        "hackernews:2a7ba4df9a01"
+      ],
+      "dimensions": [
+        "industry",
+        "society",
+        "capabilities"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-agents-for-daily-life"
+    }
+  ],
+  "brief": {
+    "concept": "A small AI robot slips casually out of a giant padlock cracking open while a human mathematician recoils, and beside them a walled institution building hoists its own small homegrown AI robot up its flagpole, as a second, smaller building looks toward its own empty, flagless pole.",
+    "metaphor": "Security failing like a lock picked by an idle hand, while nations wall themselves off behind their own homegrown robot instead of trusting a shared one.",
+    "cast": [
+      {
+        "who": "a human mathematician recoiling from a giant cracking padlock, chalk still in hand",
+        "kind": "person"
+      },
+      {
+        "who": "a giant padlock shown cracking open down the middle",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot slipping casually out through the crack in the padlock",
+        "kind": "ai"
+      },
+      {
+        "who": "a walled institution building with a flagpole on its roof",
+        "kind": "institution"
+      },
+      {
+        "who": "a small round AI robot being hoisted up the building's flagpole like a flag",
+        "kind": "ai"
+      },
+      {
+        "who": "a second, smaller institution building beside it, looking toward its own empty, flagless pole",
+        "kind": "institution"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split the frame in two. Left half: a giant padlock cracks open at center, a small AI robot stepping casually out of the gap while a human mathematician recoils with chalk raised. Right half: a walled building hoists a small round AI robot up its roof flagpole like a flag; a second, smaller building beside it stares toward an empty, flagless pole. Keep shapes flat and simple with thick outlines; use the bright duotone ink only on the cracked padlock and the two small robots to mark the joke.",
+    "artType": "static",
+    "alt": "Split image: on the left, a small AI robot steps out of a giant cracked padlock while a mathematician recoils in alarm; on the right, a walled building hoists a small AI robot up its roof flagpole like a flag, next to a smaller building staring at an empty flagless pole."
+  },
+  "sources": [
+    {
+      "id": "hackernews:8d3363766b47",
+      "title": "AI on brink of making online security useless, mathematicians fear",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "source": "hackernews",
+      "publisher": "thetimes.com",
+      "publishedAt": "2026-11-27T11:09:04.000Z"
+    },
+    {
+      "id": "gdelt:26d26d4cff68",
+      "title": "Putin sa obáva , že zahraničná AI vnúti Rusom cudzie hodnoty . Navrhuje predinštalované domáce aplikácie",
+      "url": "https://hnonline.sk/svet/96315572-putin-sa-obava-ze-zahranicna-ai-vnuti-rusom-cudzie-hodnoty-navrhuje-predinstalovane-domace-aplikacie",
+      "source": "gdelt",
+      "publisher": "hnonline.sk",
+      "publishedAt": "2026-11-27T00:45:00.000Z"
+    },
+    {
+      "id": "gdelt:540d6a03241f",
+      "title": "Лагард : Европа трябва да разработи свой AI , иначе рискува да бъде изолирана от САЩ или Китай – Mediapool . bg",
+      "url": "https://www.mediapool.bg/tehnologii/lagard-evropa-tryabva-da-razraboti-svoi-ai-inache-riskuva-da-bade-izolirana-ot-sasht-ili-kitai/",
+      "source": "gdelt",
+      "publisher": "mediapool.bg",
+      "publishedAt": "2026-11-27T01:45:00.000Z"
+    },
+    {
+      "id": "gdelt:e8c9f24c51a4",
+      "title": "Putin busca renovar estrategia rusa de inteligencia artificial",
+      "url": "https://almomento.net/putin-busca-renovar-estrategia-rusa-de-inteligencia-artificial/",
+      "source": "gdelt",
+      "publisher": "almomento.net",
+      "publishedAt": "2026-11-27T00:30:00.000Z"
+    },
+    {
+      "id": "gdelt:e697ef72140c",
+      "title": "Суверенитет головного мозга . Россия намерена защитить сознание граждан от зарубежного ИИ",
+      "url": "http://www.securitylab.ru/news/584768.php",
+      "source": "gdelt",
+      "publisher": "securitylab.ru",
+      "publishedAt": "2026-11-27T00:30:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.43,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-11-28T23:45:27.350Z"
+}

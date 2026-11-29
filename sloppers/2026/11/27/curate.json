@@ -1,0 +1,185 @@
+{
+  "topStories": [
+    {
+      "title": "Mathematicians Warn AI Could Soon Break Online Encryption",
+      "itemIds": [
+        "hackernews:8d3363766b47"
+      ],
+      "dimensions": [
+        "safety",
+        "science"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "Russia And Europe Both Push For Their Own 'Sovereign' AI",
+      "itemIds": [
+        "gdelt:26d26d4cff68",
+        "gdelt:e8c9f24c51a4",
+        "gdelt:e697ef72140c",
+        "gdelt:540d6a03241f"
+      ],
+      "dimensions": [
+        "policy",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-sovereignty-race"
+    },
+    {
+      "title": "Los Angeles Schools Block Google's AI From Search Results",
+      "itemIds": [
+        "gdelt:5282b9056006"
+      ],
+      "dimensions": [
+        "education",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-school-ai-overviews-backlash"
+    },
+    {
+      "title": "AI Lab Countersues Device Maker Over AI Technology Dispute",
+      "itemIds": [
+        "gdelt:44900771f811"
+      ],
+      "dimensions": [
+        "law",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "openai-apple-ai-lawsuit"
+    },
+    {
+      "title": "AI Agent Completes First Cardless Purchase In The UK",
+      "itemIds": [
+        "hackernews:2a7ba4df9a01"
+      ],
+      "dimensions": [
+        "industry",
+        "society",
+        "capabilities"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-agents-for-daily-life"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-threat-to-cryptography",
+      "title": "Mathematicians Warn AI Could Break Online Encryption",
+      "dimensions": [
+        "safety",
+        "science"
+      ],
+      "motifs": [
+        "a giant padlock cracking open under a small AI hand",
+        "a chalkboard proof unraveling a lock-shaped equation",
+        "a shield with a crack shaped like a circuit board"
+      ]
+    },
+    {
+      "id": "ai-sovereignty-race",
+      "title": "Nations Push For Their Own 'Sovereign' AI",
+      "dimensions": [
+        "policy",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a building hoisting its own small AI robot up a flagpole",
+        "a building staring at an empty flagless pole",
+        "a passport stamped with a small robot icon at a border gate"
+      ]
+    },
+    {
+      "id": "openai-apple-ai-lawsuit",
+      "title": "An AI Lab And A Device Maker Countersue Each Other Over AI Technology",
+      "dimensions": [
+        "law",
+        "industry"
+      ],
+      "motifs": [
+        "two company buildings pointing lawsuit papers at each other",
+        "a courtroom gavel suspended between two company doors"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Two top stories clear the fresh threshold on their own: mathematicians' encryption-break warning scores novelty3×magnitude2×breadth2=12, and the AI-sovereignty-race story scores 2×2×3=12. Both exceed the flat 8 threshold and the lowered 5-point bar that applies since industry led the last three days.",
+  "motto": "Cracked Codes, Closed Borders",
+  "phrase": "Mathematicians warn AI may soon crack the encryption that secures the internet. Meanwhile, one country pushes homegrown AI to block foreign values, and a continent fears being left out entirely.",
+  "phraseAlternatives": [
+    "Mathematicians say AI could soon break the locks that protect the internet. Elsewhere, one country wants homegrown AI, and a continent worries it has none of its own.",
+    "AI may soon crack the encryption that keeps the internet locked. Meanwhile, nations are racing to build their own AI instead of trusting anyone else's.",
+    "Encryption may not survive AI, mathematicians warn. Meanwhile, countries everywhere want their own AI before someone else's shapes their lives."
+  ],
+  "brief": {
+    "concept": "A small AI robot slips casually out of a giant padlock cracking open while a human mathematician recoils, and beside them a walled institution building hoists its own small homegrown AI robot up its flagpole, as a second, smaller building looks toward its own empty, flagless pole.",
+    "metaphor": "Security failing like a lock picked by an idle hand, while nations wall themselves off behind their own homegrown robot instead of trusting a shared one.",
+    "cast": [
+      {
+        "who": "a human mathematician recoiling from a giant cracking padlock, chalk still in hand",
+        "kind": "person"
+      },
+      {
+        "who": "a giant padlock shown cracking open down the middle",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot slipping casually out through the crack in the padlock",
+        "kind": "ai"
+      },
+      {
+        "who": "a walled institution building with a flagpole on its roof",
+        "kind": "institution"
+      },
+      {
+        "who": "a small round AI robot being hoisted up the building's flagpole like a flag",
+        "kind": "ai"
+      },
+      {
+        "who": "a second, smaller institution building beside it, looking toward its own empty, flagless pole",
+        "kind": "institution"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split the frame in two. Left half: a giant padlock cracks open at center, a small AI robot stepping casually out of the gap while a human mathematician recoils with chalk raised. Right half: a walled building hoists a small round AI robot up its roof flagpole like a flag; a second, smaller building beside it stares toward an empty, flagless pole. Keep shapes flat and simple with thick outlines; use the bright duotone ink only on the cracked padlock and the two small robots to mark the joke.",
+    "artType": "static",
+    "alt": "Split image: on the left, a small AI robot steps out of a giant cracked padlock while a mathematician recoils in alarm; on the right, a walled building hoists a small AI robot up its roof flagpole like a flag, next to a smaller building staring at an empty flagless pole."
+  },
+  "sourceIds": [
+    "hackernews:8d3363766b47",
+    "gdelt:26d26d4cff68",
+    "gdelt:540d6a03241f",
+    "gdelt:e8c9f24c51a4",
+    "gdelt:e697ef72140c"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 2,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
