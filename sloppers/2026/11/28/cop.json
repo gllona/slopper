@@ -1,0 +1,43 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "privacy",
+          "severity": "medium",
+          "evidence": "Phrase: \"a tenant was evicted after her landlord's AI assistant said she could delay rent.\" Alt text: \"a sad tenant stands next to her moving boxes outside a shut door.\"",
+          "suggestion": "This tracks one specific real woman's reported eviction case. Generalize the claim to a trend statement (e.g., \"AI assistants are giving tenants bad advice that gets them evicted\") rather than retelling one identifiable private individual's personal legal situation.",
+          "stage": "curate"
+        },
+        {
+          "check": "sensitive-events",
+          "severity": "medium",
+          "evidence": "Art shows a specific sad-faced stick figure beside moving boxes and a house with crossed-out windows, labeled \"Evicted\", directly under a robot saying \"Pay later\" — depicting a real victim's personal hardship rather than only the institutional AI failure.",
+          "suggestion": "Drop the personal victim depiction (sad face, boxes outside her home); keep the joke aimed at the robot/landlord's bad AI advice, e.g. show only the robot, the 'Pay later' bubble, and an 'Evicted' stamp/door without a visibly suffering individual beside it.",
+          "stage": "art"
+        },
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "The only listed source for the eviction claim (drmahfouz.substack.com) has the snippet \"224 points and 181 comments on Hacker News\" with no substantive details corroborating that a landlord's AI assistant told the tenant she could delay rent or that this caused the eviction.",
+          "suggestion": "Cite a source with the actual reported facts of the incident, or hedge the phrasing (e.g. \"reportedly\") before stating it as settled fact.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: \"AI assistants are reportedly giving tenants bad advice that gets them evicted.\" Only source is a Substack post whose snippet has no actual facts, just \"224 points and 181 comments on Hacker News.\" One weakly-sourced anecdote about a single woman is generalized into a claim about \"AI assistants\" and \"tenants,\" reinforced by the motto \"Factories Wait, Renters Lose,\" implying a broader trend.",
+          "suggestion": "Add a primary source with verifiable facts, or rewrite to scope the claim to the single reported incident (e.g. \"A tenant was reportedly evicted after her landlord's AI assistant told her she could delay rent\") instead of implying a systemic pattern.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

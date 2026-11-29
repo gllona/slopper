@@ -1,0 +1,221 @@
+{
+  "topStories": [
+    {
+      "title": "AI Data Centers Squeeze Aerospace And Defense Supply Chains",
+      "itemIds": [
+        "techmeme:f31f0962a1fa"
+      ],
+      "dimensions": [
+        "industry",
+        "planet",
+        "policy",
+        "labor"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "aerospace-defense-chip-squeeze"
+    },
+    {
+      "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft",
+      "itemIds": [
+        "feeds:7c875fdd7738",
+        "feeds:225b59db2d4d",
+        "gdelt:979cccfd41d9"
+      ],
+      "dimensions": [
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "openai-apple-ai-lawsuit"
+    },
+    {
+      "title": "Landlord AI Assistants Give Tenants Bad Advice, Leading To Evictions",
+      "itemIds": [
+        "hackernews:37881cc6652c"
+      ],
+      "dimensions": [
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-eviction-landlord-assistant"
+    },
+    {
+      "title": "EU's Stricter AI Act Penalties Take Effect December 2",
+      "itemIds": [
+        "gdelt:d58b96b751b0"
+      ],
+      "dimensions": [
+        "policy",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "eu-ai-act-enforcement"
+    },
+    {
+      "title": "Google To Require AI Agents Use MCP Servers For Workspace Access",
+      "itemIds": [
+        "techmeme:a10b3096b5bd"
+      ],
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-mcp-agent-mandate"
+    },
+    {
+      "title": "Anthropic Researcher Predicts Employment Will Disappear",
+      "itemIds": [
+        "gdelt:f1e9221c6087"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-researcher-employment-doom"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "aerospace-defense-chip-squeeze",
+      "title": "AI Datacenter Boom Squeezes Aerospace And Defense Supply Chains",
+      "dimensions": [
+        "industry",
+        "planet",
+        "policy",
+        "labor"
+      ],
+      "motifs": [
+        "a datacenter hoarding chips and power while a factory reaches out empty-handed",
+        "a scale weighing jet parts against server racks",
+        "a factory floor slowing as a data center floor speeds up"
+      ]
+    },
+    {
+      "id": "ai-eviction-landlord-assistant",
+      "title": "Landlord AI Assistants Give Tenants Bad Advice, With Real Consequences",
+      "dimensions": [
+        "society",
+        "law"
+      ],
+      "motifs": [
+        "a small AI assistant promising 'pay later' beside a door stamped EVICTED",
+        "a speech bubble promising 'you can delay rent' above a padlocked door",
+        "a cheerful robot icon beside a stack of eviction paperwork"
+      ]
+    },
+    {
+      "id": "eu-ai-act-enforcement",
+      "title": "The EU's AI Act Starts Handing Out Real Fines",
+      "dimensions": [
+        "policy",
+        "law"
+      ],
+      "motifs": [
+        "a rulebook stamping a fine tag onto a company building",
+        "a calendar flipping forward beside a penalty scale",
+        "a coin stack balanced against a small AI robot"
+      ]
+    },
+    {
+      "id": "google-mcp-agent-mandate",
+      "title": "A Search Giant Forces AI Agents Through A New Gate To Reach Its Apps",
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "safety"
+      ],
+      "motifs": [
+        "a locked gate labeled MCP replacing an open door labeled API",
+        "a line of small AI robots rerouted through one narrow gate",
+        "developer tools piling up outside a newly locked workspace door"
+      ]
+    },
+    {
+      "id": "ai-researcher-employment-doom",
+      "title": "An AI Insider Predicts The End Of Employment",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a researcher holding a sign reading 'no more jobs' beside a welfare office door",
+        "a payroll chart flatlining beside a growing benefits line",
+        "a robot quietly taking the last empty chair at a job interview"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The aerospace/defense supply-chain squeeze from the AI datacenter boom scores novelty2×magnitude2×breadth3=12, above the fresh threshold of 8, so today stands on its own rather than continuing yesterday's padlock/flagpole story.",
+  "motto": "Factories Wait, Renters Lose",
+  "phrase": "AI data centers are taking the chips, power, and land that aircraft factories need. Meanwhile, AI assistants are reportedly giving tenants bad advice that gets them evicted.",
+  "phraseAlternatives": [
+    "Defense factories can't get the chips and power that AI data centers already claimed. Separately, landlords' AI assistants are reportedly giving tenants rent advice that ends in eviction.",
+    "Aircraft factories are short on chips and power now that data centers want them too. Elsewhere, an AI assistant's bad rent advice reportedly cost a tenant her home.",
+    "The AI building boom is eating the chips and power aircraft factories need. A pattern is emerging of AI assistants giving landlords' tenants advice that gets them evicted."
+  ],
+  "brief": {
+    "concept": "A glowing datacenter hoards a tower of computer chips and tangled power lines while an aircraft factory reaches toward them with empty hands, and across the frame a cheerful small AI robot promises \"pay later\" beside an apartment door stamped EVICTED.",
+    "metaphor": "AI's appetite for chips, power, and trust leaves other industries and ordinary tenants holding the bad advice.",
+    "cast": [
+      {
+        "who": "a glowing datacenter building hoarding a tall stack of computer chips and a tangled power line",
+        "kind": "institution"
+      },
+      {
+        "who": "an aircraft factory building reaching out with empty hands toward the chip pile",
+        "kind": "institution"
+      },
+      {
+        "who": "a tired human factory worker standing in the factory's open, empty doorway",
+        "kind": "person"
+      },
+      {
+        "who": "a plain apartment door stamped with a large EVICTED notice",
+        "kind": "object"
+      },
+      {
+        "who": "a small round AI robot floating beside the door with a speech bubble reading 'Pay later'",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split frame down the middle. Left half: a tall glowing datacenter building with a stack of chip shapes and a zigzag power line feeding into it, an aircraft factory building beside it reaching empty hands toward the pile, a small tired worker standing in its empty doorway. Right half: a plain apartment door stamped EVICTED, with a small round AI robot floating beside it, a speech bubble reading 'Pay later' above its head. No person shown beside the door. One yellow highlight on the chip pile, one on the EVICTED stamp.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a glowing datacenter hoards a stack of computer chips and power lines while an aircraft factory building reaches toward them with empty hands and a tired worker stands in its doorway; on the right, a small round AI robot floats beside an apartment door stamped EVICTED, with a speech bubble reading 'Pay later'."
+  },
+  "sourceIds": [
+    "techmeme:f31f0962a1fa",
+    "hackernews:37881cc6652c"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 2,
+    "law": 3,
+    "safety": 1,
+    "society": 3,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

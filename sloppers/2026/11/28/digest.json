@@ -1,0 +1,728 @@
+{
+  "date": "2026-11-28",
+  "fetchedAt": "2026-11-29T11:08:29.726Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "source": "gdelt",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:8f57e8b29d47",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:2af49dfd9704",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:7c875fdd7738",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:3b601806e50e",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:225b59db2d4d",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "snippet": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "publishedAt": "2026-11-28T11:35:34.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:3f05f3c3b3d4",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "snippet": "With an official PC version potentially still months away, fans are getting impatient.",
+      "publishedAt": "2026-11-28T01:30:50.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:d0c1748617f3",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "title": "Tech Now",
+      "snippet": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:a10b3096b5bd",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261128/p9",
+      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+      "snippet": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity…",
+      "publishedAt": "2026-11-28T19:30:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:f31f0962a1fa",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261128/p7",
+      "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+      "snippet": "Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom — Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge in air travel and…",
+      "publishedAt": "2026-11-28T16:15:03.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:31d442b5c9ed",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261128/p6",
+      "title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+      "snippet": "Joel Khalili / Wired : Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more — German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform…",
+      "publishedAt": "2026-11-28T14:40:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:e03d97fc25a0",
+      "source": "hackernews",
+      "url": "https://tinysfo.com/",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "snippet": "480 points and 143 comments on Hacker News (https://news.ycombinator.com/item?id=50681616).",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "score": 480,
+      "publisher": "tinysfo.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:699839fb3828",
+      "source": "hackernews",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "snippet": "308 points and 94 comments on Hacker News (https://news.ycombinator.com/item?id=50676752).",
+      "publishedAt": "2026-11-28T11:57:04.000Z",
+      "score": 308,
+      "publisher": "malspark.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:37881cc6652c",
+      "source": "hackernews",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "snippet": "224 points and 181 comments on Hacker News (https://news.ycombinator.com/item?id=50673521).",
+      "publishedAt": "2026-11-28T01:32:56.000Z",
+      "score": 224,
+      "publisher": "drmahfouz.substack.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:7894c64dc70e",
+      "source": "hackernews",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "title": "Physics Breakthrough Simulator",
+      "snippet": "177 points and 70 comments on Hacker News (https://news.ycombinator.com/item?id=50678273).",
+      "publishedAt": "2026-11-28T14:52:45.000Z",
+      "score": 177,
+      "publisher": "pages.ethanmdavidson.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:bb7d17bdebf7",
+      "source": "hackernews",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "snippet": "130 points and 90 comments on Hacker News (https://news.ycombinator.com/item?id=50677861).",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "score": 130,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0dbf87ce34ab",
+      "source": "hackernews",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "snippet": "78 points and 62 comments on Hacker News (https://news.ycombinator.com/item?id=50680841).",
+      "publishedAt": "2026-11-28T18:57:47.000Z",
+      "score": 78,
+      "publisher": "unsung.aresluna.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:02b30e3c1800",
+      "source": "hackernews",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "snippet": "67 points and 16 comments on Hacker News (https://news.ycombinator.com/item?id=50681538).",
+      "publishedAt": "2026-11-28T20:10:36.000Z",
+      "score": 67,
+      "publisher": "chosun.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a2d076bc663e",
+      "source": "hackernews",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "title": "If AI takes every job who will buy things?",
+      "snippet": "61 points and 167 comments on Hacker News (https://news.ycombinator.com/item?id=50679023).",
+      "publishedAt": "2026-11-28T16:09:11.000Z",
+      "score": 61,
+      "publisher": "coryalthoff.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:3e17c6c5b132",
+      "source": "hackernews",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "title": "AI Isn't That Dangerous",
+      "snippet": "59 points and 75 comments on Hacker News (https://news.ycombinator.com/item?id=50678186).",
+      "publishedAt": "2026-11-28T14:42:41.000Z",
+      "score": 59,
+      "publisher": "verysane.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a34f89542a4c",
+      "source": "hackernews",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "snippet": "47 points and 38 comments on Hacker News (https://news.ycombinator.com/item?id=50677822).",
+      "publishedAt": "2026-11-28T14:06:19.000Z",
+      "score": 47,
+      "publisher": "koppar.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:d94144f6eccc",
+      "source": "hackernews",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "snippet": "40 points and 1 comments on Hacker News (https://news.ycombinator.com/item?id=50675303).",
+      "publishedAt": "2026-11-28T06:43:19.000Z",
+      "score": 40,
+      "publisher": "theguardian.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f28a4ad2b384",
+      "source": "hackernews",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+      "snippet": "37 points and 13 comments on Hacker News (https://news.ycombinator.com/item?id=50673018).",
+      "publishedAt": "2026-11-28T00:16:59.000Z",
+      "score": 37,
+      "publisher": "tesseracted.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:8951c911a3c2",
+      "source": "hackernews",
+      "url": "https://fleetlayer.ai/",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "snippet": "33 points and 21 comments on Hacker News (https://news.ycombinator.com/item?id=50675831).",
+      "publishedAt": "2026-11-28T08:37:09.000Z",
+      "score": 33,
+      "publisher": "fleetlayer.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6a7691a1ae0d",
+      "source": "hackernews",
+      "url": "https://github.com/earendil-works/pi/pull/12614",
+      "title": "Google adding official Google AI plan support to Pi coding agent",
+      "snippet": "30 points and 6 comments on Hacker News (https://news.ycombinator.com/item?id=50675069).",
+      "publishedAt": "2026-11-28T05:42:49.000Z",
+      "score": 30,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:7e13f8a5561a",
+      "source": "hackernews",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "snippet": "20 points and 16 comments on Hacker News (https://news.ycombinator.com/item?id=50676233).",
+      "publishedAt": "2026-11-28T09:59:57.000Z",
+      "score": 20,
+      "publisher": "bbc.co.uk",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:f0a95a388da3",
+      "source": "gdelt",
+      "url": "https://www.konhaber.com/guncel/konya_iskur_meram_anadolu_lisesi_ogrencilerini_bilisim_dunyasiyla_bulusturdu-2014525h",
+      "title": "Konya İŞKUR , Meram Anadolu Lisesi öğrencilerini bilişim dünyasıyla buluşturdu",
+      "snippet": "",
+      "publishedAt": "2026-11-28T07:15:00.000Z",
+      "publisher": "konhaber.com",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:bcb742cca8b4",
+      "source": "gdelt",
+      "url": "https://2.boredpanda.com/anti-ai-posts/?cexp_id=165495&_f=homepage_featured&cexp_var=33",
+      "title": "82 Anti - AI Movement Posts That Just Seem To Make Sense",
+      "snippet": "",
+      "publishedAt": "2026-11-28T15:15:00.000Z",
+      "publisher": "2.boredpanda.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:d7a5beafc90f",
+      "source": "gdelt",
+      "url": "https://www.dagospia.com/politica/fratelli-d-italia-lanciato-suo-sito-assistente-virtuale-nega-ogni-495394",
+      "title": "Fratelli ditalia ha lanciato sul suo sito un assistente virtuale che nega ogni problema ...",
+      "snippet": "",
+      "publishedAt": "2026-11-28T18:15:00.000Z",
+      "publisher": "dagospia.com",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:074bced8740a",
+      "source": "gdelt",
+      "url": "https://www.ilfattoquotidiano.it/2026/11/28/andrea-stroppa-musk-grillo-intelligenza-artificiale-notizie/8586942/",
+      "title": "Andrea Stroppa tra Grillo e Salvini nel nome dellAI | Il Fatto Quotidiano . it",
+      "snippet": "",
+      "publishedAt": "2026-11-28T19:00:00.000Z",
+      "publisher": "ilfattoquotidiano.it",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:9848e01d834c",
+      "source": "gdelt",
+      "url": "https://listindiario.com/la-vida/tecnologia/20261127/carreras-tecnologicas-auge-ia-desarrollo-nacional-crecimiento-laboral_931739.html",
+      "title": "Carreras tecnológicas en auge : entre la IA , el desarrollo nacional y el crecimiento laboral",
+      "snippet": "",
+      "publishedAt": "2026-11-28T05:15:00.000Z",
+      "publisher": "listindiario.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:9fee2e119354",
+      "source": "gdelt",
+      "url": "https://www.dagsavisen.no/nyheter/ekspert-slik-forbereder-du-barna-for-ki-alderen/10655424",
+      "title": "Slik vil professoren ruste barna for KI - alderen : – En strategi uten nedside",
+      "snippet": "",
+      "publishedAt": "2026-11-28T12:45:00.000Z",
+      "publisher": "dagsavisen.no",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:3fb8375a9ddc",
+      "source": "gdelt",
+      "url": "https://www.aljazeera.net/politics/2026/11/28/%D9%87%D9%84-%D9%8A%D9%81%D9%82%D8%AF-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1",
+      "title": "ما مصير التعليم في عصر الذكاء الاصطناعي ؟",
+      "snippet": "",
+      "publishedAt": "2026-11-28T10:45:00.000Z",
+      "publisher": "aljazeera.net",
+      "lang": "ar"
+    },
+    {
+      "id": "gdelt:bb7905cf4292",
+      "source": "gdelt",
+      "url": "https://www.milliyet.com.tr/ekonomi/bakan-kacir-seker-hanin-yuz-yillik-tarihinde-genclerimizle-birlikte-yeni-bir-sayfa-aciyoruz-7709874",
+      "title": "Bakan Kacır : Şeker Han ın yüz yıllık tarihinde gençlerimizle birlikte yeni bir sayfa açıyoruz - Son Haberler",
+      "snippet": "",
+      "publishedAt": "2026-11-28T12:45:00.000Z",
+      "publisher": "milliyet.com.tr",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:bacf8ee19ce9",
+      "source": "gdelt",
+      "url": "https://www.ng.ru/news/851842.html",
+      "title": "Конкурс AI Challenge 2026 объединил еще больше молодых ИИ - талантов со всего мира",
+      "snippet": "",
+      "publishedAt": "2026-11-28T22:30:00.000Z",
+      "publisher": "ng.ru",
+      "lang": "ru"
+    },
+    {
+      "id": "gdelt:6441e6983516",
+      "source": "gdelt",
+      "url": "https://www.publimetro.cl/noticias/2026/11/28/el-nuevo-mapa-de-la-inversion-energetica-mundial-que-buscan-los-gobiernos-y-los-inversionistas/",
+      "title": "Inversión energética mundial : las nuevas estrategias de los gobiernos – Publimetro Chile",
+      "snippet": "",
+      "publishedAt": "2026-11-28T19:30:00.000Z",
+      "publisher": "publimetro.cl",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:05c525bba131",
+      "source": "gdelt",
+      "url": "https://tribunadonorte.com.br/rio-grande-do-norte/imd-abre-13-bolsas-de-pos-graduacao-e-iniciacao-a-extensao-na-rede/",
+      "title": "IMD abre 13 bolsas de pós - graduao e iniciao à extensão na Rede",
+      "snippet": "",
+      "publishedAt": "2026-11-28T21:15:00.000Z",
+      "publisher": "tribunadonorte.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:eab6648d2751",
+      "source": "gdelt",
+      "url": "https://www.politika.rs/scc/clanak/807019/neiskusni-policajci-trebalo-bi-da-istrazuju-zlocine-rucno-umesto-da-se-oslanjaju-na-vi",
+      "title": "Неискусни полицајци требало би да истражују злочине ручно уместо да се ослањају на ВИ",
+      "snippet": "",
+      "publishedAt": "2026-11-28T13:15:00.000Z",
+      "publisher": "politika.rs",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:7ec386606037",
+      "source": "gdelt",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/438686-do-kakva-stepen-ai-podkrepya-amerikanskata-ikonomika",
+      "title": "До каква степен AI подкрепя американската икономика ?",
+      "snippet": "",
+      "publishedAt": "2026-11-28T08:15:00.000Z",
+      "publisher": "investor.bg",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:b4242d4f3ac0",
+      "source": "gdelt",
+      "url": "https://www.challenges.fr/monde/les-gens-veulent-depenser-leur-argent-dans-des-experiences-lindice-rouge-a-levres-a-fait-son-temps-surveillez-plutot-lindice-spa_647274",
+      "title": "Les gens veulent dépenser leur argent dans des expériences : lindice rouge à lèvres a fait son temps , surveillez plutôt lindice spa",
+      "snippet": "",
+      "publishedAt": "2026-11-28T17:30:00.000Z",
+      "publisher": "challenges.fr",
+      "lang": "fr"
+    },
+    {
+      "id": "gdelt:9725d0854798",
+      "source": "gdelt",
+      "url": "https://www.cretalive.gr/ellada/kathimerina-hrisimopoioyn-oi-ellines-tin-tehniti-noimosyni-ti-deihnei-nea-ereyna",
+      "title": "Καθημερινά χρησιμοποιούν οι Έλληνες την Τεχνητή Νοημοσύνη - Τί δείχνει νέα έρευνα",
+      "snippet": "",
+      "publishedAt": "2026-11-28T08:30:00.000Z",
+      "publisher": "cretalive.gr",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:d58b96b751b0",
+      "source": "gdelt",
+      "url": "https://natemat.pl/677239,unia-przykreca-srube-ai-od-2-grudnia-za-zlamanie-zakazow-nawet-35-mln-euro-kary",
+      "title": "Unia przykręca śrubę AI . Od 2 grudnia za złamanie zakazów nawet 35 mln euro kary",
+      "snippet": "",
+      "publishedAt": "2026-11-28T10:30:00.000Z",
+      "publisher": "natemat.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "gdelt:979cccfd41d9",
+      "source": "gdelt",
+      "url": "https://www.naftemporiki.gr/techscience/2195458/antepithesi-tis-openai-stin-apple-me-katathesi-minysis-gia-viomichaniki-kataskopeia-kai-monopoliakes-praktikes/",
+      "title": "Αντεπίθεση της OpenAI στην Apple με κατάθεση μήνυσης για βιομηχανική κατασκοπεία και μονοπωλιακές πρακτικές",
+      "snippet": "",
+      "publishedAt": "2026-11-28T07:15:00.000Z",
+      "publisher": "naftemporiki.gr",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:5cc581022c5c",
+      "source": "gdelt",
+      "url": "https://www.sabah.com.tr/yazarlar/gunaydin/sb-mevlut_tezel/2026/11/28/yapay-zeka-alisveriste-karar-verici-oldu",
+      "title": "Yapay zekâ alışverişte karar verici oldu",
+      "snippet": "",
+      "publishedAt": "2026-11-28T04:30:00.000Z",
+      "publisher": "sabah.com.tr",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:b576d7095df6",
+      "source": "gdelt",
+      "url": "https://ekonomi.haber7.com/ekonomi/haber/3680603-bakan-kacir-bilisim-vadisi-ekol-42-yazilim-okulu-egitim-yolculugunu-sirkecide-surdurecek",
+      "title": "Bakan Kacır : Bilişim Vadisi Ekol 42 Yazılım Okulu eğitim yolculuğunu Sirkecide sürdürecek",
+      "snippet": "",
+      "publishedAt": "2026-11-28T13:30:00.000Z",
+      "publisher": "ekonomi.haber7.com",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:9db1e0c968e2",
+      "source": "gdelt",
+      "url": "https://www.haberler.com/ekonomi/bakan-kacir-seker-han-daki-42-yazilim-okulu-ve-20471538-haberi/",
+      "title": "Bakan Kacır , Şeker Handaki 42 Yazılım Okulu ve Girişim Ofisinin açılışını yaptı",
+      "snippet": "",
+      "publishedAt": "2026-11-28T12:45:00.000Z",
+      "publisher": "haberler.com",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:00dc26065988",
+      "source": "gdelt",
+      "url": "https://www.ixbt.com/news/2026/11/28/spacex-postroit-v-arizone-superkompiuternyi-kampus-za-50-mlrd-s-energopotrebleniem-6-gvt.html",
+      "title": "SpaceX построит в Аризоне суперкомпьютерный кампус за $50 млрд с энергопотреблением 6 ГВт",
+      "snippet": "",
+      "publishedAt": "2026-11-28T00:15:00.000Z",
+      "publisher": "ixbt.com",
+      "lang": "ru"
+    },
+    {
+      "id": "gdelt:7c4c523e7cd3",
+      "source": "gdelt",
+      "url": "https://www.radiookapi.net/journal-journal-francais/journal-du-matin-97",
+      "title": "Journal du matin",
+      "snippet": "",
+      "publishedAt": "2026-11-28T08:15:00.000Z",
+      "publisher": "radiookapi.net",
+      "lang": "fr"
+    },
+    {
+      "id": "gdelt:cee222443033",
+      "source": "gdelt",
+      "url": "https://www.haberler.com/guncel/yok-dokuz-eylul-un-yapay-zeka-destekli-turizm-20471490-haberi/",
+      "title": "YÖK , Dokuz Eylül ün yapay zeka destekli turizm platformunu paylaştı",
+      "snippet": "",
+      "publishedAt": "2026-11-28T12:45:00.000Z",
+      "publisher": "haberler.com",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:6cc3daa93dae",
+      "source": "gdelt",
+      "url": "https://www.thebest.gr/article/854248-poia-epaggelmata-echoun-ti-megaluteri-zitisi-stin-europi-i-thesi-tis-elladas",
+      "title": "Ποια επαγγέλματα έχουν τη μεγαλύτερη ζήτηση στην Ευρώπη",
+      "snippet": "",
+      "publishedAt": "2026-11-28T19:15:00.000Z",
+      "publisher": "thebest.gr",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:2cd7b540f318",
+      "source": "gdelt",
+      "url": "https://timesofmalta.com/article/labour-president-alex-sciberras-robert-abela-foreign-workers.1137826",
+      "title": "Labour president downplays row with Abela over foreign workers",
+      "snippet": "",
+      "publishedAt": "2026-11-28T13:45:00.000Z",
+      "publisher": "timesofmalta.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:f1e9221c6087",
+      "source": "gdelt",
+      "url": "https://www.cronista.com/internacionales/tao-lin-investigador-de-anthropic-el-empleo-desaparecera-y-los-humanos-dependeran-de-la-asistencia-social-de-los-gobiernos/",
+      "title": "Tao Lin , investigador de Anthropic : El empleo desaparecerá y los humanos dependerán de la asistencia social de los gobiernos",
+      "snippet": "",
+      "publishedAt": "2026-11-28T18:15:00.000Z",
+      "publisher": "cronista.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:a553b44ab5d7",
+      "source": "gdelt",
+      "url": "https://www.eluniverso.com/comunidad/guayaquil/colegio-javier-celebra-sus-70-anos-de-la-visita-del-papa-francisco-a-los-desafios-de-la-inteligencia-artificial-nota/",
+      "title": "Colegio Javier celebra sus 70 años : de la visita del papa Francisco a los desafíos de la inteligencia artificial",
+      "snippet": "",
+      "publishedAt": "2026-11-28T13:45:00.000Z",
+      "publisher": "eluniverso.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:2965ff87668e",
+      "source": "gdelt",
+      "url": "https://www.thehindu.com/news/national/kerala/outdated-courses-could-leave-graduates-jobless-warns-cm/article71754905.ece",
+      "title": "Outdated courses could leave graduates jobless , warns CM",
+      "snippet": "",
+      "publishedAt": "2026-11-28T15:15:00.000Z",
+      "publisher": "thehindu.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:a336762f9c5c",
+      "source": "gdelt",
+      "url": "https://www.istanbulhaber.com.tr/egitim-izleme-raporu-2026-900-bin-cocuk-nerede-haber-2323293.htm",
+      "title": "Eğitim İzleme Raporu 2026 : 900 bin çocuk nerede ?",
+      "snippet": "",
+      "publishedAt": "2026-11-28T13:30:00.000Z",
+      "publisher": "istanbulhaber.com.tr",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:0e76691b439d",
+      "source": "gdelt",
+      "url": "https://www.edp24.co.uk/news/26771337.delia-smith-calls-brakes-building-keswick-data-centre/",
+      "title": "Delia Smith calls for brakes on building Keswick data centre",
+      "snippet": "",
+      "publishedAt": "2026-11-28T14:45:00.000Z",
+      "publisher": "edp24.co.uk",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:f41337e9188e",
+      "source": "gdelt",
+      "url": "https://www.thedailystar.net/news/governance/news/pm-stresses-skills-based-tech-driven-higher-education-tackle-unemployment-4335041",
+      "title": "Tarique Rahman Skills - Based Higher Education | PM stresses skills - based , tech - driven higher education to tackle unemployment",
+      "snippet": "",
+      "publishedAt": "2026-11-28T10:30:00.000Z",
+      "publisher": "thedailystar.net",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:ca560274821a",
+      "source": "gdelt",
+      "url": "https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml",
+      "title": "Data centers não desenvolvem o país , diz Nina da Hora - 28 / 11 / 2026 - IA",
+      "snippet": "",
+      "publishedAt": "2026-11-28T08:15:00.000Z",
+      "publisher": "c-level.folha.uol.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:0cef466682e8",
+      "source": "gdelt",
+      "url": "https://www.elmostrador.cl/agenda-pais/agenda-innovacion/2026/11/28/estudiantes-chilenos-crean-un-sensor-de-co2-y-un-nebulizador-portatil-como-aprendizaje-digital/",
+      "title": "Estudiantes chilenos crean un sensor de CO₂ y un nebulizador portátil como aprendizaje digital",
+      "snippet": "",
+      "publishedAt": "2026-11-28T22:30:00.000Z",
+      "publisher": "elmostrador.cl",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:8801bfaebbec",
+      "source": "gdelt",
+      "url": "https://biz.heraldcorp.com/article/10952339",
+      "title": "野 정책사령탑 임이자 李정부 가장 큰 실패는 부동산 · 증시 … 민생에 직접 다가가 정책 발굴할 것 [ 人터뷰 ]",
+      "snippet": "",
+      "publishedAt": "2026-11-28T00:15:00.000Z",
+      "publisher": "biz.heraldcorp.com",
+      "lang": "ko"
+    },
+    {
+      "id": "gdelt:099453ae82b5",
+      "source": "gdelt",
+      "url": "https://www.corriere.it/economia/finanza/26_novembre_28/sofia-liguori-ricercatrice-dimessa-google-deepmind-cdf4b058-b8cc-444c-9f13-8897d59f3xlk.shtml",
+      "title": "Sofia Liguori , la ricercatrice che si è dimessa da Google DeepMind : « Ho capito che ero un paravento , il volto buono del diavolo »",
+      "snippet": "",
+      "publishedAt": "2026-11-28T09:45:00.000Z",
+      "publisher": "corriere.it",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:352c2a8f36e3",
+      "source": "gdelt",
+      "url": "https://hindi.webdunia.com/international-hindi-news/nikola-jurkovic-open-letter-ai-warning-2027-covid-threat-126112800004_1.html",
+      "title": "2027 में कोविड से भी बड़ा संकट ला सकता है AI : रिसर्चर के ओपन लेटर ने मचाई हलचल , जानें क्या दी चेतावनी - nikola - jurkovic - open - letter - ai - warning - 2027 - covid - threat",
+      "snippet": "",
+      "publishedAt": "2026-11-28T06:30:00.000Z",
+      "publisher": "hindi.webdunia.com",
+      "lang": "hi"
+    },
+    {
+      "id": "gdelt:ac2115d9a417",
+      "source": "gdelt",
+      "url": "https://www.fnnews.com/news/202611281032574485",
+      "title": "李대통령 , 동해 GS AIDC 착공식 참석 … 강원권 첫 메가프로젝트",
+      "snippet": "",
+      "publishedAt": "2026-11-28T04:45:00.000Z",
+      "publisher": "fnnews.com",
+      "lang": "ko"
+    },
+    {
+      "id": "huggingface:1e52228e1c5c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "title": "Trending open model: thinkingmachines/Inkling-2-Mini",
+      "snippet": "Task: image-text-to-text. 6662 likes, 211843 downloads.",
+      "publishedAt": "2026-11-17T00:26:57.000Z",
+      "score": 784,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:7bbde4382a9f",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "title": "Trending open model: unsloth/Inkling-2-Mini-GGUF",
+      "snippet": "Task: image-text-to-text. 1705 likes, 3926671 downloads.",
+      "publishedAt": "2026-11-20T13:09:48.000Z",
+      "score": 695,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:fb828fc93bb9",
+      "source": "huggingface",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "title": "Trending open model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "snippet": "Task: text-generation. 768 likes, 554366 downloads.",
+      "publishedAt": "2026-11-24T16:32:20.000Z",
+      "score": 634,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:d4687905ee9a",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 1115 likes, 1470331 downloads.",
+      "publishedAt": "2026-11-20T20:42:23.000Z",
+      "score": 378.7,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:552aaf9e3350",
+      "source": "huggingface",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "title": "Trending open model: inworld/voice-isolator",
+      "snippet": "Task: audio-to-audio. 1058 likes, 25148 downloads.",
+      "publishedAt": "2026-11-14T02:14:35.000Z",
+      "score": 351,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}

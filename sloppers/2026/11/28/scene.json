@@ -1,0 +1,151 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {
+    "type": "grid",
+    "horizon": 0.6,
+    "color": "bg",
+    "color2": "accent1"
+  },
+  "elements": [
+    {
+      "id": "dc",
+      "component": "datacenter",
+      "at": {
+        "x": 0.17,
+        "y": 0.56
+      },
+      "scale": 0.5,
+      "props": {
+        "racks": 3,
+        "lights": "busy",
+        "steam": true,
+        "fans": true
+      }
+    },
+    {
+      "id": "powerline",
+      "component": "raw",
+      "attachTo": "dc",
+      "side": "right",
+      "scale": 0.4,
+      "props": {
+        "width": 100,
+        "height": 120
+      },
+      "svg": "<path class=\"r-line\" d=\"M5,50 L40,15 L65,70 L95,30\"/><circle class=\"r-ink\" cx=\"40\" cy=\"15\" r=\"5\"/><circle class=\"r-ink\" cx=\"95\" cy=\"30\" r=\"5\"/>"
+    },
+    {
+      "id": "chips",
+      "component": "raw",
+      "attachTo": "dc",
+      "side": "top",
+      "scale": 0.8,
+      "props": {
+        "width": 220,
+        "height": 140
+      },
+      "svg": "<rect class=\"r-body\" x=\"20\" y=\"90\" width=\"180\" height=\"40\" rx=\"6\"/><circle class=\"r-ink\" cx=\"30\" cy=\"100\" r=\"4\"/><rect class=\"r-body\" x=\"35\" y=\"50\" width=\"150\" height=\"40\" rx=\"6\"/><circle class=\"r-ink\" cx=\"45\" cy=\"60\" r=\"4\"/><rect class=\"r-accent\" x=\"50\" y=\"10\" width=\"120\" height=\"40\" rx=\"6\"/><circle class=\"r-ink\" cx=\"60\" cy=\"20\" r=\"4\"/>"
+    },
+    {
+      "id": "factory",
+      "component": "raw",
+      "at": {
+        "x": 0.385,
+        "y": 0.4917
+      },
+      "scale": 0.55,
+      "props": {
+        "width": 400,
+        "height": 300
+      },
+      "svg": "<rect class=\"r-body\" x=\"60\" y=\"130\" width=\"280\" height=\"140\" rx=\"8\"/><path class=\"r-body-alt\" d=\"M60,130 Q200,55 340,130 Z\"/><path class=\"r-body-alt\" d=\"M296,118 L380,88 Q386,99 372,106 L302,136 Z\"/><rect class=\"r-shade\" x=\"130\" y=\"190\" width=\"140\" height=\"80\" rx=\"6\"/><rect class=\"r-line\" x=\"130\" y=\"190\" width=\"140\" height=\"80\" rx=\"6\"/><rect class=\"r-body\" x=\"20\" y=\"222\" width=\"110\" height=\"16\" rx=\"8\"/><path class=\"r-line\" d=\"M20,205 Q0,230 20,255\"/>"
+    },
+    {
+      "id": "worker",
+      "component": "human",
+      "at": {
+        "x": 0.385,
+        "y": 0.56
+      },
+      "scale": 0.42,
+      "props": {
+        "mood": "exhausted",
+        "pose": "shrug",
+        "holds": "none",
+        "color": "body"
+      }
+    },
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 20,
+        "height": 960
+      },
+      "svg": "<path class=\"r-thin\" stroke-dasharray=\"14 10\" d=\"M10,0 L10,960\"/>"
+    },
+    {
+      "id": "door",
+      "component": "raw",
+      "at": {
+        "x": 0.64,
+        "y": 0.482
+      },
+      "scale": 0.8,
+      "props": {
+        "width": 200,
+        "height": 300
+      },
+      "svg": "<rect class=\"r-body\" x=\"30\" y=\"15\" width=\"140\" height=\"270\" rx=\"8\"/><rect class=\"r-line\" x=\"55\" y=\"45\" width=\"90\" height=\"95\"/><rect class=\"r-line\" x=\"55\" y=\"155\" width=\"90\" height=\"95\"/><circle class=\"r-ink\" cx=\"150\" cy=\"165\" r=\"8\"/>"
+    },
+    {
+      "id": "evicted",
+      "component": "label",
+      "attachTo": "door",
+      "side": "center",
+      "scale": 0.9,
+      "rotate": -4,
+      "props": {
+        "text": "Evicted",
+        "size": "sm",
+        "kind": "plain",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": {
+        "x": 0.82,
+        "y": 0.56
+      },
+      "scale": 0.35,
+      "props": {
+        "mood": "happy",
+        "arms": "out",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "bot",
+      "side": "top",
+      "scale": 0.75,
+      "props": {
+        "text": "Pay later",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    }
+  ],
+  "alt": "Blueprint diagram split by a dashed line: on the left, a datacenter hoards glowing computer chips and a power line while an aircraft factory reaches an empty hand toward the chips and a tired worker stands in its open bay; on the right, a cheerful robot says \"Pay later\" beside a door stamped Evicted."
+}

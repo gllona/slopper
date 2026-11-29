@@ -1,0 +1,104 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"powerline\" (raw) was moved 28 px, 0 px to stay inside the artboard",
+          "\"bot\" (robot) was moved -243 px, 0 px to stay inside the artboard",
+          "\"powerline\" extends outside the safe area in the final frame (x 24…149, y 461…641)",
+          "\"worker\" extends outside the safe area in the final frame (x 419…661, y 807…1063)",
+          "\"bot\" extends outside the safe area in the final frame (x 639…1078, y 638…1052)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The two halves of the split-frame brief collapsed into one overlapping cluster — factory, worker, door, evicted stamp, and robot all pile on top of each other near the bottom-right, with the powerline floating disconnected and two elements clipping the safe area — so despite a clean blueprint style, the joke takes too long to parse. Fail.",
+        "revisionNotes": [
+          "Rebuild the split-frame layout: factory/worker cluster and door/bot/evicted cluster are fused together with no gap. Anchor door to right-third with a ~150px clear margin from the factory shape so the two halves read as separate vignettes.",
+          "Reconnect \"powerline\" to the datacenter (attachTo dc, side left) and scale to ~0.8 — it currently floats disconnected at the far-left edge, outside the safe area, and reads as random chevrons, not a power line.",
+          "Pull \"bot\" inward from the right edge (its arm clips to x~1078, outside the safe area) and pull \"worker\"'s feet up from the bottom edge (clips to y~1063) so nothing is cropped on a phone screen.",
+          "Give the factory a recognizable wing/fuselage raw shape — right now it's a generic pentagon-roofed house and doesn't read as an aircraft factory at all.",
+          "Rotate the \"Evicted\" stamp to 0°/-5° and move it off the robot's arm joint; the current -10° slant plus the overlapping yellow arm circle makes it slow to read.",
+          "Change worker's pose from arms-out (identical silhouette to the robot's arms-out) to a closed-arm shrug so the tired human and cheerful robot read as visually distinct, not mirrored twins."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"powerline\" extends outside the safe area in the final frame (x 21…122, y 600…736)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The two halves of the joke (hoarded chips/empty-handed factory, and robot evicting a tenant) are individually legible, but a garbled, scribble-like rendering of the factory shape and a bottom-heavy composition with a huge empty top half keep this from reading cleanly — not ready to publish as is.",
+        "revisionNotes": [
+          "Fix the \"factory\" raw shape behind the worker: it renders as broken, overlapping jagged scribbles instead of a hangar reaching an empty hand toward the chips — the core metaphor element is unreadable. Redraw as a clean silhouette with a visible wing and open bay.",
+          "Pull the \"powerline\" zigzag inward so it stays inside the safe area (lint flags x 21-122, y 600-736 exiting the frame) — shrink scale or shift the offset.",
+          "Recenter the composition vertically: all elements sit in the bottom ~35% of the frame leaving the top half empty grid. Raise dc/factory/worker/door/bot anchors from y≈0.78 toward y≈0.55.",
+          "Move the \"Evicted\" label fully onto the door face; it currently overlaps the robot's outstretched arm/hand. Reduce the offset or rotate less so it doesn't bridge into the robot's space.",
+          "Add a visual divider (e.g., a thin vertical line down the middle) between the datacenter/factory half and the door/robot half so the split-frame reads as one intentional diptych rather than two floating clusters.",
+          "The blueprint grid-on-blue palette has appeared in at least two of the last twelve sloppers; vary the accent color or background treatment to feel fresher next time."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The right half (robot cheerfully saying 'Pay later' beside an EVICTED door) lands instantly, but the left half's aircraft-factory-and-worker cluster is visually muddled and the composition, polish, and novelty are all middling — this doesn't clear the bar yet.",
+        "revisionNotes": [
+          "The factory shape is illegible: its hangar/roof overlaps the worker's crate props, so 'aircraft factory' doesn't read. Give the factory a distinct silhouette (visible roof peak + hangar door) separate from the worker, and place the worker clearly in its doorway instead of through it.",
+          "The powerline zigzag crosses the worker's head/arm; reattach it lower on the datacenter's right edge so it arcs toward the chips without crossing the worker.",
+          "Scale the 'Evicted' label up to size 'md' and reduce rotation to about -2°; at sm/0.9 it reads small and slanted next to the much larger 'Pay later' bubble.",
+          "Left half (datacenter, chips, powerline, factory, worker) is dense while the right half (door, robot) has lots of empty space; spread the left elements out or shift the door/robot pair toward the divider to balance the split.",
+          "This blueprint palette + down-the-middle split composition + robot cast closely echoes recent pieces (e.g. the cream/dark split-frame and other blue blueprint entries); vary the background color pairing or composition to stand out.",
+          "Add one small distinguishing prop on the factory (e.g. a wing or propeller silhouette) so it reads as an aircraft factory rather than a generic warehouse."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    }
+  ]
+}
