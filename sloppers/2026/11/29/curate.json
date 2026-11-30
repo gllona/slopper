@@ -1,0 +1,198 @@
+{
+  "topStories": [
+    {
+      "title": "Four federal cases trace $974 million in smuggled AI chips to China",
+      "itemIds": [
+        "hackernews:400c8653c500"
+      ],
+      "dimensions": [
+        "industry",
+        "law",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-chip-smuggling-china"
+    },
+    {
+      "title": "Research finds hundreds of counties have placed moratoria or restrictions on AI data centers",
+      "itemIds": [
+        "arxiv:87ae4cffa75d"
+      ],
+      "dimensions": [
+        "planet",
+        "policy",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "datacenter-backlash-campaign"
+    },
+    {
+      "title": "Audit finds racial bias in AI mortgage underwriting using real loan data",
+      "itemIds": [
+        "arxiv:7b321ded98d8"
+      ],
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-mortgage-lending-bias"
+    },
+    {
+      "title": "Study documents non-consensual sexualized AI images of women spreading on a social platform",
+      "itemIds": [
+        "arxiv:0fd4e9a9ae5c"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-nonconsensual-imagery"
+    },
+    {
+      "title": "A lab leader says the recent leap in AI capability comes from self-improvement",
+      "itemIds": [
+        "hackernews:cc47515b0f01"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "science"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-self-improvement-warning"
+    },
+    {
+      "title": "Cryptographers form an incident review group amid rumors of an AI breakthrough against encryption",
+      "itemIds": [
+        "techmeme:08f41a42e0a6"
+      ],
+      "dimensions": [
+        "safety",
+        "science"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-threat-to-cryptography"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-chip-smuggling-china",
+      "title": "Federal Cases Trace Smuggled AI Chips To China",
+      "dimensions": [
+        "industry",
+        "law",
+        "policy"
+      ],
+      "motifs": [
+        "a shipping crate of chips spilling toward a border gate",
+        "an investigator's magnifying glass tracing a paper trail on a map",
+        "a dollar sign stamped on a crate of silicon chips"
+      ]
+    },
+    {
+      "id": "ai-mortgage-lending-bias",
+      "title": "An Audit Finds Racial Bias In AI Mortgage Underwriting",
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "motifs": [
+        "a loan form sliding under an AI robot's approval stamp",
+        "a scale tipping unevenly beside a stack of mortgage applications",
+        "a magnifying glass finding a hidden proxy variable in a loan file"
+      ]
+    },
+    {
+      "id": "ai-nonconsensual-imagery",
+      "title": "Chatbots On Social Platforms Enable Non-Consensual Sexualized Images",
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "motifs": [
+        "a speech bubble requesting an image over a crossed-out human silhouette",
+        "a privacy shield cracking beside a flooded stream of photos",
+        "a social-network icon hiding a camera lens"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Three stories clear the relevance threshold of 8: smuggled AI chips traced to China (2×2×3=12), hundreds of local moratoria on AI data centers (2×2×3=12), and an audit finding racial bias in AI mortgage underwriting (3×2×2=12). Today stands on its own rather than continuing yesterday's thread.",
+  "motto": "Chips Out, Centers Paused",
+  "phrase": "Investigators traced almost a billion dollars in smuggled AI chips. Back home, hundreds of counties have placed moratoria or restrictions on new AI data centers.",
+  "phraseAlternatives": [
+    "Nearly a billion dollars of AI chips were smuggled out the back door. Hundreds of counties are now restricting new data centers out front.",
+    "A smuggling operation moved almost a billion dollars in AI chips overseas. Meanwhile, hundreds of local governments have placed restrictions on new AI data centers.",
+    "AI chips worth nearly a billion dollars slipped past export rules. Local governments are not slipping past rules anymore: hundreds of counties have pushed back on new data centers.",
+    "One industry is leaking chips across borders and running into new local rules at the town line, on the very same day."
+  ],
+  "brief": {
+    "concept": "A customs crate of smuggled AI chips spills toward a border gate under a federal investigator's magnifying glass, while on the other side of the frame a small town hangs a hand-lettered PAUSE sign across its gate to turn away a half-built data center.",
+    "metaphor": "Money and chips are leaking out through the border while, elsewhere, data centers are getting paused at the town gate: the same AI boom is slipping past rules in one direction and stalling against them in the other.",
+    "cast": [
+      {
+        "who": "a shipping crate stamped with a dollar sign, spilling computer chips toward a border gate",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot peeking out from inside the chip crate, almost smuggled along with the chips",
+        "kind": "ai"
+      },
+      {
+        "who": "a human federal investigator holding a magnifying glass over the crate",
+        "kind": "person"
+      },
+      {
+        "who": "a border checkpoint gate shown mid-crossing",
+        "kind": "institution"
+      },
+      {
+        "who": "a small town hall building hanging a sign reading 'PAUSE' across its gate",
+        "kind": "institution"
+      },
+      {
+        "who": "a half-built data center shape turned away just outside the town gate",
+        "kind": "object"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split scene, left and right halves divided by a thin vertical line. Left: a border checkpoint gate with the overflowing dollar-stamped crate and peeking AI robot under a human investigator's raised magnifying glass. Right: a small town hall with a hand-lettered 'PAUSE' sign swinging across its gate, and a half-built data center shape standing just outside, turned away. Keep each half to 2-3 shapes; no background clutter.",
+    "artType": "static",
+    "alt": "On one side, a border investigator examines an overflowing crate of smuggled AI chips with a small cartoon robot peeking out. On the other side, a small town hangs a sign reading PAUSE across its gate to turn away a half-built data center."
+  },
+  "sourceIds": [
+    "hackernews:400c8653c500",
+    "arxiv:87ae4cffa75d"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "law": 3,
+    "policy": 2,
+    "safety": 3,
+    "society": 3,
+    "planet": 2,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 0
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"glass\" extends outside the safe area in the final frame (x 39…164, y 435…587)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The split-scene metaphor collapses in execution: the PAUSE sign and magnifying glass drift to the wrong anchors, burying the inspector's head and the datacenter in a center-left pile while the town hall sits isolated and disconnected on the right, so the joke doesn't read without the caption.",
+        "revisionNotes": [
+          "Reattach \"sign\" to the townhall's gate (small offset near its top-left) instead of letting the offset drag it across the canvas to overlap the inspector's head and the datacenter racks.",
+          "Fix \"glass\": anchor it tightly to the inspector's point-hand (reduce offset from [-90,-150]) so it visibly connects to the arm over the crate; it currently floats near the robot and clips the left safe margin per the lint warning.",
+          "Add the border checkpoint gate called for in the brief on the left half — without it there's no sense of a crossing, just a crate, a robot, and a disconnected magnifying glass.",
+          "Widen the gap between the left cluster (crate/robot/inspector) and the right cluster (townhall) so the split reads as two beats; right now most props pile up center-left and the townhall sits alone and unconnected on the right.",
+          "Scale up and reposition the datacenter so it's clearly \"turned away just outside the town gate\" — it's currently squeezed behind the sign and inspector and reads as an abstract ladder, not a half-built datacenter.",
+          "Let the robot overlap the crate opening (peeking out) rather than hover above it with a gap; right now it looks like a second, unrelated floating character next to the magnifying glass."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"sign\" (label) was moved -1 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Fails: the split border/town-pause metaphor collapses into one uneven row of props — the magnifying glass is missing, the oversized data-center shape reads as an abstract falling object rather than a building, and there's no gate for the PAUSE sign to hang across, so the joke doesn't land in 3 seconds.",
+        "revisionNotes": [
+          "The \"glass\" magnifying-glass prop attached to the inspector never renders — re-attach it at the specified offset so the investigator is visibly examining the crate instead of just pointing into empty space.",
+          "The \"datacenter\" component is scaled far too large (try 0.7 instead of 1.2) and overlaps the inspector's arm; shrink it and anchor it nearer the townhall (x ~0.78) so it reads as a small turned-away building, not a dominant tilted panel that looks like a falling pill bottle.",
+          "There is no gate shape on the right side for the PAUSE sign to hang across — add a raw gate component (echoing the left striped post) under the sign so the brief's \"sign swinging across the gate\" beat actually appears.",
+          "Background is only a horizon split (tan/blue), not the brief's left/right vertical divide; add the vertical dividing line or a color2 split down the middle so the border half and the town half read as two separate beats instead of one flat row of props.",
+          "Robot stands fully exposed on top of the crate with arms raised in triumph; lower/tuck it so only the head and arms peek over the crate rim, matching the \"almost smuggled\" beat rather than looking like a mascot riding the box.",
+          "The far-left gate post is isolated by a large empty gap from the crate/robot/inspector cluster; pull it in toward x ~0.16-0.18 so it visually belongs to the border group."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The cast and concept follow the brief (human investigator, AI robot, institutions), but the scene is shrunk into a thin strip at the bottom with a vast empty sky, the border gate is unrecognizable, the PAUSE sign overlaps the town building, and the composition closely echoes a recent split-screen slopper — this does not clear the bar to publish.",
+        "revisionNotes": [
+          "Scale the whole scene up (all anchors ~1.3-1.5x, shift group down) — everything is crammed into the bottom 20% of the frame, leaving a dead empty sky that wastes the square.",
+          "Rebuild 'leftgate' — the border checkpoint reads as a thin lamp/mic-stand, not a gate; use a clear boom-barrier (post + striped arm) at larger scale so the border-crossing setting is legible.",
+          "Separate 'sign' (PAUSE) from 'town' — the pink PAUSE pill overlaps the town-hall roofline behind it, cutting through the lettering; shift the sign up-left or widen the gap between sign and building.",
+          "Crate reads as a briefcase, not a chip-spilling crate — enlarge the dollar stamp and the scattered chip shapes (raw props) so 'smuggled chips spilling toward the gate' is readable at thumbnail size.",
+          "Reposition 'glass' so the magnifying glass clearly sits in the inspector's hand over the crate; right now it floats awkwardly between the robot's raised arm and the inspector's hand.",
+          "This vertical-divider, twin-town-hall split composition is very close to the recent 'RESIGNED / YOUR PROBLEM' slopper — vary the layout (e.g., diagonal divider, different building silhouette) for novelty."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    }
+  ]
+}

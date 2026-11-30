@@ -1,0 +1,43 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: 'hundreds of counties have quietly banned the data centers' — source says counties 'adopted 603 moratoria and other restrictions in 445 different counties,' not an outright ban, and says nothing about this being done 'quietly'.",
+          "suggestion": "Match the source's nature of the claim: replace 'quietly banned' with 'placed moratoria or restrictions on' (drop 'quietly', which is an unsupported added characterization).",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: 'the data centers those chips were meant to power' — neither source states that the specific smuggled chips were intended to power the domestic data centers now facing local restrictions; this asserts an unsupported causal/intended link between the two unrelated stories.",
+          "suggestion": "Remove the implied intended-use link, e.g. 'the kind of data centers that same AI boom keeps trying to build' or simply present the two facts side by side without asserting the chips were 'meant to power' those specific centers.",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase attributes the full '$974M' figure to 'smuggled AI chips' alone, while the source title is 'Four federal cases trace $974M in Nvidia chips and servers to China' (chips and servers combined).",
+          "suggestion": "Say 'chips and servers' or 'AI hardware' instead of 'chips' alone to match the source total.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase says \"smuggled AI chips\" while the source title states \"$974M in Nvidia chips and servers\"",
+          "suggestion": "Optionally adjust phrase to 'chips and servers' for full precision, though current wording is not inaccurate.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

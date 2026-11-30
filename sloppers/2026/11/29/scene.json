@@ -1,0 +1,124 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "split",
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "crate",
+      "component": "raw",
+      "at": {
+        "x": 0.176,
+        "y": 0.659
+      },
+      "scale": 1,
+      "props": {
+        "width": 240,
+        "height": 260
+      },
+      "svg": "<rect x=\"20\" y=\"70\" width=\"200\" height=\"150\" rx=\"14\" class=\"r-body\"/><rect x=\"112\" y=\"78\" width=\"16\" height=\"130\" rx=\"8\" class=\"r-accent\"/><path d=\"M90 100 q0 -26 30 -26 q30 0 30 22 q0 20 -30 24 q-30 4 -30 24 q0 22 30 22 q30 0 30 -20\" class=\"r-line\"/><rect x=\"30\" y=\"205\" width=\"22\" height=\"16\" rx=\"4\" class=\"r-body-alt\"/><rect x=\"8\" y=\"225\" width=\"20\" height=\"15\" rx=\"4\" class=\"r-body-alt\" transform=\"rotate(-10 18 232)\"/><rect x=\"55\" y=\"222\" width=\"20\" height=\"15\" rx=\"4\" class=\"r-body-alt\" transform=\"rotate(8 65 229)\"/><rect x=\"30\" y=\"240\" width=\"18\" height=\"14\" rx=\"4\" class=\"r-body-alt\" transform=\"rotate(-18 39 247)\"/>"
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "attachTo": "crate",
+      "side": "top",
+      "offset": [
+        0,
+        20
+      ],
+      "scale": 0.4,
+      "props": {
+        "mood": "surprised",
+        "arms": "up",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "inspector",
+      "component": "human",
+      "at": {
+        "x": 0.421,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "neutral",
+        "pose": "point",
+        "holds": "none",
+        "kind": "adult",
+        "color": "body"
+      }
+    },
+    {
+      "id": "glass",
+      "component": "raw",
+      "attachTo": "inspector",
+      "side": "left",
+      "offset": [
+        -90,
+        -150
+      ],
+      "scale": 1,
+      "rotate": -25,
+      "props": {
+        "width": 110,
+        "height": 150
+      },
+      "svg": "<circle cx=\"55\" cy=\"50\" r=\"38\" class=\"r-body-alt\"/><rect x=\"46\" y=\"86\" width=\"18\" height=\"58\" rx=\"8\" class=\"r-ink\" transform=\"rotate(18 55 86)\"/>"
+    },
+    {
+      "id": "datacenter",
+      "component": "datacenter",
+      "at": {
+        "x": 0.63,
+        "y": 0.78
+      },
+      "scale": 1,
+      "rotate": -5,
+      "flip": true,
+      "props": {
+        "racks": 2,
+        "lights": "off",
+        "steam": false,
+        "fans": false
+      }
+    },
+    {
+      "id": "townhall",
+      "component": "raw",
+      "at": {
+        "x": 0.84,
+        "y": 0.641
+      },
+      "scale": 1,
+      "props": {
+        "width": 180,
+        "height": 300
+      },
+      "svg": "<path d=\"M10 85 L90 15 L170 85 Z\" class=\"r-body\"/><rect x=\"20\" y=\"85\" width=\"140\" height=\"180\" class=\"r-body-alt\"/><rect x=\"42\" y=\"100\" width=\"12\" height=\"160\" class=\"r-line\"/><rect x=\"126\" y=\"100\" width=\"12\" height=\"160\" class=\"r-line\"/><rect x=\"75\" y=\"195\" width=\"30\" height=\"70\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "sign",
+      "component": "label",
+      "attachTo": "townhall",
+      "side": "left",
+      "offset": [
+        -60,
+        -120
+      ],
+      "scale": 1,
+      "props": {
+        "text": "PAUSE",
+        "kind": "sign",
+        "size": "lg",
+        "color": "text"
+      }
+    }
+  ],
+  "alt": "A border investigator points a magnifying glass at an overflowing crate of smuggled computer chips with a small robot peeking out of it, while on the other side of the image a town hall hangs a sign reading PAUSE to turn away a half-built, powered-down data center."
+}
