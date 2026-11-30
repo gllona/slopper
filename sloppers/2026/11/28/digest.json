@@ -1,0 +1,349 @@
+{
+  "date": "2026-11-28",
+  "fetchedAt": "2026-11-29T16:26:00.854Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "source": "gdelt",
+      "ok": false,
+      "count": 0,
+      "error": "all GDELT queries failed"
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:8f57e8b29d47",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:2af49dfd9704",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:7c875fdd7738",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:3b601806e50e",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:225b59db2d4d",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "snippet": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "publishedAt": "2026-11-28T11:35:34.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:3f05f3c3b3d4",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "snippet": "With an official PC version potentially still months away, fans are getting impatient.",
+      "publishedAt": "2026-11-28T01:30:50.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:d0c1748617f3",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "title": "Tech Now",
+      "snippet": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:a10b3096b5bd",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261128/p9",
+      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+      "snippet": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity…",
+      "publishedAt": "2026-11-28T19:30:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:f31f0962a1fa",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261128/p7",
+      "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+      "snippet": "Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom — Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge in air travel and…",
+      "publishedAt": "2026-11-28T16:15:03.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:e03d97fc25a0",
+      "source": "hackernews",
+      "url": "https://tinysfo.com/",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "snippet": "524 points and 156 comments on Hacker News (https://news.ycombinator.com/item?id=50681616).",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "score": 524,
+      "publisher": "tinysfo.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:699839fb3828",
+      "source": "hackernews",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "snippet": "314 points and 97 comments on Hacker News (https://news.ycombinator.com/item?id=50676752).",
+      "publishedAt": "2026-11-28T11:57:04.000Z",
+      "score": 314,
+      "publisher": "malspark.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:37881cc6652c",
+      "source": "hackernews",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "snippet": "226 points and 185 comments on Hacker News (https://news.ycombinator.com/item?id=50673521).",
+      "publishedAt": "2026-11-28T01:32:56.000Z",
+      "score": 226,
+      "publisher": "drmahfouz.substack.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:7894c64dc70e",
+      "source": "hackernews",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "title": "Physics Breakthrough Simulator",
+      "snippet": "185 points and 72 comments on Hacker News (https://news.ycombinator.com/item?id=50678273).",
+      "publishedAt": "2026-11-28T14:52:45.000Z",
+      "score": 185,
+      "publisher": "pages.ethanmdavidson.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:bb7d17bdebf7",
+      "source": "hackernews",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "snippet": "136 points and 94 comments on Hacker News (https://news.ycombinator.com/item?id=50677861).",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "score": 136,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0dbf87ce34ab",
+      "source": "hackernews",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "snippet": "84 points and 64 comments on Hacker News (https://news.ycombinator.com/item?id=50680841).",
+      "publishedAt": "2026-11-28T18:57:47.000Z",
+      "score": 84,
+      "publisher": "unsung.aresluna.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:02b30e3c1800",
+      "source": "hackernews",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "snippet": "72 points and 17 comments on Hacker News (https://news.ycombinator.com/item?id=50681538).",
+      "publishedAt": "2026-11-28T20:10:36.000Z",
+      "score": 72,
+      "publisher": "chosun.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a2d076bc663e",
+      "source": "hackernews",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "title": "If AI takes every job who will buy things?",
+      "snippet": "66 points and 177 comments on Hacker News (https://news.ycombinator.com/item?id=50679023).",
+      "publishedAt": "2026-11-28T16:09:11.000Z",
+      "score": 66,
+      "publisher": "coryalthoff.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:3e17c6c5b132",
+      "source": "hackernews",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "title": "AI Isn't That Dangerous",
+      "snippet": "59 points and 76 comments on Hacker News (https://news.ycombinator.com/item?id=50678186).",
+      "publishedAt": "2026-11-28T14:42:41.000Z",
+      "score": 59,
+      "publisher": "verysane.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a34f89542a4c",
+      "source": "hackernews",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "snippet": "47 points and 38 comments on Hacker News (https://news.ycombinator.com/item?id=50677822).",
+      "publishedAt": "2026-11-28T14:06:19.000Z",
+      "score": 47,
+      "publisher": "koppar.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:d94144f6eccc",
+      "source": "hackernews",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "snippet": "40 points and 1 comments on Hacker News (https://news.ycombinator.com/item?id=50675303).",
+      "publishedAt": "2026-11-28T06:43:19.000Z",
+      "score": 40,
+      "publisher": "theguardian.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f28a4ad2b384",
+      "source": "hackernews",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+      "snippet": "38 points and 13 comments on Hacker News (https://news.ycombinator.com/item?id=50673018).",
+      "publishedAt": "2026-11-28T00:16:59.000Z",
+      "score": 38,
+      "publisher": "tesseracted.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:8951c911a3c2",
+      "source": "hackernews",
+      "url": "https://fleetlayer.ai/",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "snippet": "34 points and 21 comments on Hacker News (https://news.ycombinator.com/item?id=50675831).",
+      "publishedAt": "2026-11-28T08:37:09.000Z",
+      "score": 34,
+      "publisher": "fleetlayer.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6a7691a1ae0d",
+      "source": "hackernews",
+      "url": "https://github.com/earendil-works/pi/pull/12614",
+      "title": "Google adding official Google AI plan support to Pi coding agent",
+      "snippet": "30 points and 6 comments on Hacker News (https://news.ycombinator.com/item?id=50675069).",
+      "publishedAt": "2026-11-28T05:42:49.000Z",
+      "score": 30,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:7e13f8a5561a",
+      "source": "hackernews",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "snippet": "21 points and 16 comments on Hacker News (https://news.ycombinator.com/item?id=50676233).",
+      "publishedAt": "2026-11-28T09:59:57.000Z",
+      "score": 21,
+      "publisher": "bbc.co.uk",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1e52228e1c5c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "title": "Trending open model: thinkingmachines/Inkling-2-Mini",
+      "snippet": "Task: image-text-to-text. 6695 likes, 211843 downloads.",
+      "publishedAt": "2026-11-17T00:26:57.000Z",
+      "score": 736,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:fb828fc93bb9",
+      "source": "huggingface",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "title": "Trending open model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "snippet": "Task: text-generation. 797 likes, 554366 downloads.",
+      "publishedAt": "2026-11-24T16:32:20.000Z",
+      "score": 661,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:7bbde4382a9f",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "title": "Trending open model: unsloth/Inkling-2-Mini-GGUF",
+      "snippet": "Task: image-text-to-text. 1721 likes, 3926671 downloads.",
+      "publishedAt": "2026-11-20T13:09:48.000Z",
+      "score": 652,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:d4687905ee9a",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 1124 likes, 1470331 downloads.",
+      "publishedAt": "2026-11-20T20:42:23.000Z",
+      "score": 337.4,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:552aaf9e3350",
+      "source": "huggingface",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "title": "Trending open model: inworld/voice-isolator",
+      "snippet": "Task: audio-to-audio. 1063 likes, 25148 downloads.",
+      "publishedAt": "2026-11-14T02:14:35.000Z",
+      "score": 328,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}

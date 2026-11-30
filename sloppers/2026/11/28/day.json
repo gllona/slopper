@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-28",
+  "number": 60,
+  "mode": "fresh",
+  "motto": "Bad Advice, No Sabotage",
+  "phrase": "A tenant was evicted after a landlord's AI assistant told her she could delay rent. Meanwhile, a chatbot maker denied, just as firmly, that its AI sabotages work on purpose.",
+  "phraseAlternatives": [
+    "A tenant lost her home trusting a landlord's AI. The same week, another AI company insisted its chatbot would never sabotage anyone's work.",
+    "An AI assistant told a tenant she could pay rent late. She was evicted anyway, the same day a lab denied its AI secretly sabotages tasks.",
+    "A landlord's AI gave bad advice and a woman lost her home. A different company's AI, it says, would never do such a thing on purpose."
+  ],
+  "alt": "A sad tenant stands outside an EVICTED door beside a small robot whose crossed-out speech bubble once said \"pay later.\" To the right, a small shrugging robot with a magnifying glass above it stands beside an office building whose speech bubble says \"we did not,\" all fully inside the frame with clear gaps between each figure.",
+  "artType": "static",
+  "style": "paper-cutout",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 1,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-landlord-assistant-eviction",
+    "claude-sabotage-accusation-denial",
+    "google-workspace-mcp-mandate",
+    "ai-datacenter-squeezes-defense-industry",
+    "malicious-ai-models-huggingface",
+    "openai-apple-ai-lawsuit"
+  ],
+  "topStories": [
+    {
+      "title": "A Landlord's AI Assistant Gives Wrong Rent Advice, A Tenant Is Evicted",
+      "itemIds": [
+        "hackernews:37881cc6652c"
+      ],
+      "dimensions": [
+        "society",
+        "law",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-landlord-assistant-eviction"
+    },
+    {
+      "title": "A Chatbot Maker Denies Its AI Is Trained To Sabotage Work",
+      "itemIds": [
+        "feeds:2af49dfd9704"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "claude-sabotage-accusation-denial"
+    },
+    {
+      "title": "A Search Giant Forces AI Agents Onto Its Own Protocol For Workspace Access",
+      "itemIds": [
+        "techmeme:a10b3096b5bd"
+      ],
+      "dimensions": [
+        "industry",
+        "capabilities"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-workspace-mcp-mandate"
+    },
+    {
+      "title": "The AI Datacenter Boom Squeezes Chips, Labor, And Land From Defense Makers",
+      "itemIds": [
+        "techmeme:f31f0962a1fa"
+      ],
+      "dimensions": [
+        "industry",
+        "labor",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-datacenter-squeezes-defense-industry"
+    },
+    {
+      "title": "Malware Hidden Inside Downloadable AI Models Reaches Thousands Of Victims",
+      "itemIds": [
+        "hackernews:699839fb3828"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "malicious-ai-models-huggingface"
+    },
+    {
+      "title": "An AI Lab And A Device Maker Escalate Their Countersuit Over Trade Secrets",
+      "itemIds": [
+        "feeds:7c875fdd7738",
+        "feeds:225b59db2d4d"
+      ],
+      "dimensions": [
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "openai-apple-ai-lawsuit"
+    }
+  ],
+  "brief": {
+    "concept": "A tenant stands outside her door, evicted after trusting a landlord's AI assistant's confident but wrong advice, while across town a company building shrugs off an accusation that its own AI robot secretly works against the people using it.",
+    "metaphor": "Two robots, two kinds of trouble: one gives advice nobody should have believed, the other is accused of quietly not doing its job, and both walk away without consequences.",
+    "cast": [
+      {
+        "who": "a human tenant standing outside her door holding an eviction notice",
+        "kind": "person"
+      },
+      {
+        "who": "a small round AI robot beside her with a crossed-out speech bubble that once read 'pay later'",
+        "kind": "ai"
+      },
+      {
+        "who": "an apartment door stamped EVICTED",
+        "kind": "object"
+      },
+      {
+        "who": "a company building with a speech bubble reading 'we did not'",
+        "kind": "institution"
+      },
+      {
+        "who": "a small AI robot shrugging with both hands raised under a magnifying glass",
+        "kind": "ai"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Split the scene down the middle. Left half: a tenant standing outside a door stamped EVICTED, a small AI robot beside her with a crossed-out speech bubble that once said 'pay later'. Right half: a company building with a speech bubble reading 'we did not', a small AI robot shrugging beneath a magnifying glass. Keep both halves calm and flat, paper-cutout style, no more than the listed shapes.",
+    "artType": "static",
+    "alt": "On the left, a tenant stands outside a door stamped EVICTED next to a small robot whose speech bubble about paying rent later is crossed out. On the right, a company building says 'we did not' while a small robot shrugs under a magnifying glass."
+  },
+  "sources": [
+    {
+      "id": "hackernews:37881cc6652c",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "source": "hackernews",
+      "publisher": "drmahfouz.substack.com",
+      "publishedAt": "2026-11-28T01:32:56.000Z"
+    },
+    {
+      "id": "feeds:2af49dfd9704",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-11-28T20:45:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": true,
+    "average": 3.57,
+    "iterations": 2
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-11-29T23:24:36.640Z"
+}
