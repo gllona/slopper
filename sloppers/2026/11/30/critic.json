@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"human\" extends outside the safe area in the final frame (x 735…1037, y 523…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 5,
+          "kindness": 5
+        },
+        "verdict": "Reads clearly and looks polished in a fresh paper-cutout style, but the core brake/throttle metaphor was flattened into generic cheer/shrug poses plus text labels, and a few prop and safe-area details slipped — still a pass.",
+        "revisionNotes": [
+          "Give the robot an actual lever/throttle prop to push and the human a brake-lever prop to pull, as the brief specifies — right now both are just miming (arms-up cheer, open-arm shrug) with no shared mechanism, so the 'pushing vs. pulling the same curve' joke relies entirely on the FASTER/SLOWER tags.",
+          "Anchor the chart so it visibly connects to the lever(s) the two figures are working (e.g. attach the curve's base between robot and human) instead of floating alone at the top — right now it reads as disconnected decor.",
+          "Scale the padlock up slightly and add a visible crack/patch line so 'cracked padlock patching itself' is legible; at current scale (0.9, ~90x110) it just reads as a plain closed lock.",
+          "Human figure (x 735-1037) sits right at the safe-area edge per lint warning — nudge its anchor left by ~20-30px or drop scale to 0.7 so the hand clears the margin.",
+          "Add the thin vertical dividing line between the left (building/bubbles/padlock) and right (chart/robot/human) groups called for in the composition brief; currently there's no visual separator, so the two-panel structure isn't explicit."
+        ]
+      },
+      "average": 3.86,
+      "passed": true
+    }
+  ]
+}

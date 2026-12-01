@@ -1,0 +1,148 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {
+    "type": "split",
+    "horizon": 0.78
+  },
+  "elements": [
+    {
+      "id": "building",
+      "component": "datacenter",
+      "at": {
+        "x": 0.21,
+        "y": 0.78
+      },
+      "scale": 0.7,
+      "props": {
+        "racks": 3,
+        "lights": "busy"
+      }
+    },
+    {
+      "id": "padlock",
+      "component": "raw",
+      "attachTo": "building",
+      "side": "right",
+      "offset": [
+        10,
+        -30
+      ],
+      "scale": 0.9,
+      "props": {
+        "width": 90,
+        "height": 110
+      },
+      "svg": "<rect x=\"15\" y=\"45\" width=\"60\" height=\"55\" rx=\"10\" class=\"r-paper\"/><path d=\"M27 45 V32 a16 16 0 0 1 32 0 V45\" class=\"r-line\"/><line x1=\"30\" y1=\"60\" x2=\"55\" y2=\"85\" class=\"r-thin\"/><rect x=\"33\" y=\"68\" width=\"24\" height=\"12\" rx=\"5\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "bubblecorrection",
+      "component": "speech-bubble",
+      "attachTo": "building",
+      "side": "top",
+      "offset": [
+        0,
+        -20
+      ],
+      "scale": 0.85,
+      "props": {
+        "text": "JUST THEORY",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "sm"
+      }
+    },
+    {
+      "id": "bubbleclaim",
+      "component": "speech-bubble",
+      "attachTo": "bubblecorrection",
+      "side": "top",
+      "offset": [
+        0,
+        -15
+      ],
+      "scale": 0.85,
+      "props": {
+        "text": "BROKE IT",
+        "kind": "speech",
+        "tail": "none",
+        "size": "lg"
+      }
+    },
+    {
+      "id": "chart",
+      "component": "chart",
+      "at": {
+        "x": 0.67,
+        "y": 0.15
+      },
+      "scale": 0.6,
+      "props": {
+        "type": "line",
+        "values": [
+          0.1,
+          0.2,
+          0.35,
+          0.5,
+          0.7,
+          0.9
+        ],
+        "highlight": "last",
+        "arrow": true,
+        "frame": true
+      }
+    },
+    {
+      "id": "robot",
+      "component": "robot",
+      "at": {
+        "x": 0.57,
+        "y": 0.78
+      },
+      "scale": 0.8,
+      "props": {
+        "mood": "proud",
+        "arms": "up"
+      }
+    },
+    {
+      "id": "labelfast",
+      "component": "label",
+      "attachTo": "robot",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "FASTER",
+        "size": "md",
+        "kind": "tag"
+      }
+    },
+    {
+      "id": "human",
+      "component": "human",
+      "at": {
+        "x": 0.82,
+        "y": 0.78
+      },
+      "scale": 0.75,
+      "props": {
+        "mood": "worried",
+        "pose": "shrug",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "labelslow",
+      "component": "label",
+      "attachTo": "human",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "SLOWER",
+        "size": "md",
+        "kind": "tag"
+      }
+    }
+  ],
+  "alt": "A lab building's speech bubbles shrink from a bold BROKE IT claim down to a small JUST THEORY correction, beside a patched padlock. On the right, a rising chart hovers above a proud robot tagged FASTER and, standing apart, a worried, shrugging researcher tagged SLOWER."
+}
