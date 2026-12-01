@@ -1,0 +1,646 @@
+{
+  "date": "2026-11-29",
+  "fetchedAt": "2026-12-01T00:15:59.569Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "source": "gdelt",
+      "ok": false,
+      "count": 0,
+      "error": "all GDELT queries failed"
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 40
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:b0f15c006da9",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees…",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:a3fee5fc8afb",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "snippet": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:400c8653c500",
+      "source": "hackernews",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "snippet": "322 points and 156 comments on Hacker News (https://news.ycombinator.com/item?id=50690625).",
+      "publishedAt": "2026-11-29T18:28:11.000Z",
+      "score": 322,
+      "publisher": "ailately.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:e83e3f33e3f5",
+      "source": "hackernews",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "snippet": "254 points and 84 comments on Hacker News (https://news.ycombinator.com/item?id=50689903).",
+      "publishedAt": "2026-11-29T17:12:02.000Z",
+      "score": 254,
+      "publisher": "arxiv.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:3289ff63ea3c",
+      "source": "hackernews",
+      "url": "https://pequalnp.com/pnp",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "snippet": "94 points and 87 comments on Hacker News (https://news.ycombinator.com/item?id=50687817).",
+      "publishedAt": "2026-11-29T13:43:04.000Z",
+      "score": 94,
+      "publisher": "pequalnp.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:8bae220a554f",
+      "source": "hackernews",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "title": "Porting Old Llamasoft Games to iOS",
+      "snippet": "47 points and 10 comments on Hacker News (https://news.ycombinator.com/item?id=50693631).",
+      "publishedAt": "2026-11-29T23:37:49.000Z",
+      "score": 47,
+      "publisher": "blog.gingerbeardman.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6e1a726c4b3b",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "snippet": "44 points and 65 comments on Hacker News (https://news.ycombinator.com/item?id=50685061).",
+      "publishedAt": "2026-11-29T04:43:45.000Z",
+      "score": 44,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:94823de199e2",
+      "source": "hackernews",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "snippet": "32 points and 13 comments on Hacker News (https://news.ycombinator.com/item?id=50684551).",
+      "publishedAt": "2026-11-29T02:52:45.000Z",
+      "score": 32,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:d87ac1936a18",
+      "source": "hackernews",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "snippet": "30 points and 10 comments on Hacker News (https://news.ycombinator.com/item?id=50684534).",
+      "publishedAt": "2026-11-29T02:49:46.000Z",
+      "score": 30,
+      "publisher": "tomshardware.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:d74e2f5d4c28",
+      "source": "hackernews",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "snippet": "29 points and 37 comments on Hacker News (https://news.ycombinator.com/item?id=50690687).",
+      "publishedAt": "2026-11-29T18:35:17.000Z",
+      "score": 29,
+      "publisher": "wideband.dev",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:cc47515b0f01",
+      "source": "hackernews",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+      "snippet": "26 points and 5 comments on Hacker News (https://news.ycombinator.com/item?id=50688743).",
+      "publishedAt": "2026-11-29T15:19:14.000Z",
+      "score": 26,
+      "publisher": "ft.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:2e4182d73fc4",
+      "source": "hackernews",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "snippet": "26 points and 4 comments on Hacker News (https://news.ycombinator.com/item?id=50684898).",
+      "publishedAt": "2026-11-29T04:05:39.000Z",
+      "score": 26,
+      "publisher": "cs.virginia.edu",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:481020cd678e",
+      "source": "hackernews",
+      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "title": "AI wiki clones are hurting your favourite wiki",
+      "snippet": "23 points and 5 comments on Hacker News (https://news.ycombinator.com/item?id=50686027).",
+      "publishedAt": "2026-11-29T08:25:26.000Z",
+      "score": 23,
+      "publisher": "wiki.arenatech.dev",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1e52228e1c5c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "title": "Trending open model: thinkingmachines/Inkling-2-Mini",
+      "snippet": "Task: image-text-to-text. 6942 likes, 241735 downloads.",
+      "publishedAt": "2026-11-17T00:26:57.000Z",
+      "score": 1089,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:fb828fc93bb9",
+      "source": "huggingface",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "title": "Trending open model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "snippet": "Task: text-generation. 1001 likes, 659285 downloads.",
+      "publishedAt": "2026-11-24T16:32:20.000Z",
+      "score": 802,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:7bbde4382a9f",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "title": "Trending open model: unsloth/Inkling-2-Mini-GGUF",
+      "snippet": "Task: image-text-to-text. 1821 likes, 4246128 downloads.",
+      "publishedAt": "2026-11-20T13:09:48.000Z",
+      "score": 470,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:681a2d77f0b8",
+      "source": "huggingface",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "title": "Trending open model: kandinskylab/Kandinsky-ImageSR-2.0",
+      "snippet": "Task: image-to-image. 510 likes, 2958 downloads.",
+      "publishedAt": "2026-11-24T08:51:19.000Z",
+      "score": 396,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:b3f18e4fdfd2",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "title": "Trending open model: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "snippet": "Task: text-generation. 486 likes, 171591 downloads.",
+      "publishedAt": "2026-11-26T13:01:01.000Z",
+      "score": 343,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:d4687905ee9a",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 1212 likes, 1626620 downloads.",
+      "publishedAt": "2026-11-20T20:42:23.000Z",
+      "score": 169.5,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:391e6e9820c9",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35183",
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "snippet": "This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:0dc3584db4f1",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35187",
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "snippet": "Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9d80b974ec43",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35203",
+      "title": "Advising or Convincing? Language Models Covertly Steer Advice Toward Their Own Opinions",
+      "snippet": "On questions with no correct answer a language model cannot be right or wrong, so what matters is not accuracy but whose judgment the user is receiving. Across 220 contested questions in five domains we find that how far a model's own position steers the advice it gives is not a property of…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:87ae4cffa75d",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35260",
+      "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
+      "snippet": "Residents across the United States are organizing against data centers proposed by the world's largest companies. Local governments have adopted 603 moratoria and other restrictions in 445 different counties through October 2026, most this year. Firms pitch the projects by offering jobs and tax…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:8ebfaa5ed55b",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35373",
+      "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+      "snippet": "Customer segmentation can reveal differences in observed purchasing behavior without necessarily improving individual-level prediction. We investigate this distinction using a single simulated cohort of 10,000 customer records generated from fitted class-conditional Gaussian mixtures. Four…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:7b321ded98d8",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35677",
+      "title": "Hidden in the Reasons: A Fairness Audit of LLM Mortgage Underwriting with Real HMDA Applications",
+      "snippet": "Large language models (LLMs) are increasingly embedded in mortgage lending pipelines, yet their potential to perpetuate racial disparities through proxy variables remains largely unexamined. This study audits four open-source instruction-tuned LLMs for examining racial disparities in mortgage…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:8fbe873361b5",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35708",
+      "title": "The question of AI authorship: Literary-theoretical perspectives",
+      "snippet": "In this article, we focus on the conceptualization of Artificial Intelligence (AI) as a literary author. Although it has received consideration in other disciplines, the conceptual issues remain comparatively underexplored in literary studies. In an era that challenges the hegemony of the human…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:a366b0af7ea5",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35761",
+      "title": "Screening Communal Water Point Functionality and Nominal Capacity in Rural Nigeria: A Geospatial Machine Learning Approach Using an Open Water Point Registry",
+      "snippet": "Rural households in Nigeria depend on communal water points that fail often and are monitored rarely, yet planners lack estimates for each Local Government Area (LGA). We build a reproducible screening pipeline that combines the WPDx-Plus water point registry with WorldPop population grids, GRID3…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:566069ca15f5",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35774",
+      "title": "Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker",
+      "snippet": "AI coding agents are changing what students need to know about programming: less time may be spent on syntax and grammar, but more practice is required to frame problems, review generated code, and make ethical design choices. This paper presents a classroom-ready example for teaching vibe coding…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:0fd4e9a9ae5c",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35877",
+      "title": "\"@Grok Put Her in a Bunny Suit:\" An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X",
+      "snippet": "Conversational AI systems are increasingly embedded into social media platforms, where model outputs can be generated and distributed in public settings. This integration creates new opportunities for abuse because users can request, produce, and circulate harmful content within the same…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:71c473e1e852",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36355",
+      "title": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "snippet": "Large language models (LLMs) are widely used to enforce written policies in content moderation, legal compliance, and safety governance. In practice, practitioners place the official policy document directly into the model's Policy Prompt and run a frozen Evaluation Model as a zero-shot…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:ac9e58bd390e",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36469",
+      "title": "Shaping Sustainability Education in Electrical and Computer Engineering",
+      "snippet": "From the emissions of fossil fuel power plants to the social and environmental impacts of datacenters, our current technological systems are impossible to maintain. Many of these unsustainable systems relate directly to the work of electrical and computer engineers, so it is critical for these…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:f86effd6d11c",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36719",
+      "title": "Environmental Impact of Hardware Usage and Replacement Practices in Local AI Training",
+      "snippet": "Improving the energy efficiency of AI workloads through next-generation hardware can reduce their environmental footprint, but producing this hardware also has significant impacts, and efficiency improvements can lead to rebound effects. Understanding the impacts of hardware upgrades and adopting…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:c48e4a978f5a",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36730",
+      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "snippet": "Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to have overtly persuasive conversations. In a preregistered eight-week field experiment, we randomly…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:51e9f85deb9c",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36776",
+      "title": "Using Language Models to Predict Group Experiment Results",
+      "snippet": "Can large language models (LLMs) predict how human groups respond to experimental treatments? We compare how people and simulated participants respond to the same treatments in Kertzer et al. (2022)'s foreign-policy experiments. Silicon subjects recover human treatment directions across three…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:59da444cd275",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37080",
+      "title": "Measuring the Human Contribution When AI Is Allowed: Psychometric Foundations for Work-Sample Tests of AI Use",
+      "snippet": "Employers increasingly need to know how well a person does their work with an AI assistant. A test of this has to let candidates use a live AI, and that creates a problem psychometrics has met before only in weaker forms: the tool may complete the task by itself. We review how measurement has…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:b510af5f7b73",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37435",
+      "title": "The Impact of Blockchain Governance on Network Scaling",
+      "snippet": "We apply value and cost analysis to blockchain network scaling, describing a network's dominant costs as replication, in its network topology, and coordination, in its governance topology. We hypothesise that when agents in the network graph are partitioned into sets, the ratio of their value to…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:bcdc5d6b1c16",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37612",
+      "title": "Critical Model Lifecycle Dependency for Scientific Progress",
+      "snippet": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time. In this paper, we audit this dependence empirically across 74,029 published ACL Anthology papers…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:d48d3af5b826",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37730",
+      "title": "Disagreeing for All the Wrong Reasons",
+      "snippet": "Reviewers can inspect only a small fraction of a classifier's decisions, so a useful uncertainty score must bring its errors to the front of the queue. An ensemble offers two signals for this task, the entropy of its mean prediction and disagreement among its members. We compare them with the…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:d8cee8d8e069",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34962",
+      "title": "Reproducing Fine-Grained Intervention Effects in High-Level Urban Air Quality Models: Abstraction Admissibility, Construction and Identifiability",
+      "snippet": "Urban air quality management operates on coarse aggregates, such as zones and vehicle fleets, rather than resolved atmospheric physics. While data-driven models reproduce monitored concentrations, they lack the causal mechanics required to infer unobserved emissions or predict the effect of novel…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:a87d0650b98c",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.35667",
+      "title": "NFTBench: LLM Agents on Executable NFT Tasks",
+      "snippet": "Non-fungible tokens (NFTs) originally represented asset ownership under ERC-721. Subsequent standards introduce programmable rights, such as time-limited usage and control over associated assets. These extensions make NFT instructions state-dependent, requiring LLM agents to reason about contract…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:51b2804590ee",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36017",
+      "title": "Auditable Machine: AI Auditing for Pre-teens",
+      "snippet": "Over the past five years, several efforts have been made to engage young people in AI auditing learning activities. These efforts show that auditing can support teenage learners to systematically evaluate AI systems they engage with in their everyday lives. However, making auditing age appropriate…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:096a93931ba8",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36135",
+      "title": "Negotiating Future Visions with AI-Generated Images in Cooperative Design Workshops",
+      "snippet": "Generative AI is increasingly used to support collaborative creative practices, yet less is known about how AI-generated images reshape multiparty discussions through repeated cycles of revision. We examined a workshop in which participants envisioned future cities and technologies with…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9b9531ed8efc",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.36714",
+      "title": "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+      "snippet": "AI search crawlers are rarely blocked in the robots.txt files of startup websites, and AI training crawlers are blocked more often, mostly by name. For answer engine optimization (AEO) and generative engine optimization (GEO), robots.txt is the file where a website tells AI crawlers whether they…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:95f2492babce",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37487",
+      "title": "Building Resilience in Immature Organisations Against Cyber Crises Through Immersive Training",
+      "snippet": "The R{\\'e}SISTeCC exercise protocol is the result of three years of interdisciplinary work spanning incident response, crisis management, and cognitive ergonomics. The R{\\'e}SISTeCC project stands for resilience through strategic and technical immersive simulation of cyber crises and was funded by…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:225d7201a948",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37582",
+      "title": "Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation",
+      "snippet": "Re-identification systems recognize people by body shape, clothing, hair and gait, so anonymizing only the face leaves most of a person's identity in a video. We study Generative Video Anonymization (GVA): replacing every person in a video with a different person who performs the same action in…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:1e27e17c55a6",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37596",
+      "title": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
+      "snippet": "Climate change ranks among European citizens' major concerns, but how strongly is this concern reflected in political debate? We examine online political communication surrounding the 2024 European Parliament elections across seven countries, analysing 27,650 Facebook posts from 64 political…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:d24c10d12285",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.37694",
+      "title": "Demographic bias and likelihood-ratio calibration in forensic face comparison, measured with synthetic faces and checked against real ones",
+      "snippet": "Face recognition scores in forensic casework are increasingly reported as likelihood ratios (LRs). Whether these are equally well calibrated for every demographic group is hard to test, for lack of casework-like data with known identities. I generated 4,991 synthetic persons, balanced over 18…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:2a5312629fec",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34954",
+      "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+      "snippet": "Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how much of the schema cache…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:76ac18d9863f",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34956",
+      "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "snippet": "Metacognition is crucial for self-directed second language acquisition, yet fostering it remains challenging for intermediate learners. Explainable Artificial Intelligence (AI), such as ChatGPT, offers a novel approach by providing transparent feedback, potentially scaffolding learners'…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9e79014da526",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34958",
+      "title": "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers",
+      "snippet": "High-throughput Density Functional Theory (DFT) workflows are widely used in computational chemistry, materials science, and condensed matter physics, but large-scale runs still require substantial human intervention when calculations, workflow daemons, queues, or archival steps fail. LLM agents…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:25578cf7e2a8",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34961",
+      "title": "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation",
+      "snippet": "The electrocardiogram (ECG) is the most widely used cardiac diagnostic tool, but it reflects cardiac structure and function only indirectly. Aligning ECG and cardiac magnetic resonance (CMR) representations offers a way to transfer imaging-derived structural knowledge into the ECG encoder without…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:be62531ad5c6",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34981",
+      "title": "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming",
+      "snippet": "In live-streaming recommendation, users repeatedly interact with the same authors, making user-author long-term value (LTV) prediction important for sustained engagement. However, LTV labels become mature only after a fixed observation window. Models trained only on mature labels face a…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9474d98456fc",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34983",
+      "title": "CED-MoE: Reversible Service Tiers from Frozen Expert Routers",
+      "snippet": "Web services that serve released Mixture-of-Experts (MoE) models must trade quality for cost as traffic changes, yet each router executes a fixed number of experts per token. Skipping experts in a frozen model offers this control, but prevailing skipping rules such as NAEE and ACE renormalize the…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:5d443183a064",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34984",
+      "title": "TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations",
+      "snippet": "We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, individually interpretable…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:67bcbb6355f1",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34985",
+      "title": "Interference-Aware DeltaNet for Streaming Data",
+      "snippet": "Transformers excel at sequence modeling through attention, but their quadratic compute and growing key-value cache make them costly for long-range streaming tasks. Linear attention variants, such as DeltaNet, address this by reformulating attention as a recurrent memory equipped with an…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:a5b85b434630",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34986",
+      "title": "How to track your tangent space: the geometry of the linear representation hypothesis",
+      "snippet": "We examine how local geometry shapes interpretability by studying the tangent structure of the activation manifold of language models: we show that hidden states can be decomposed into linear and multidimensional components by projection onto the tangent space. Using this decomposition, we then…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:57d81c5f9d33",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34987",
+      "title": "Retention You Can Predict, Scope and Delete: a $(\\mu,\\gamma,T)$ Law and a Structural Deletion Guarantee for a Physics-Structured Memory Store",
+      "snippet": "Deployed memory systems enforce retention with explicit bookkeeping: decay factors, expiry timestamps, or learned forget gates decide when an entry expires. However, these rules do not specify the rate at which a stored value degrades, how tuning a retention parameter changes that rate, or what…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:efbf53b0da28",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34988",
+      "title": "The Dynamics of Spectral Bias in Operator Learning",
+      "snippet": "Spectral bias is the phenomenon where neural networks learn the low-wavenumber content of a target before its high-wavenumber content. We analyze the training dynamics of neural operators on the discrete Poisson problem and find that the bias is a property of the eigenbasis of the kernel that…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:6e753d29c17c",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34989",
+      "title": "ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia",
+      "snippet": "Reliable, high-resolution temperature datasets are essential for characterizing regional climate variability, developing data-driven weather and climate applications, and benchmarking machine-learning methods for geophysical data using personal computers or workstations. We present machine…",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    }
+  ]
+}

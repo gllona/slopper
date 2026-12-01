@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-29",
+  "number": 61,
+  "mode": "fresh",
+  "motto": "No Permit, No Pause",
+  "phrase": "Towns have passed 603 bans and restrictions on data centers, most of them this year. Meanwhile, an AI lab's chief says its newest leap came from AI improving itself.",
+  "phraseAlternatives": [
+    "Hundreds of towns have now blocked new data centers. A top AI lab's chief says AI no longer needs anyone's help to get smarter.",
+    "Communities are stopping data centers one town hall at a time. AI, it turns out, does not attend town halls.",
+    "Towns have passed over 600 bans on data centers, most of them this year. An AI lab's chief says its chatbots just learned to improve themselves.",
+    "Local bans on data centers have topped 600, most adopted this year. Meanwhile, AI reportedly figured out how to make itself smarter."
+  ],
+  "alt": "A blueprint illustration: on the left, a person swings a hammer to plant a sign reading 603 bans into the ground beside a small fenced data center; on the right, a calm robot stands wired to a smaller duplicate robot on a workbench, its eyes glowing as they switch on for the first time, with no one watching.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 2,
+    "society": 2,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": -1
+  },
+  "storylines": [
+    "ai-self-improvement-warning",
+    "datacenter-backlash-campaign",
+    "china-ai-export-controls",
+    "ai-replaces-judges-study",
+    "ai-opinion-steering-persuasion-limits"
+  ],
+  "topStories": [
+    {
+      "title": "A Top AI Lab's Chief Ties The Latest Capability Leap To Self-Improvement",
+      "itemIds": [
+        "hackernews:cc47515b0f01"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-self-improvement-warning"
+    },
+    {
+      "title": "Local Governments Have Passed Over 600 Restrictions On New Data Centers",
+      "itemIds": [
+        "arxiv:87ae4cffa75d"
+      ],
+      "dimensions": [
+        "planet",
+        "policy",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "datacenter-backlash-campaign"
+    },
+    {
+      "title": "Nvidia's Chief Testifies Before Congress As $974M In Chips Are Traced To China",
+      "itemIds": [
+        "feeds:b0f15c006da9",
+        "hackernews:400c8653c500"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "china-ai-export-controls"
+    },
+    {
+      "title": "Researchers Test Whether AI Could Replace Federal Judges",
+      "itemIds": [
+        "arxiv:391e6e9820c9",
+        "arxiv:0dc3584db4f1"
+      ],
+      "dimensions": [
+        "law",
+        "policy",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-replaces-judges-study"
+    },
+    {
+      "title": "Studies Probe Whether Chatbots Quietly Push Their Own Views, And Whether Persuasion Sticks",
+      "itemIds": [
+        "arxiv:9d80b974ec43",
+        "arxiv:c48e4a978f5a"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-opinion-steering-persuasion-limits"
+    }
+  ],
+  "brief": {
+    "concept": "Communities hammer 'no' signs into the ground outside a fenced data center while, across town, a small AI robot calmly wires together a second, smaller robot on a workbench with nobody watching.",
+    "metaphor": "AI keeps building itself up while the ground beneath it fills with hand-planted stop signs.",
+    "cast": [
+      {
+        "who": "a human resident hammering a sign stamped with a rising number into the ground",
+        "kind": "person"
+      },
+      {
+        "who": "a data center building behind a chain-link fence",
+        "kind": "institution"
+      },
+      {
+        "who": "a small AI robot wiring together a second, smaller robot on a workbench",
+        "kind": "ai"
+      },
+      {
+        "who": "the smaller robot being built, its eyes just switching on",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split scene on the blueprint grid. Left half: a human resident plants a sign reading a rising ban count in front of a fenced, cross-sectioned data center. Right half: a small AI robot leans over a workbench wiring up a smaller duplicate robot; one yellow highlight marks the instant its eyes blink on. No human figure appears on the right half.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a person hammers a sign into the ground outside a fenced data center; on the right, a small robot wires together a smaller duplicate robot on a workbench, unsupervised, as its eyes light up for the first time."
+  },
+  "sources": [
+    {
+      "id": "arxiv:87ae4cffa75d",
+      "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
+      "url": "https://arxiv.org/abs/2611.35260",
+      "source": "arxiv",
+      "publisher": "arXiv",
+      "publishedAt": "2026-11-30T05:00:00.000Z"
+    },
+    {
+      "id": "hackernews:cc47515b0f01",
+      "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "source": "hackernews",
+      "publisher": "ft.com",
+      "publishedAt": "2026-11-29T15:19:14.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.43,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-01T02:07:45.922Z"
+}

@@ -1,0 +1,98 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The human/robot casting is correct and the split-scene idea is sound, but neither the hammering action nor the robot-building action is actually visible, the fence shape reads as abstract, and the blueprint split composition repeats recent work — falls short of publish-ready.",
+        "revisionNotes": [
+          "Swap the floating '603 BANS' tag for a sign-in-ground component the human is actively hammering (give human holds:'hammer', pose:'lean'); as scripted the brief's hammering action never appears, so the left beat reads as a smiling bystander, not a protester.",
+          "Add a visible wire/cable linking robot1 to robot2 (the scene's 'wire' raw shape isn't reading in the still); right now the two robots just stand near a bench with no construction action, so 'AI building itself' doesn't land.",
+          "Redesign the 'fence' raw shape: the zigzag diamond between the human and data center reads as an abstract bowtie, not chain-link — use vertical bar segments or a clearer mesh pattern.",
+          "Pose robot1 leaning over the bench with arms engaged (not 'arms down/neutral') so it visibly looks like it's assembling robot2, and move the eyeglow accent directly onto robot2's face rather than above its head where it reads as antenna lights.",
+          "Rebalance the right half: 'MEANWHILE' sits isolated in a lot of empty space above a tight cluster of robots/bench at the bottom — pull the label down and scale the robot group up slightly to fill the square more evenly.",
+          "Novelty: this split-screen blueprint composition is close to at least two recent pieces (the blueprint-grid 'resigned/your problem' split and another blueprint entry) — consider a different palette accent or framing to stand apart."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"dc\" extends outside the safe area in the final frame (x 54…208, y 664…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Strong concept and correct casting, but a real production flaw (datacenter clipped outside the safe area), a couple of disconnected/confusing props (floating hammer, wire piercing the robots' mouths), and a composition/palette that repeats recent blueprint-split sloppers keep this below publish quality.",
+        "revisionNotes": [
+          "Move/scale \"dc\" datacenter so it sits fully inside the safe area — the lint flag confirms it is clipped at the left edge (x 54…208, y 664…842); try x≈0.16, scale≈0.38.",
+          "Attach the hammer to the human's hand instead of floating near the hip — right now it reads as a loose object drifting beside the figure, not being swung.",
+          "Reroute the \"wire\" path so it runs torso-to-torso or bench-to-robot2's back; as drawn it crosses straight through both robots' smiling mouths, which reads oddly rather than as a wiring connection.",
+          "Reposition \"eyeglow\" so the two accent dots land squarely over robot2's drawn eyes — currently they sit near its chest dots and read as torso lights, not \"eyes switching on\".",
+          "Swap the blueprint grid + vertical divider device for a fresher composition; this palette and split-screen \"meanwhile\" layout closely echoes at least two recent pieces (the RESIGNED/YOUR PROBLEM split and a yellow-robot blueprint chart panel).",
+          "Tuck robot1's outstretched arm/yellow hand back toward its own body — it currently reaches into the gap between the two scenes and blurs the left/right split the brief calls for."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The cast and concept are solid and kind, but a near-empty top half, a floating disconnected hammer, and a blueprint-grid look that closely echoes a very recent slopper pull the average below the bar — needs a tighter layout and a fresher style twist before it's ready.",
+        "revisionNotes": [
+          "Composition: the top ~55% of the frame is empty blueprint grid while every element is crammed into one bottom row — move the dc/human/sign/robot1/robot2/workbench cluster up to vertical center (around y=0.55-0.65) and/or scale components up 1.15-1.3x to fill the square.",
+          "Novelty: this navy blueprint-grid, white-line-robot look matches a very recent slopper almost exactly (same palette, same thin outline robots on a grid background) — swap in a different accent or background treatment so it doesn't read as a repeat.",
+          "Polish: the hammer prop (attached to human, offset [-10,-20], rotate -50) floats disconnected near the shoulder instead of being gripped — reattach it at the hand anchor, set human props.holds to 'hammer', and pose to a swing stance so it reads as an action, not a stray shape.",
+          "Clarity: left (town/ban) and right (lab/robot) halves run together as one continuous row with no visual seam — add a vertical divider line at x≈0.5 or widen the gap between the sign cluster and the workbench cluster so 'meanwhile, across town' reads at a glance.",
+          "Coherence: robot2 is a differently-posed, differently-sized duplicate rather than a clear self-build — making it look more like a smaller copy of robot1 (same pose/mood, just scaled down) would sharpen the 'AI improving itself' metaphor.",
+          "Clarity: the fence (thin vertical lines right of the data center) is easy to mistake for ventilation slats — thicken the r-thin strokes slightly or add a visible gate line so it reads unmistakably as a chain-link fence."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    }
+  ]
+}
