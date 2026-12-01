@@ -1,0 +1,250 @@
+{
+  "date": "2026-11-30",
+  "number": 62,
+  "mode": "fresh",
+  "motto": "Panic, Then A Shrug",
+  "phrase": "A top AI lab delayed its model and asked for laws to pace AI self-improvement. That day, it also spent hours denying rumors it cracked encryption, then confirmed it hadn't.",
+  "phraseAlternatives": [
+    "Hours of panic over cracked encryption ended in a shrug. The same lab had already called for laws to pace AI self-improvement.",
+    "One AI lab spent hours denying it cracked the internet's locks, then confirmed it hadn't. It also wants limits on its own AI's self-improvement.",
+    "A rumored encryption break turned out to be just theory. The same lab had already asked for laws to slow its own AI's self-improvement."
+  ],
+  "alt": "A lab building's speech bubbles shrink from a bold BROKE IT claim down to a small JUST THEORY correction, beside a patched padlock. On the right, a rising chart hovers above a proud robot tagged FASTER and, standing apart, a worried, shrugging researcher tagged SLOWER.",
+  "artType": "static",
+  "style": "paper-cutout",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 2,
+    "education": 1,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-threat-to-cryptography",
+    "ai-self-improvement-warning",
+    "china-ai-export-controls",
+    "uk-benefits-cyberattack-ai",
+    "ai-slop-floods-game-platforms",
+    "openai-apple-ai-lawsuit"
+  ],
+  "topStories": [
+    {
+      "title": "A Lab's Encryption-Breaking Rumor Deflates Into Theoretical Research",
+      "itemIds": [
+        "feeds:d5e0c7af35c9",
+        "techmeme:d1f6df2171ae",
+        "techmeme:653954487b51",
+        "techmeme:6ad59561f567",
+        "feeds:899db1e7b405"
+      ],
+      "dimensions": [
+        "safety",
+        "science",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "Anthropic Delays Its Next Model And Calls For Laws To Pace AI; OpenAI Echoes",
+      "itemIds": [
+        "feeds:97656cdd38fc",
+        "feeds:44262681ed30",
+        "feeds:8ad737134cbe",
+        "feeds:06fe4a7f7faa",
+        "hackernews:7137582ce07d",
+        "hackernews:5c94d38b6a88"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "capabilities",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-self-improvement-warning"
+    },
+    {
+      "title": "Nvidia Tightens Export Controls As Its Owner Family's Ties To The Company Surface",
+      "itemIds": [
+        "feeds:152a1663d5af",
+        "feeds:ab534a9f94d3",
+        "techmeme:8415d3a3dc8e",
+        "feeds:35fcdce8d767",
+        "feeds:680377d631f7"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-ai-export-controls"
+    },
+    {
+      "title": "A National Benefits Agency's Systems Go Down After An AI-Assisted Cyberattack",
+      "itemIds": [
+        "feeds:77e0cc117510"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "uk-benefits-cyberattack-ai"
+    },
+    {
+      "title": "A Game Platform Cancels An Event, Citing A Flood Of AI-Made Submissions",
+      "itemIds": [
+        "feeds:7aadc3b33890"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-slop-floods-game-platforms"
+    },
+    {
+      "title": "A Device Maker And An AI Lab Escalate Their Hardware And Trade-Secret Feud",
+      "itemIds": [
+        "feeds:90afa130b1a5",
+        "feeds:8a2c4ee1dfa8"
+      ],
+      "dimensions": [
+        "law",
+        "industry"
+      ],
+      "novelty": 1,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "openai-apple-ai-lawsuit"
+    }
+  ],
+  "brief": {
+    "concept": "A lab's loud rumor about cracking internet encryption deflates into a shrug, while the same lab yanks its own brake on a self-improving model it just can't stop revving.",
+    "metaphor": "A speech bubble shrinking from a bold claim to a quiet correction, paired with a human hand pulling a brake lever against a small AI robot pushing the throttle on the same rising curve.",
+    "cast": [
+      {
+        "who": "a company building with a shrinking speech bubble that read 'WE BROKE IT' now reading 'just theory'",
+        "kind": "institution"
+      },
+      {
+        "who": "a cracked padlock beside the building, patching itself back together",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot pushing a lever labeled 'faster' on a steep rising curve",
+        "kind": "ai"
+      },
+      {
+        "who": "a human researcher pulling a large brake lever on the same curve, holding it back",
+        "kind": "person"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Two-panel split scene. Left panel: an institution building with a speech bubble above it shrinking from a bold claim to a small correction, a cracked padlock beside it with the crack closing. Right panel: a single rising curve shared by two figures — a small AI robot pushing a 'faster' lever from below, a human researcher pulling a large brake lever from above. A thin dividing line separates the panels, otherwise plain kraft background.",
+    "artType": "static",
+    "alt": "On the left, a building's speech bubble shrinks from 'we broke it' to 'just theory' above a patched padlock. On the right, a researcher pulls a brake lever against a rising curve while a small robot pushes it faster from below."
+  },
+  "sources": [
+    {
+      "id": "feeds:d5e0c7af35c9",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-11-30T23:06:28.000Z"
+    },
+    {
+      "id": "techmeme:d1f6df2171ae",
+      "title": "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard (The Guardian)",
+      "url": "https://www.techmeme.com/261130/p45",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-11-30T21:15:00.000Z"
+    },
+    {
+      "id": "techmeme:653954487b51",
+      "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
+      "url": "https://www.techmeme.com/261130/p49",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-11-30T23:24:48.000Z"
+    },
+    {
+      "id": "feeds:899db1e7b405",
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "source": "feeds",
+      "publisher": "Wired",
+      "publishedAt": "2026-11-30T18:02:03.000Z"
+    },
+    {
+      "id": "feeds:97656cdd38fc",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "source": "feeds",
+      "publisher": "Ars Technica",
+      "publishedAt": "2026-11-30T17:22:08.000Z"
+    },
+    {
+      "id": "feeds:44262681ed30",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-11-30T15:59:45.000Z"
+    },
+    {
+      "id": "feeds:8ad737134cbe",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-11-30T15:10:04.000Z"
+    },
+    {
+      "id": "feeds:06fe4a7f7faa",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-11-30T21:17:40.000Z"
+    }
+  ],
+  "critic": {
+    "passed": true,
+    "average": 3.86,
+    "iterations": 1
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-01T04:17:41.932Z"
+}
