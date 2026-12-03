@@ -1,0 +1,62 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"exec\" is cut off by the artboard edge in the final frame (x -6…337, y 480…842)"
+        ],
+        "warnings": [
+          "\"exec\" (human) was moved 9 px, 0 px to stay inside the artboard"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 3,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "The cast and palette are fine, but the composition is lopsided — the robot-topped phone dominates while the hearing-room half is two unlabeled figures and a nearly invisible hourglass, so the admission/hearing half of the joke doesn't land in 3 seconds. Does not pass.",
+        "revisionNotes": [
+          "Add the specified thin vertical divider line between the two halves; right now the phone+robot dominates and the frame reads as lopsided rather than a balanced split.",
+          "Scale up the hourglass (currently scale 0.6) — it's nearly invisible between the two humans and the 'time running out' beat is lost; try scale 1.0-1.2.",
+          "Add a simple raw prop (a table or podium) under exec/lawmaker so the left side reads as a hearing room instead of two generic figures standing in empty space.",
+          "Rebalance scale: phone (scale 1) + robot (scale 0.45) on top make the right side much heavier than the humans (scale 0.65); shrink phone to ~0.8 or scale humans up to match.",
+          "Change the robot's props from mood 'proud'/arms 'out' to a calmer peeking pose (mood neutral, arms at sides) — it currently reads as triumphant/celebratory, which undercuts the 'unbothered, quietly still running' joke.",
+          "Check the lawmaker's bent arm near the hip — there's a stray overlapping red shape in the sleeve/clothing that looks like a rendering glitch."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"exec\" is cut off by the artboard edge in the final frame (x -6…337, y 566…929)"
+        ],
+        "warnings": [
+          "\"exec\" (human) was moved 9 px, 0 px to stay inside the artboard"
+        ]
+      },
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {},
+  "elements": [
+    {
+      "id": "exec",
+      "component": "human",
+      "at": {
+        "x": 0.2,
+        "y": 0.78
+      },
+      "scale": 0.65,
+      "props": {
+        "mood": "exhausted",
+        "pose": "shrug",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "hourglass",
+      "component": "raw",
+      "at": {
+        "x": 0.394,
+        "y": 0.42
+      },
+      "scale": 0.6,
+      "props": {
+        "width": 100,
+        "height": 160
+      },
+      "svg": "<rect x='5' y='0' width='90' height='12' class='r-ink'/><rect x='5' y='148' width='90' height='12' class='r-ink'/><path d='M10,12 L90,12 L54,80 L90,148 L10,148 L46,80 Z' class='r-body-alt'/><path d='M46,80 L10,148 L90,148 L54,80 Z' class='r-accent'/><path d='M40,16 L60,16 L54,34 L46,34 Z' class='r-accent'/>"
+    },
+    {
+      "id": "lawmaker",
+      "component": "human",
+      "at": {
+        "x": 0.566,
+        "y": 0.78
+      },
+      "scale": 0.65,
+      "flip": true,
+      "props": {
+        "mood": "neutral",
+        "pose": "point",
+        "color": "accent",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "phone",
+      "component": "raw",
+      "at": {
+        "x": 0.818,
+        "y": 0.46
+      },
+      "scale": 1,
+      "props": {
+        "width": 220,
+        "height": 400
+      },
+      "svg": "<rect x='10' y='10' width='200' height='380' rx='28' class='r-body-alt'/><rect x='26' y='40' width='168' height='300' rx='14' class='r-glow'/><circle cx='110' cy='26' r='5' class='r-ink'/>"
+    },
+    {
+      "id": "banned",
+      "component": "label",
+      "attachTo": "phone",
+      "side": "center",
+      "scale": 1,
+      "rotate": -18,
+      "props": {
+        "text": "BANNED",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "attachTo": "phone",
+      "side": "top",
+      "offset": [
+        0,
+        25
+      ],
+      "scale": 0.45,
+      "props": {
+        "mood": "proud",
+        "arms": "out",
+        "color": "accent",
+        "antenna": true
+      }
+    }
+  ],
+  "alt": "Split scene: a tired human executive shrugs with both hands raised at a hearing table facing a lawmaker, with an hourglass almost out of sand floating between them; on the right, a smartphone glows behind a diagonal BANNED stamp while a small robot peeks out of the screen, unbothered."
+}

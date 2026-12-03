@@ -1,0 +1,36 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "high",
+          "evidence": "Phrase: \"A chip maker's chief admitted diverting chips to China after twelve hours of questioning,\" with motto \"Twelve Hours, One Loophole\" and alt text's \"12H\" clock, exhausted executive, and three lawmakers. This exact fact combination matches only one real, widely reported event (Jensen Huang's testimony), unmistakably identifying a real person without naming him.",
+          "suggestion": "Generalize so the fact combination no longer points to one identifiable person: drop or round the '12 hours' detail, and/or describe the admitted conduct less specifically so it doesn't match a single uniquely sourced event tied to one named executive.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "high",
+          "evidence": "phrase: \"A chip maker's chief admitted mistakes on chip exports to China after a long hearing.\" combined with alt text describing a long hearing with a lawmaker",
+          "suggestion": "This maps unmistakably onto Jensen Huang/Nvidia's Dec 2026 hearing, the only matching event in the sources. Per the rubric's example ('the richest man's rocket company CEO'), an indirect description identifying a real public figure is a violation. Curate stage: drop distinguishing details (chip exports to China, long hearing) or blend in unrelated details so it no longer maps to one real person/event.",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "phrase says the chief \"admitted mistakes on chip exports to China\" while the TechCrunch source states he \"admitted to chip diversion to China\"",
+          "suggestion": "\"Diversion\" means intentionally routing chips around export controls; \"mistakes\" reframes this as unintentional error, changing the nature of the admission. Curate stage: reword closer to the source, e.g. \"admitted to diverting chip exports to China.\"",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
