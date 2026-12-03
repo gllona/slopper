@@ -1,0 +1,116 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "split",
+    "horizon": 0.78,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "exec",
+      "component": "human",
+      "at": {
+        "x": 0.19,
+        "y": 0.78
+      },
+      "scale": 0.75,
+      "props": {
+        "mood": "worried",
+        "pose": "shrug",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "podium",
+      "component": "raw",
+      "attachTo": "exec",
+      "side": "bottom",
+      "scale": 1,
+      "props": {
+        "width": 140,
+        "height": 200
+      },
+      "svg": "<path class=\"r-body\" d=\"M35,0 L105,0 L140,200 L0,200 Z\"/><rect class=\"r-accent\" x=\"20\" y=\"0\" width=\"100\" height=\"18\" rx=\"8\"/>"
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "exec",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "Mistakes were made",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "school",
+      "component": "raw",
+      "at": {
+        "x": 0.55,
+        "y": 0.613
+      },
+      "scale": 1,
+      "props": {
+        "width": 340,
+        "height": 360
+      },
+      "svg": "<path class=\"r-accent\" d=\"M10,150 L170,20 L330,150 Z\"/><rect class=\"r-body\" x=\"30\" y=\"150\" width=\"280\" height=\"190\" rx=\"10\"/><rect class=\"r-paper\" x=\"70\" y=\"190\" width=\"40\" height=\"40\" rx=\"6\"/><rect class=\"r-paper\" x=\"230\" y=\"190\" width=\"40\" height=\"40\" rx=\"6\"/><rect class=\"r-ink\" x=\"150\" y=\"260\" width=\"60\" height=\"80\"/>"
+    },
+    {
+      "id": "aibot",
+      "component": "robot",
+      "at": {
+        "x": 0.5,
+        "y": 0.78
+      },
+      "scale": 0.55,
+      "props": {
+        "mood": "surprised",
+        "arms": "up",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "parent",
+      "component": "human",
+      "at": {
+        "x": 0.78,
+        "y": 0.78
+      },
+      "scale": 1,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "color": "accent",
+        "kind": "adult",
+        "holds": "sign"
+      }
+    },
+    {
+      "id": "lawsuitlabel",
+      "component": "label",
+      "attachTo": "parent",
+      "side": "right",
+      "offset": [
+        10,
+        -60
+      ],
+      "scale": 1,
+      "props": {
+        "text": "Lawsuit",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    }
+  ],
+  "alt": "Split scene: on the left a worried person stands behind a podium under a speech bubble reading mistakes were made, fully inside the frame. On the right a small robot peeks from a school doorway while a parent stands outside holding up a sign tagged lawsuit."
+}

@@ -1,0 +1,211 @@
+{
+  "topStories": [
+    {
+      "title": "Chip maker's CEO faces marathon Capitol Hill hearing over a security lapse",
+      "itemIds": [
+        "feeds:53967b6ffc13",
+        "feeds:95572030daea",
+        "feeds:2d772be5ea22",
+        "feeds:b7c0f8ac0036"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Parents sue a search giant over AI in schools, lawmakers demand federal probe",
+      "itemIds": [
+        "gdelt:0be34dbdc877",
+        "gdelt:7c21f8eb774b",
+        "gdelt:06b5fd879e00",
+        "gdelt:7793c630e8c4"
+      ],
+      "dimensions": [
+        "education",
+        "law",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "google-school-ai-overviews-backlash"
+    },
+    {
+      "title": "A senator declares AI a 'national emergency' amid Capitol Hill hearings",
+      "itemIds": [
+        "feeds:200523ad9b33",
+        "gdelt:7d5fda47cbe5"
+      ],
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-national-emergency-call"
+    },
+    {
+      "title": "A social platform expands its crackdown on unlabeled realistic AI content",
+      "itemIds": [
+        "feeds:5a6bfd94e44a",
+        "feeds:2a708e0db308"
+      ],
+      "dimensions": [
+        "society",
+        "policy",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "instagram-ai-label-crackdown"
+    },
+    {
+      "title": "A government warns public sites may go offline after a large AI-linked breach",
+      "itemIds": [
+        "feeds:1ce354652e4f"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "canada-ai-cyberattack-website-outage"
+    },
+    {
+      "title": "Institute unsure an AI-assisted mathematician can claim a math prize",
+      "itemIds": [
+        "feeds:74a5e566b046"
+      ],
+      "dimensions": [
+        "science",
+        "society",
+        "capabilities"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-claims-riemann-proof"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-national-emergency-call",
+      "title": "A Senator Declares AI A National Emergency",
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "motifs": [
+        "a human lawmaker pounding a podium stamped 'EMERGENCY'",
+        "a siren icon rising beside a stack of hearing transcripts",
+        "a red emergency lever beside a calm boardroom"
+      ]
+    },
+    {
+      "id": "instagram-ai-label-crackdown",
+      "title": "A Social Platform Cracks Down On Unlabeled Realistic AI Content",
+      "dimensions": [
+        "society",
+        "policy",
+        "law"
+      ],
+      "motifs": [
+        "a photo feed with an unlabeled image getting stamped 'AI'",
+        "a recommendation gate turning away unlabeled AI posts",
+        "a magnifying glass finding a hidden AI watermark in a photo feed"
+      ]
+    },
+    {
+      "id": "canada-ai-cyberattack-website-outage",
+      "title": "A Government Warns Public Websites May Go Offline After An AI-Powered Breach",
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "motifs": [
+        "a government website sign flickering 'OFFLINE'",
+        "a flood of file icons spilling from a breached server",
+        "a shield cracking open beside a plain government building"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Two top stories clear the fresh threshold by a wide margin: a chip maker's chief facing fresh scrutiny in a marathon hearing (novelty2 x magnitude3 x breadth3 = 18) and parents suing a search giant over school AI (novelty2 x magnitude3 x breadth3 = 18), both well above 8.",
+  "motto": "Confessions And Complaints",
+  "phrase": "A chip maker's chief admitted to a security lapse during a marathon Capitol Hill hearing. The same week, parents sued a search giant over AI in their children's schools.",
+  "phraseAlternatives": [
+    "A chip maker's chief admitted to mistakes during a twelve-hour hearing. The same week, parents sued a search giant over AI in their children's classrooms.",
+    "Lawmakers grilled a chip maker's chief for hours over a security lapse. Elsewhere, a search giant was sued over AI in schools.",
+    "One chief confessed to mistakes under a hearing-room spotlight. Another company got sued for putting AI in children's schools."
+  ],
+  "brief": {
+    "concept": "The same week a chip-company chief admits to mistakes behind a hearing-room podium, a search giant is sued by parents for putting AI in their children's schools.",
+    "metaphor": "Two kinds of accountability theater: one plays out behind a hearing-room podium, the other outside a school gate.",
+    "cast": [
+      {
+        "who": "a chip company's chief standing at a hearing-room podium, hands raised",
+        "kind": "person"
+      },
+      {
+        "who": "a row of human lawmakers seated at a long table across from the podium",
+        "kind": "person"
+      },
+      {
+        "who": "a speech bubble above the chief reading 'mistakes were made'",
+        "kind": "object"
+      },
+      {
+        "who": "a school building with its gate open",
+        "kind": "institution"
+      },
+      {
+        "who": "a small round AI robot peeking out of the school doorway",
+        "kind": "ai"
+      },
+      {
+        "who": "a human parent standing outside the school gate holding a paper stamped 'LAWSUIT'",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split scene. Left half: a hearing room with the chief at a podium, hands raised, a speech bubble reading 'mistakes were made' above him, and a row of lawmakers at a table watching. Right half: a school gate with a small AI robot peeking from the doorway and a parent outside holding a paper stamped 'LAWSUIT'. Flat riso shapes in blue and fluorescent pink, thick outlines, warm cream paper grain.",
+    "artType": "static",
+    "alt": "On one side, a company chief raises his hands at a hearing-room podium under a speech bubble reading mistakes were made, while lawmakers watch from a table. On the other side, a small AI robot peeks from a school doorway while a parent stands outside holding a paper stamped lawsuit."
+  },
+  "sourceIds": [
+    "feeds:53967b6ffc13",
+    "feeds:95572030daea",
+    "feeds:2d772be5ea22",
+    "gdelt:0be34dbdc877",
+    "gdelt:7793c630e8c4"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 3,
+    "safety": 3,
+    "society": 3,
+    "education": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 2
+  }
+}
