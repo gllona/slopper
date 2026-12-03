@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-01",
+  "number": 63,
+  "mode": "fresh",
+  "motto": "Orbit And Oversight",
+  "phrase": "A space company will launch billions of dollars of AI chips into orbit every year. Its chip supplier's chief testified to Congress about a separate security matter, admitting mistakes.",
+  "phraseAlternatives": [
+    "Chips bound for orbit, by the billions. Meanwhile, the chip maker's chief faced lawmakers over an unrelated security scandal and admitted he had made mistakes.",
+    "A company will send a fortune in AI chips into space each year. Its chief, in Washington for a different reason, admitted to mistakes there.",
+    "A bankrupt chatbot company wants to sell chats from 2.1 million children for $10 million. Forty-two states are suing to stop it.",
+    "A company released an open AI model to keep business data away from rival labs, as another company's chips headed into orbit by the billions."
+  ],
+  "alt": "A blueprint drawing split by a thin vertical line. Left: a rocket lifts small labeled chip shapes from a company building toward a starry sky. Right: a company's chief executive stands behind a lectern with a speech bubble reading \"mistakes were made,\" facing three seated lawmakers behind a long table. A caption below reads \"separate matters.\"",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "policy": 2,
+    "law": 2,
+    "safety": 2,
+    "society": 2,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": 0,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "spacex-ai-satellites",
+    "nvidia-spy-case",
+    "character-ai-data-auction-fight",
+    "amazon-ergo-open-model",
+    "google-search-agentic-shift",
+    "lawyer-ai-courtroom-reliance"
+  ],
+  "topStories": [
+    {
+      "title": "A Space Company's Chips And A Pollution-Dodging Power Plan For Its Orbital Data Center",
+      "itemIds": [
+        "feeds:91037781a3ad",
+        "feeds:8aba8b10a1c3",
+        "feeds:1f757ccfb01c"
+      ],
+      "dimensions": [
+        "industry",
+        "planet",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "spacex-ai-satellites"
+    },
+    {
+      "title": "A Chip Maker's CEO Testifies To Congress Amid Spy Scandal, Defends China Chip Sales",
+      "itemIds": [
+        "feeds:ad3e416b3faa",
+        "feeds:37aaabfdfb87",
+        "feeds:4bb78e151bf7"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Bankrupt Chatbot Company's Plan To Sell Minors' Chat Data Faces A 42-State Lawsuit",
+      "itemIds": [
+        "feeds:8d864c36271a",
+        "hackernews:14608c7b8cfa"
+      ],
+      "dimensions": [
+        "law",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "character-ai-data-auction-fight"
+    },
+    {
+      "title": "A Cloud Giant Releases An Open-Weight Model To Keep Enterprise Data Out Of Rivals' Hands",
+      "itemIds": [
+        "feeds:a0f5bce6d3b1",
+        "feeds:26b6a1d268d9",
+        "huggingface:c3885bfd5623"
+      ],
+      "dimensions": [
+        "capabilities",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "amazon-ergo-open-model"
+    },
+    {
+      "title": "A Search Giant Plans To Turn Search Into A Personal AI Agent, While Easing Its Training Opt-Out",
+      "itemIds": [
+        "feeds:f84272456636",
+        "feeds:f814cf1c657a"
+      ],
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-search-agentic-shift"
+    },
+    {
+      "title": "A Judge Rebukes A Lawyer Who Leaned On AI Throughout A Courtroom Hearing",
+      "itemIds": [
+        "feeds:394361394908"
+      ],
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "lawyer-ai-courtroom-reliance"
+    }
+  ],
+  "brief": {
+    "concept": "The day's two biggest chip-maker stories sit side by side without touching: one sends its hardware into orbit by the billions, the other puts its chief in front of lawmakers over a separate security matter.",
+    "metaphor": "A rocket lifts a company's chips toward the stars in one panel, while in a separate panel the same company's chief answers for an unrelated scandal — two liftoffs, two different kinds of trouble.",
+    "cast": [
+      {
+        "who": "a chip-making company's building with its roof open to a launch pad",
+        "kind": "institution"
+      },
+      {
+        "who": "a rocket launching a cluster of small chip shapes into a starry sky",
+        "kind": "object"
+      },
+      {
+        "who": "a human chief executive standing at a hearing-room podium, hands raised",
+        "kind": "person"
+      },
+      {
+        "who": "a row of human lawmakers seated across from the podium",
+        "kind": "person"
+      },
+      {
+        "who": "a speech bubble above the executive reading 'mistakes were made'",
+        "kind": "object"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Two panels divided by a solid vertical line on a blueprint grid, with no arrow or dotted line connecting them, making clear these are different matters. Left panel: a rocket streaks upward from an open-roofed company building, trailing a cluster of small chip shapes toward a starry sky. Right panel: a human chief executive stands at a podium with a yellow-highlighted speech bubble reading 'mistakes were made', facing a row of seated lawmakers.",
+    "artType": "static",
+    "alt": "A two-panel technical drawing: on the left, a rocket launches a cluster of computer chips into a starry sky from a company building; on the right, separated by a dividing line, the same company's chief executive stands at a podium with a speech bubble reading 'mistakes were made', facing seated lawmakers over an unrelated matter."
+  },
+  "sources": [
+    {
+      "id": "feeds:91037781a3ad",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-01T14:55:32.000Z"
+    },
+    {
+      "id": "feeds:8aba8b10a1c3",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-01T21:31:12.000Z"
+    },
+    {
+      "id": "feeds:1f757ccfb01c",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-01T20:16:23.000Z"
+    },
+    {
+      "id": "feeds:ad3e416b3faa",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-01T15:21:28.000Z"
+    },
+    {
+      "id": "feeds:37aaabfdfb87",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-01T23:45:58.000Z"
+    },
+    {
+      "id": "feeds:4bb78e151bf7",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-01T15:10:22.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.29,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "revise"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-02T11:58:40.205Z"
+}
