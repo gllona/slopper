@@ -1,0 +1,100 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"chart\" (chart) was moved 4 px, 0 px to stay inside the artboard",
+          "\"chart\" extends outside the safe area in the final frame (x 14…434, y 70…370)",
+          "\"robot\" extends outside the safe area in the final frame (x 917…1056, y 400…668)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "The split blueprint concept is coherent and well-cast, but overlapping/clipped elements (the HEARING label buried under the chart, the LOCKED tag floating free of its door, the robot and chart breaching the safe area) make this feel unfinished rather than publish-ready.",
+        "revisionNotes": [
+          "The HEARING label is almost entirely hidden behind the chart (only a stray \"G\" shows) — move chart left/up or shrink it so the tag clears, per the safe-area lint warning.",
+          "Exec's raised arm stretches across the center divider almost into the LOCKED tag, blurring the two-panel split; shorten the arm or switch pose so the gesture stays on the left third.",
+          "LOCKED tag reads as floating between the exec and evaluator rather than sitting on the door; attach it directly above the door shape and enlarge the door so the latch beat is legible.",
+          "Robot sits right at the canvas edge and clips the safe area (x917-1056) per lint — pull it in to scale ~0.5 and offset left so it's fully visible.",
+          "Evaluator's clipboard blends into the datacenter's rack dots/lines behind it; move the clipboard forward or recolor so it reads as a separate prop, not part of the server racks.",
+          "Exec and evaluator share near-identical body shape, mood, and color, making the two-kinds-of-scrutiny contrast harder to parse at a glance — vary pose or add one differentiating prop (e.g. mic for exec) beyond the podium/rack backdrop."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The hearing side reads cleanly, but the lab side is let down by a misplaced clipboard, a LOCKED label that swallows the door and crosses the divider, an invisible mic, and crowded overlaps around the datacenter — combined with strong visual repetition of recent blueprint pieces, this doesn't clear the bar yet.",
+        "revisionNotes": [
+          "Clipboard prop renders near exec's hip instead of in the evaluator's hands — reattach it to 'evaluator' (side left) so the right-side read makes sense.",
+          "The LOCKED tag crosses the center divider and covers most of the door shape (even touching exec's raised arm) — shrink its scale and move it to attachTo door, side top, clear of the divider line.",
+          "Robot is drawn floating on top of the datacenter in open air, not 'watching through a window' as the brief calls for — add a window raw-shape around it so the staging matches the metaphor.",
+          "Mic prop is invisible in the final render (hidden behind podium/HEARING tag) — check its offset/scale so the microphone silhouette is actually visible at the podium.",
+          "Right half is cluttered: door, evaluator, datacenter racks, and robot all overlap in a tight cluster — widen the gap between door and datacenter (or drop datacenter scale to ~0.8) so the locked-door beat reads on its own.",
+          "Center divider line, falling chart, and datacenter+robot motif closely echo several recent blueprint pieces — vary the layout (e.g., diagonal split, different chart treatment) to freshen novelty."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The hearing-room half lands clearly, but the locked-door half is undersized, overlapping, and mislabeled, leaving the composition lopsided and the second half of the joke hard to parse — not ready to publish as is.",
+        "revisionNotes": [
+          "Door component is nearly invisible and the LOCKED tag reads as 'OCKED', clipped and overlapping the evaluator's arm instead of sitting over the door — scale door to ~1.1 and move the label fully onto it.",
+          "The datacenter/window/robot cluster is too small and stacked tight, making the window-robot and the free-standing robot read as two separate robots; scale datacenter to ~0.9 and increase the offset between window and robot so only one robot reads.",
+          "Right side (door, evaluator, datacenter) is cramped into a small corner while the left (chart, podium, exec) dominates, leaving large empty background at top-right and bottom-middle; scale up the right-hand group and shift its anchor further right to balance the square.",
+          "Evaluator's clipboard prop renders as an ambiguous small box, easy to confuse with the door's latch circle; redraw it as a clearer raw clipboard shape (paper + lines) distinct from the latch accent.",
+          "Blueprint grid plus a split human-vs-robot/institution layout closely echoes several recent sloppers (padlock/robot scene, 'separate matters' scene); vary the background treatment or add an asymmetric divider so this frame reads as distinct.",
+          "Left scene (hearing, chart, exec) reads clearly on its own; keep that half as-is while fixing the right half."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}

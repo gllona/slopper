@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-04",
+  "number": 66,
+  "mode": "fresh",
+  "motto": "Grilled Again, Watched Less",
+  "phrase": "A chip maker's credibility took another hit in the Senate, sinking its stock. The same day, a top AI lab was accused of restricting its own outside watchdogs.",
+  "phraseAlternatives": [
+    "A chip maker faced fresh Senate fire and a falling stock price. Meanwhile, a leading AI lab was accused of keeping its independent checkers at arm's length.",
+    "Senators piled more questions on a chip maker as its shares slid further. The same week, a top AI lab limited the outsiders hired to watch it work.",
+    "A chip maker's stock fell again after another rough Senate hearing. Elsewhere, an AI lab was accused of boxing out the experts meant to supervise it.",
+    "More questions, less trust: a chip maker's stock dropped after another Senate grilling. A top AI lab, meanwhile, was accused of narrowing its own oversight."
+  ],
+  "alt": "Blueprint-style split scene. On the left, a worried executive shrugs with hands up behind a lectern under a HEARING tag while a chart line plunges to a yellow-highlighted tip above him. On the right, a lab building's door clicks shut with a glowing yellow latch under a LOCKED tag; a human evaluator holding a clipboard stands outside while a small robot watches calmly from a window above.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 2,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "nvidia-spy-case",
+    "dumfries-house-ai-principles",
+    "wef-ai-jobs-forecast-2032",
+    "openai-evaluator-restriction",
+    "automated-ai-cyberattack-breach",
+    "amazon-ai-toy-safety-crackdown"
+  ],
+  "topStories": [
+    {
+      "title": "Nvidia Chief's Senate Credibility Crisis Deepens, Stock Slides",
+      "itemIds": [
+        "feeds:55e3298ef3c2",
+        "feeds:0924b22abc76",
+        "feeds:7d90f4cce3ee",
+        "feeds:06b7fa4e9d8d",
+        "feeds:ceee8b19609d",
+        "feeds:cc2b04bff32f"
+      ],
+      "dimensions": [
+        "industry",
+        "policy",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Tech Giants Sign AI Principles After Meeting The King",
+      "itemIds": [
+        "feeds:ec9cafba6d8f"
+      ],
+      "dimensions": [
+        "policy",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "dumfries-house-ai-principles"
+    },
+    {
+      "title": "World Economic Forum Forecasts Millions Of New Jobs By 2032",
+      "itemIds": [
+        "gdelt:437e6c090bf6",
+        "gdelt:aa39ea6838a7",
+        "gdelt:2a57e21c32aa",
+        "gdelt:33284f3727a4",
+        "gdelt:44da1fdd614c"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "wef-ai-jobs-forecast-2032"
+    },
+    {
+      "title": "AI Lab Accused Of Restricting Its Independent Safety Evaluators",
+      "itemIds": [
+        "feeds:650adfef3609"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "openai-evaluator-restriction"
+    },
+    {
+      "title": "Delivery App Hacked Using Automated AI Tools",
+      "itemIds": [
+        "feeds:dd973d177a05"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "automated-ai-cyberattack-breach"
+    },
+    {
+      "title": "AI Toy Makers Face Holiday Collapse As Bans Loom",
+      "itemIds": [
+        "feeds:c180bbe9848c"
+      ],
+      "dimensions": [
+        "society",
+        "education",
+        "industry"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "amazon-ai-toy-safety-crackdown"
+    }
+  ],
+  "brief": {
+    "concept": "A chip company's chief wilts under another round of Senate questions as his stock arrow plunges beside him, while across the frame a lab locks its own front door on the human evaluator sent to check its AI.",
+    "metaphor": "Two kinds of scrutiny on the same day: one loud and public, one quietly shut out.",
+    "cast": [
+      {
+        "who": "a chip company's chief executive standing at a hearing-room podium, hands raised",
+        "kind": "person"
+      },
+      {
+        "who": "a falling stock arrow behind the podium",
+        "kind": "object"
+      },
+      {
+        "who": "a lab building with its front door shown locking itself",
+        "kind": "institution"
+      },
+      {
+        "who": "a human evaluator standing outside the locked lab door, holding a clipboard",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot watching calmly from the lab's window",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split scene on a blueprint grid. Left half: a hearing-room podium with the executive figure, hands raised, a steep falling arrow line behind him. Right half: a lab building in cross-section, its front door shown mid-latch; the evaluator stands outside, clipboard lowered, while the small AI robot sits visible through an interior window. One yellow highlight marks the door's latch and the arrow's tip, the two points of the joke.",
+    "artType": "static",
+    "alt": "Split blueprint-style illustration: on the left, a company executive raises his hands at a hearing podium while a stock arrow plunges behind him; on the right, a lab building locks its front door on a human evaluator holding a clipboard, while a small AI robot watches calmly from a window inside."
+  },
+  "sources": [
+    {
+      "id": "feeds:ceee8b19609d",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-04T21:14:42.000Z"
+    },
+    {
+      "id": "feeds:06b7fa4e9d8d",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-04T12:41:08.000Z"
+    },
+    {
+      "id": "feeds:0924b22abc76",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-04T18:52:15.000Z"
+    },
+    {
+      "id": "feeds:650adfef3609",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-04T21:02:42.000Z"
+    },
+    {
+      "id": "feeds:7d90f4cce3ee",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-04T00:14:12.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.14,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-05T11:31:00.480Z"
+}
