@@ -1,0 +1,181 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "building",
+      "component": "raw",
+      "at": {
+        "x": 0.095,
+        "y": 0.27
+      },
+      "scale": 0.9,
+      "props": {
+        "width": 80,
+        "height": 180
+      },
+      "svg": "<rect class=\"r-body\" x=\"10\" y=\"40\" width=\"60\" height=\"140\"/><path class=\"r-line\" d=\"M5,40 L75,40 L65,15 L15,15 Z\"/><line class=\"r-line\" x1=\"25\" y1=\"70\" x2=\"55\" y2=\"70\"/><line class=\"r-line\" x1=\"25\" y1=\"100\" x2=\"55\" y2=\"100\"/><line class=\"r-line\" x1=\"25\" y1=\"130\" x2=\"55\" y2=\"130\"/>"
+    },
+    {
+      "id": "chart",
+      "component": "chart",
+      "at": {
+        "x": 0.29,
+        "y": 0.235
+      },
+      "scale": 0.66,
+      "props": {
+        "type": "line",
+        "values": [
+          0.85,
+          0.7,
+          0.55,
+          0.4,
+          0.25,
+          0.12
+        ],
+        "highlight": "last",
+        "arrow": true,
+        "frame": true
+      }
+    },
+    {
+      "id": "stock-label",
+      "component": "label",
+      "attachTo": "chart",
+      "side": "top",
+      "offset": [
+        0,
+        -14
+      ],
+      "scale": 1,
+      "props": {
+        "text": "STOCK",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    },
+    {
+      "id": "furniture",
+      "component": "raw",
+      "at": {
+        "x": 0.311,
+        "y": 0.63
+      },
+      "scale": 1,
+      "props": {
+        "width": 520,
+        "height": 160
+      },
+      "svg": "<path class=\"r-body\" d=\"M57,160 L57,60 L137,60 L137,160 Z\"/><path class=\"r-line\" d=\"M47,60 L147,60 L132,30 L62,30 Z\"/><line class=\"r-line\" x1=\"97\" y1=\"60\" x2=\"97\" y2=\"160\"/><path class=\"r-body\" d=\"M235,160 L235,100 L495,100 L495,160 Z\"/><path class=\"r-line\" d=\"M225,100 L505,100 L490,75 L250,75 Z\"/>"
+    },
+    {
+      "id": "executive",
+      "component": "human",
+      "at": {
+        "x": 0.16,
+        "y": 0.66
+      },
+      "scale": 0.75,
+      "props": {
+        "mood": "sad",
+        "pose": "stand",
+        "color": "body",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "lawmaker-a",
+      "component": "human",
+      "at": {
+        "x": 0.335,
+        "y": 0.66
+      },
+      "scale": 0.65,
+      "flip": true,
+      "props": {
+        "mood": "neutral",
+        "pose": "sit",
+        "color": "body"
+      }
+    },
+    {
+      "id": "lawmaker-b",
+      "component": "human",
+      "at": {
+        "x": 0.48,
+        "y": 0.66
+      },
+      "scale": 0.65,
+      "flip": true,
+      "props": {
+        "mood": "neutral",
+        "pose": "sit",
+        "color": "body"
+      }
+    },
+    {
+      "id": "lock",
+      "component": "raw",
+      "at": {
+        "x": 0.735,
+        "y": 0.37
+      },
+      "scale": 0.95,
+      "props": {
+        "width": 400,
+        "height": 460
+      },
+      "svg": "<path class=\"r-line\" d=\"M120,200 C120,60 280,60 280,200\"/><path class=\"r-body\" d=\"M80,200 L180,200 L155,260 L185,300 L150,340 L180,380 L150,420 L80,420 Z\"/><path class=\"r-body\" d=\"M320,200 L220,200 L245,260 L215,300 L250,340 L220,380 L250,420 L320,420 Z\"/>"
+    },
+    {
+      "id": "coin",
+      "component": "raw",
+      "at": {
+        "x": 0.735,
+        "y": 0.68
+      },
+      "scale": 1.25,
+      "props": {
+        "width": 120,
+        "height": 120
+      },
+      "svg": "<circle class=\"r-accent\" cx=\"60\" cy=\"60\" r=\"48\"/><circle class=\"r-line\" cx=\"60\" cy=\"60\" r=\"48\"/><circle class=\"r-thin\" cx=\"60\" cy=\"60\" r=\"30\"/>"
+    },
+    {
+      "id": "coin-label",
+      "component": "label",
+      "attachTo": "coin",
+      "side": "bottom",
+      "offset": [
+        0,
+        14
+      ],
+      "scale": 1,
+      "props": {
+        "text": "COIN",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    },
+    {
+      "id": "robot-hand",
+      "component": "raw",
+      "at": {
+        "x": 0.69,
+        "y": 0.5
+      },
+      "scale": 1.4,
+      "rotate": 20,
+      "props": {
+        "width": 140,
+        "height": 140
+      },
+      "svg": "<rect class=\"r-body\" x=\"15\" y=\"45\" width=\"46\" height=\"62\" rx=\"8\"/><path class=\"r-line\" d=\"M61,55 L105,35 M61,70 L110,72 M61,88 L100,112\"/><circle class=\"r-ink\" cx=\"38\" cy=\"72\" r=\"9\"/>"
+    }
+  ],
+  "alt": "A blueprint diagram of two falling stories: on the left, an office building beside a sharply dropping stock chart, with an executive standing at a podium facing two seated lawmakers; on the right, a giant padlock cracked open as a coin falls through the gap and a robot hand reaches after it."
+}

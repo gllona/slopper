@@ -1,0 +1,17 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "phrase: 'A chip maker's shares sank after a bruising Senate hearing on chip smuggling.'",
+          "suggestion": "The cited BBC market article attributes the share slide to broader 'AI concerns,' not explicitly the Senate hearing. Soften the causal link, e.g. 'A chip maker's shares sank amid a bruising Senate hearing on chip smuggling' instead of 'after,' to avoid implying a direct causal claim not stated in the sources.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
