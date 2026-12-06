@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-05",
+  "number": 67,
+  "mode": "fresh",
+  "motto": "Weak Locks, Weaker Memory",
+  "phrase": "Two AI labs found a crack in the internet's locks and alerted the authorities. A tech executive told lawmakers he could not recall or didn't know, 260 times combined.",
+  "phraseAlternatives": [
+    "Two AI labs quietly found a crack in the internet's locks and told regulators first. A tech executive, under oath, could not recall almost anything.",
+    "AI labs found a crack in global encryption and sounded the alarm first. A tech executive, before lawmakers, remembered almost nothing at all.",
+    "A country billed a tech giant for AI doctors on its video platform. Meanwhile, an investor warned that without rules, AI could end humanity.",
+    "Two AI labs discovered a weakness in the internet's encryption and called the regulators. A tech executive answered lawmakers with 'I don't know,' again and again."
+  ],
+  "alt": "A small robot and a proud human researcher point a magnifying glass at a glowing crack in a giant padlock on one side. On the other side, a worried executive stands at a podium with a speech bubble full of question marks, facing a seated lawmaker.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "safety": 3,
+    "policy": 3,
+    "science": 2,
+    "law": 2,
+    "industry": 2,
+    "society": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-threat-to-cryptography",
+    "nvidia-spy-case",
+    "brazil-ai-fake-doctors-liability",
+    "ai-investor-extinction-warning",
+    "ai-companion-dolls-isolation"
+  ],
+  "topStories": [
+    {
+      "title": "AI Labs Confirm Internet Encryption Weaknesses, Trigger NSA Warning",
+      "itemIds": [
+        "feeds:01a3a9cc1b56",
+        "feeds:c8965f9fc3a8",
+        "feeds:4d5b933a91c8",
+        "techmeme:680e3ff95550",
+        "techmeme:c01e6f7870c5",
+        "feeds:be8d1dfc68a4",
+        "hackernews:e2c29b06b594"
+      ],
+      "dimensions": [
+        "safety",
+        "science",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "A Chipmaker's Chief Says 'I Do Not Recall' In Marathon Testimony, Fueling Lawsuits",
+      "itemIds": [
+        "feeds:6006ed602d69",
+        "feeds:db164f27165d",
+        "techmeme:2524e4aac33c",
+        "feeds:fa969b65f041",
+        "techmeme:6aeae72d3a16"
+      ],
+      "dimensions": [
+        "law",
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Brazil Bills A Tech Giant Over AI-Generated Fake Doctors On Its Video Platform",
+      "itemIds": [
+        "hackernews:e2b0e5e39def"
+      ],
+      "dimensions": [
+        "law",
+        "society",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "brazil-ai-fake-doctors-liability"
+    },
+    {
+      "title": "An AI Investor Warns Governments Are Unprepared For Extinction-Level Risk",
+      "itemIds": [
+        "feeds:4687a755c850",
+        "feeds:775a246fc72f",
+        "gdelt:df641cc44c5b",
+        "gdelt:244f9d8ed7ed",
+        "gdelt:a2d54115d9ba"
+      ],
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-investor-extinction-warning"
+    },
+    {
+      "title": "AI-Powered Companion Dolls Spread As Social Isolation Rises",
+      "itemIds": [
+        "techmeme:ebeb4f063f66"
+      ],
+      "dimensions": [
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-companion-dolls-isolation"
+    }
+  ],
+  "brief": {
+    "concept": "A small AI robot points out a crack in the internet's giant padlock to a human researcher who is already writing it up for the authorities, while across the frame a human executive at a hearing podium answers every question with nothing but question marks.",
+    "metaphor": "The internet's lock gets a quiet, responsible checkup from the AI that found the flaw, while a company's own chief can't account for anything under oath.",
+    "cast": [
+      {
+        "who": "a giant padlock representing the internet's encryption, with a thin glowing crack",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot pointing a magnifying glass at the crack",
+        "kind": "ai"
+      },
+      {
+        "who": "a human researcher holding up a folded report",
+        "kind": "person"
+      },
+      {
+        "who": "a human executive standing at a hearing-room podium, speech bubble full of question marks",
+        "kind": "person"
+      },
+      {
+        "who": "a row of human lawmakers seated across from the podium",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split frame with a thin vertical divide. Left half: a cracked padlock glows faintly; a small AI robot points a magnifying glass at the crack while a human researcher beside it holds up a report. Right half: a human executive stands at a podium with a speech bubble full of question marks, facing a row of seated human lawmakers.",
+    "artType": "static",
+    "alt": "On one side, a small AI robot points a magnifying glass at a crack in a giant padlock while a human researcher holds up a report. On the other side, a human executive stands at a hearing podium with a speech bubble full of question marks, facing seated lawmakers."
+  },
+  "sources": [
+    {
+      "id": "feeds:01a3a9cc1b56",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-05T19:49:32.000Z"
+    },
+    {
+      "id": "feeds:4d5b933a91c8",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-05T20:56:26.000Z"
+    },
+    {
+      "id": "techmeme:680e3ff95550",
+      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+      "url": "https://www.techmeme.com/261205/p12",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-05T17:35:01.000Z"
+    },
+    {
+      "id": "feeds:6006ed602d69",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-05T16:45:11.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.29,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "revise"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-06T11:50:39.380Z"
+}

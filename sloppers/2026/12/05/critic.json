@@ -1,0 +1,99 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The split-frame contrast (diligent robot+researcher vs. stonewalling exec's \"???\") reads clearly and casts correctly, but it recycles a padlock-crack-and-robot motif seen in recent sloppers, and has real rendering snags — a floating magnifying glass, an exec that looks like he's standing on a box rather than behind a podium, and a lawmaker with a broken-looking leg. Fails on novelty and polish.",
+        "revisionNotes": [
+          "Swap out the cracked-padlock + robot-with-magnifying-glass motif: at least two recent sloppers (encryption/lock panels) already used a padlock-and-robot setup, so this reads as a near-repeat. Try a different object metaphor (frayed cable, cracked window) for freshness.",
+          "Reattach the 'glass' component directly to the bot's raised hand (anchor to arm tip) instead of floating offset near the crack; right now it reads as an unrelated shape hovering by the lock, not something the robot is holding.",
+          "Redraw the podium so the exec stands behind it, not on top of it: lower the top-ledge rect to waist height and increase body overlap, or the box reads like a pedestal the exec is standing on.",
+          "The lawmaker's pose='sit' renders with a stray thin line past the leg that looks like a broken limb; add a simple chair/seat raw-shape under them and show 2-3 lawmakers in a row as the brief asks, not one.",
+          "Thin the padlock crack to match the brief's 'thin glowing crack' — the current pink bolt is thick and reads more like a lightning strike than a hairline fracture.",
+          "Swap the researcher's open-book prop for a folded-paper/report shape (raw shape) to match the brief's 'folded report' more literally."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The hearing-room half lands clearly, but the padlock/crack half doesn't read as a padlock (looks like a chain link) with props floating disconnected from the characters, and the layout repeats recent sloppers' split-frame/bench-of-lawmakers composition, so this doesn't pass.",
+        "revisionNotes": [
+          "Rebuild 'crack-chain' as a recognizable giant padlock (round shackle + rectangular body) with a bright crack through it; the current linked-ellipse shape reads as a chain link or infinity symbol, not a lock.",
+          "The magnifying glass prop floats disconnected above the robot's head with no visual link to the crack far above it; attach it directly to the padlock so the robot visibly points it at the crack, e.g. scale the glass to 0.8 and anchor it to the crack-chain element's edge.",
+          "At this scale the magnifying glass glyph reads as a stray comma mark; redraw with a clearer circle+handle silhouette or scale it up to ~0.8.",
+          "The folded-report glyph above the researcher's raised hand is tiny and orphaned; scale to ~0.7 and move it into the hand so the 'holding up a report' beat is readable.",
+          "Pull the padlock/crack element down closer to the robot-researcher pair (currently in empty space at y=0.27 vs. figures at y=0.86) so the left half reads as one connected scene rather than two separated vignettes.",
+          "Split-frame-with-wavy-divider plus a bench of seated lawmakers closely repeats recent sloppers' courtroom/hearing layouts; vary the divider (e.g. make the crack itself the dividing line) or change the lawmakers' arrangement for more novelty."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bot\" extends outside the safe area in the final frame (x 18…284, y 585…950)",
+          "\"lawmaker-b\" extends outside the safe area in the final frame (x 929…1026, y 781…923)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Fails: the central padlock prop misreads as a handbag, severing the crack/magnifying-glass joke, and both halves have floating, disconnected props plus two safe-area clipping bugs confirmed by the lint warnings.",
+        "revisionNotes": [
+          "Rebuild 'padlock': it reads as a red tote bag with loop handles, not a padlock. Lower the shackle arc to meet the body, outline the body instead of solid red fill, and redraw the crack as a thin jagged line, not a bolt-shaped polygon.",
+          "Attach 'glass' directly onto the crack via attachTo/offset tuned to intersect it; currently it floats disconnected above the scene and inspects nothing.",
+          "Move 'bot' inside the safe area: shift anchor x from 0.14 toward ~0.18 or drop scale to ~0.6 so the raised arm stops clipping the left edge (lint: bot extends x 18…284).",
+          "Shift 'lawmaker-b' anchor from x:0.905 toward ~0.86 and trim scale slightly so the figure sits fully inside the right edge (lint: lawmaker-b extends x 929…1026).",
+          "Add the thin vertical divider called for in the brief's split-frame composition; without it the two halves read as unrelated vignettes with a dead empty middle.",
+          "Padlock+small robot+human-with-report layout echoes a recent slopper (top row, 2nd thumbnail); vary anchors/scale or add a distinguishing background prop."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    }
+  ]
+}

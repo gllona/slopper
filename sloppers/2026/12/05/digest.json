@@ -1,0 +1,891 @@
+{
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-06T11:08:33.955Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "source": "gdelt",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:da62863499fe",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play…",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:01a3a9cc1b56",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to…",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:f0d06026cbd4",
+      "source": "feeds",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on…",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:be8d1dfc68a4",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "snippet": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "score": 27,
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:c8965f9fc3a8",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:a1f1ba25014f",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:6006ed602d69",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "title": "Jensen Huang does not recall",
+      "snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:db164f27165d",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:d60c96e50bc4",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:4d5b933a91c8",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "snippet": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "publishedAt": "2026-12-05T20:56:26.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:4687a755c850",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "snippet": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "publishedAt": "2026-12-05T10:59:40.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:775a246fc72f",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "snippet": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+      "publishedAt": "2026-12-05T09:14:54.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:a17f5e949ce9",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "title": "Meet the face behind a viral AI chatbot",
+      "snippet": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+      "publishedAt": "2026-12-05T07:48:33.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:fa969b65f041",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "snippet": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "publishedAt": "2026-12-05T02:08:26.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:6e4e825d5fa7",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p15",
+      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
+      "snippet": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% — After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond…",
+      "publishedAt": "2026-12-05T22:55:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:7b1c83cb2dc0",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p14",
+      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+      "snippet": "The Information : Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew — Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company led in part by a…",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:2524e4aac33c",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p13",
+      "title": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
+      "snippet": "Bloomberg : Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors — As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about chip smuggling to…",
+      "publishedAt": "2026-12-05T19:55:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:680e3ff95550",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p12",
+      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+      "snippet": "Anthropic : Anthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don't affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses …",
+      "publishedAt": "2026-12-05T17:35:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:29664f68e4ec",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p11",
+      "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
+      "snippet": "Julie Bort / TechCrunch : OpenAI CFO says its ad business “annualized a $3B run rate” off Cyber Monday, “less than a month” after hitting $2B, but “it will take a bit” to become steady — OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street…",
+      "publishedAt": "2026-12-05T16:45:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:c01e6f7870c5",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p10",
+      "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
+      "snippet": "Alex Wickham / Bloomberg : The head of MI6 calls for “crisis hotlines” between the West and China on AI and says the world should prepare for “a period of broad, complex cyber disruption” — The head of Britain's foreign intelligence service, MI6, has called for crisis hotlines to be established…",
+      "publishedAt": "2026-12-05T16:01:44.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:0dd5f853cb6f",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p9",
+      "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
+      "snippet": "Jeanna Smialek / New York Times : As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps — Much of the world has been left on the outside as two superpowers remake the economic order. The…",
+      "publishedAt": "2026-12-05T15:30:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:ebeb4f063f66",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p8",
+      "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
+      "snippet": "K. Oanh Ha / Bloomberg : A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally — In 2023, Jace Colvin was busy running her massage business. Divorced and with little time for dating, she missed…",
+      "publishedAt": "2026-12-05T12:05:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:6aeae72d3a16",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261205/p7",
+      "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
+      "snippet": "Bloomberg : Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China — Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces…",
+      "publishedAt": "2026-12-05T08:05:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:415333925118",
+      "source": "hackernews",
+      "url": "https://mistral.ai/products/vibe/",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "snippet": "426 points and 146 comments on Hacker News (https://news.ycombinator.com/item?id=50774578).",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
+      "score": 426,
+      "publisher": "mistral.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:82e48de6d5fb",
+      "source": "hackernews",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "snippet": "273 points and 188 comments on Hacker News (https://news.ycombinator.com/item?id=50769052).",
+      "publishedAt": "2026-12-05T01:02:50.000Z",
+      "score": 273,
+      "publisher": "andonlabs.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:e2b0e5e39def",
+      "source": "hackernews",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "snippet": "187 points and 73 comments on Hacker News (https://news.ycombinator.com/item?id=50777949).",
+      "publishedAt": "2026-12-05T21:20:56.000Z",
+      "score": 187,
+      "publisher": "latinamericanpost.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6f826dc815f6",
+      "source": "hackernews",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "snippet": "142 points and 52 comments on Hacker News (https://news.ycombinator.com/item?id=50773867).",
+      "publishedAt": "2026-12-05T14:23:49.000Z",
+      "score": 142,
+      "publisher": "journals.sagepub.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:67d586e9f8ec",
+      "source": "hackernews",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "snippet": "102 points and 43 comments on Hacker News (https://news.ycombinator.com/item?id=50773386).",
+      "publishedAt": "2026-12-05T13:36:57.000Z",
+      "score": 102,
+      "publisher": "kidger.site",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:2ea48ab7c00e",
+      "source": "hackernews",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "snippet": "81 points and 12 comments on Hacker News (https://news.ycombinator.com/item?id=50774533).",
+      "publishedAt": "2026-12-05T15:34:07.000Z",
+      "score": 81,
+      "publisher": "ctvnews.ca",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:44cf45ddf75a",
+      "source": "hackernews",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "snippet": "70 points and 89 comments on Hacker News (https://news.ycombinator.com/item?id=50770069).",
+      "publishedAt": "2026-12-05T03:53:54.000Z",
+      "score": 70,
+      "publisher": "ubs.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a538ec5e3dc2",
+      "source": "hackernews",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "snippet": "64 points and 48 comments on Hacker News (https://news.ycombinator.com/item?id=50778581).",
+      "publishedAt": "2026-12-05T22:28:18.000Z",
+      "score": 64,
+      "publisher": "roboticscenter.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:e2c29b06b594",
+      "source": "hackernews",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "snippet": "58 points and 6 comments on Hacker News (https://news.ycombinator.com/item?id=50775498).",
+      "publishedAt": "2026-12-05T17:04:27.000Z",
+      "score": 58,
+      "publisher": "xda-developers.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0011f826a1d9",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "snippet": "56 points and 33 comments on Hacker News (https://news.ycombinator.com/item?id=50773852).",
+      "publishedAt": "2026-12-05T14:21:32.000Z",
+      "score": 56,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6426de9996b1",
+      "source": "hackernews",
+      "url": "https://github.com/haschka/qe",
+      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "snippet": "34 points and 11 comments on Hacker News (https://news.ycombinator.com/item?id=50774037).",
+      "publishedAt": "2026-12-05T14:41:55.000Z",
+      "score": 34,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:04e20e54b951",
+      "source": "hackernews",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "snippet": "30 points and 2 comments on Hacker News (https://news.ycombinator.com/item?id=50774430).",
+      "publishedAt": "2026-12-05T15:23:40.000Z",
+      "score": 30,
+      "publisher": "fastcompany.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:2ddc64a7ab7d",
+      "source": "hackernews",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+      "snippet": "28 points and 2 comments on Hacker News (https://news.ycombinator.com/item?id=50777633).",
+      "publishedAt": "2026-12-05T20:43:13.000Z",
+      "score": 28,
+      "publisher": "airandspaceforces.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:371bac428f27",
+      "source": "hackernews",
+      "url": "https://d20bench.com/",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "snippet": "27 points and 2 comments on Hacker News (https://news.ycombinator.com/item?id=50778122).",
+      "publishedAt": "2026-12-05T21:38:56.000Z",
+      "score": 27,
+      "publisher": "d20bench.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:8bf7db41037a",
+      "source": "hackernews",
+      "url": "https://ibexlang.org/polars.html",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "snippet": "26 points and 8 comments on Hacker News (https://news.ycombinator.com/item?id=50776426).",
+      "publishedAt": "2026-12-05T18:37:56.000Z",
+      "score": 26,
+      "publisher": "ibexlang.org",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:c8a29cd73a6a",
+      "source": "gdelt",
+      "url": "https://www.zazoom.it/2026-12-05/intelligenza-artificiale-a-scuola-quali-sistemi-sono-vietati-quali-a-basso-rischio-e-quali-ad-alto-rischio-la-tabella-del-ministero-che-i-dirigenti-scolastici-devono-conoscere/20018516/",
+      "title": "Intelligenza artificiale a scuola quali sistemi sono vietati quali a basso rischio e quali ad alto rischio | la tabella del Ministero che i Dirigenti scolastici devono conoscere",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "zazoom.it",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:c3b39a7d9cf8",
+      "source": "gdelt",
+      "url": "https://www.terra.com.br/noticias/educacao/apos-perder-gato-para-doenca-silenciosa-aluno-se-une-a-grupo-e-cria-comedouro-inteligente-com-ia-para-monitorar-saude-de-pets,03d5ed4b1517564ef34d02bff1f100beexdc7rek.html",
+      "title": "Após perder gato para doença silenciosa , aluno se une a grupo e cria comedouro inteligente com IA para monitorar saúde de pets",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "terra.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:df641cc44c5b",
+      "source": "gdelt",
+      "url": "https://naslovi.net/2026-12-05/politika/suosnivac-skajpa-jan-talin-vi-moze-sama-da-se-razvija-preti-nam-izumiranje/42698535",
+      "title": "Suosnivač „ Skajpa Jan Talin : VI može sama da se razvija , preti nam izumiranje",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "naslovi.net",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:dacc6fb13e5d",
+      "source": "gdelt",
+      "url": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686",
+      "title": "How young people can adapt to AI and a changing job market",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "dw.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:b7eb91c39866",
+      "source": "gdelt",
+      "url": "https://www.zazoom.it/2026-12-05/il-monologo-di-crozza-sui-paradossi-dellintelligenza-artificiale-tenetevi-chatgpt-noi-ci-teniamo-la-panda-gpl/20018473/",
+      "title": "Il monologo di Crozza sui paradossi dellintelligenza artificiale | Tenetevi Chatgpt noi ci teniamo la Panda gpl",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "zazoom.it",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:ad9bb36fe457",
+      "source": "gdelt",
+      "url": "https://www.divyabhaskar.co.in/local/gujarat/ahmedabad/news/hbk-career-konnect-ahmedabad-education-fair-university-visit-139894985.html",
+      "title": "HBK Career Konnect 5 . 0 શૈક્ષણિક મેળાનું આયોજન : 100થી વધુ યુનિવર્સિટીઓ એક જ છત નીચે , 6000થી વધુ વિદ્યાર્થીઓએ વિઝિટ કરી - HBK Career Konnect 5 . 0 Ahmedabad ; 100+ Universities Join Edu Fair",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "divyabhaskar.co.in",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:221d1a7d95b6",
+      "source": "gdelt",
+      "url": "https://www.lavozdegalicia.es/noticia/coruna/2026/12/05/primer-instituto-confucio-norte-peninsular-tendra-sede-coruna-tras-acuerdo-uie-uibe/00031796471525211850336.htm",
+      "title": "El primer Instituto Confucio del norte peninsular tendrá sede en A Coruña tras el acuerdo entre UIE y UIBE",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "lavozdegalicia.es",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:e0ff1dbfeb22",
+      "source": "gdelt",
+      "url": "https://www.andaluciainformacion.es/sevilla/andalucia-sevilla-estudiantes-us-firmaran-declaracion-responsable-uso-ia-trabajos-academicos/202612051242273558805.html",
+      "title": "Estudiantes de la US firmarán un compromiso sobre uso de IA en sus trabajos",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "andaluciainformacion.es",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:8c994edc95e7",
+      "source": "gdelt",
+      "url": "https://www.glas-slavonije.hr/novosti/hrvatska/2026/12/05/fuchs-studenti-u-hrvatskoj-placaju-rucak-0-86-eura-toga-nema-nigdje-u-europ-802025/",
+      "title": "Fuchs : Studenti u Hrvatskoj plaćaju ručak 0 , 86 eura , toga nema nigdje u Europ",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "glas-slavonije.hr",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:af830bc46e8a",
+      "source": "gdelt",
+      "url": "https://www.esdiario.com/sostenibilidad/261205/204858/elena-faba-encarnacion-firma-habitual-esdiario-nominada-top-100-mujeres-lideres-espana.html",
+      "title": "Elena Faba de la Encarnación , firma habitual de EsDiario , nominada a las Top 100 Mujeres Líderes de España",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "esdiario.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:d90c468a7803",
+      "source": "gdelt",
+      "url": "https://pulsoslp.com.mx/nacional/zatarain-abandona-cargo-en-conagua/2114608",
+      "title": "Zataráin abandona cargo en Conagua",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "pulsoslp.com.mx",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:b7c18118fb28",
+      "source": "gdelt",
+      "url": "https://www.record.com.mx/historia/cuidado-con-tu-aguinaldo-alertan-por-fraudes-en-diciembre-asi-pueden-robarte-tu-dinero-2026120519164946591",
+      "title": "¡ Cuidado con tu aguinaldo ! Alertan por fraudes en diciembre : así pueden robarte tu dinero",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "record.com.mx",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:ea585c520b94",
+      "source": "gdelt",
+      "url": "https://pulsoslp.com.mx/nacional/salinera-en-total-abandono/2114605",
+      "title": "Salinera , en total abandono",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "pulsoslp.com.mx",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:ab3fe2f97c8e",
+      "source": "gdelt",
+      "url": "https://omirante.pt/sociedade/2026-12-05-quercus-contesta-instalacao-de-centro-de-dados-para-inteligencia-artificial-em-coruche-dd64bf03",
+      "title": "O MIRANTE | Quercus contesta instalao de centro de dados para inteligência artificial em Coruche",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "omirante.pt",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:fe54c94814f4",
+      "source": "gdelt",
+      "url": "https://www.parkiet.com/gospodarka-swiatowa/art45588851-noblista-jean-tirole-potrzebujemy-regulacji-a-nie-biurokracji",
+      "title": "Noblista Jean Tirole : Potrzebujemy regulacji , a nie biurokracji",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "parkiet.com",
+      "lang": "pl"
+    },
+    {
+      "id": "gdelt:8147aa2591b2",
+      "source": "gdelt",
+      "url": "https://www.butlereagle.com/20261205/u-s-loses-6000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-marke/",
+      "title": "U . S . loses 6 , 000 jobs but unemployment falls as retirements , immigration crackdown reshape job marke – Butler Eagle",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "butlereagle.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:244f9d8ed7ed",
+      "source": "gdelt",
+      "url": "https://www.money.ro/stiri/un-scenariu-terifiant-ai-ar-putea-elimina-omenirea-in-cativa-ani-niciun-guvern-n-mxaa92ee",
+      "title": "Un scenariu terifiant : AI ar putea elimina omenirea în câțiva ani . „ Niciun guvern nu înțelege ce urmează",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "money.ro",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:18bdc3bb69df",
+      "source": "gdelt",
+      "url": "https://newpost.gr/eidiseis/kyvernoepithesi-sti-ggps-fovoi-oti-oi-chaker-diatiroyn-prosvasi-sta-systimata/",
+      "title": "Κυβερνοεπίθεση στη ΓΓΠΣ : Φόβοι για συνεχιζόμενη πρόσβαση χάκερ",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "newpost.gr",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:73b06871a163",
+      "source": "gdelt",
+      "url": "https://pulsoslp.com.mx/slp/banobras-financiamiento-municipios-san-luis-potosi-2027/2114666",
+      "title": "Banobras financiamiento municipios San Luis Potosí 2027",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "pulsoslp.com.mx",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:7e735d37458c",
+      "source": "gdelt",
+      "url": "https://www.addustour.com/articles/1608598-%D8%B9%D9%85%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA",
+      "title": "عمان تستضيف البطولة العالمية للروبوتات",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "addustour.com",
+      "lang": "ar"
+    },
+    {
+      "id": "gdelt:95679ee7ff52",
+      "source": "gdelt",
+      "url": "https://www.mersinhaber.com/haber-eskisehirde-anadolu-universitesinde-yapay-zek-calistayi-gerceklestiriliyor/868327",
+      "title": "Eskişehirde Anadolu Üniversitesinde Yapay Zekâ Çalıştayı Gerçekleştiriliyor",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "mersinhaber.com",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:e9e3e867affe",
+      "source": "gdelt",
+      "url": "https://www.blic.rs/vesti/svet/njujork-tajms-hakeri-povezani-sa-kinom-verovatno-stoje-iza-upada-u-nekoliko-agencija/4nfxfd9",
+      "title": "Njujork tajms : Hakeri povezani sa Kinom verovatno stoje iza upada u nekoliko agencija SAD",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "blic.rs",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:08c3f9093b9a",
+      "source": "gdelt",
+      "url": "https://ottawacitizen.com/public-service/increasing-fraud-cheating-public-service-report/",
+      "title": "Increasing fraud , cheating in public service recruitment",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "ottawacitizen.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:a2d54115d9ba",
+      "source": "gdelt",
+      "url": "https://gds.it/articoli/mondo/2026/12/05/intelligenza-artificiale-siamo-a-rischio-estinzione-se-non-freniamo-la-tecnologia-lallarme-di-jaan-tallinn-d92f685b-0f70-4a81-9645-c81bf8f03bfe/",
+      "title": "Intelligenza artificiale : « Siamo a rischio estinzione se non freniamo la tecnologia », lallarme di Jaan Tallinn",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "gds.it",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:8820b6d4b753",
+      "source": "gdelt",
+      "url": "https://www.haberler.com/guncel/mi6-baskani-metreweli-doha-forumu-nda-aci-da-olsa-20494506-haberi/",
+      "title": "MI6 Başkanı Metreweli Doha Forumunda acı da olsa doğruyu söyleyeceklerini belirtti",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "haberler.com",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:eda065b8a8f1",
+      "source": "gdelt",
+      "url": "http://mignews.com/news/interview/uchenyj-shtilman-o-budushem-ii-startapah-i-politike-v-izraile-eksklyuziv-mig-tv.html",
+      "title": "Ученый и серийный предприниматель Штильман об ИИ , стартапах и политике в Израиле",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "mignews.com",
+      "lang": "ru"
+    },
+    {
+      "id": "gdelt:578de48867cb",
+      "source": "gdelt",
+      "url": "https://www.brandonsun.com/entertainment/2026/12/05/u-s-judge-orders-release-of-tumbler-ridge-shooters-chatgpt-conversations",
+      "title": "U . S . judge orders release of Tumbler Ridge shooter ChatGPT conversations – Brandon Sun",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "brandonsun.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:0bf3c1f7ae5a",
+      "source": "gdelt",
+      "url": "https://larazon.pe/chen-kang-huang-taiwan-apuesta-por-robots-drones-y-gemelos-digitales-para-asistir-al-agricultor/",
+      "title": "Chen - Kang Huang : Taiwán apuesta por robots , drones y gemelos digitales para asistir al agricultor",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "larazon.pe",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:34a0f7e1a2bb",
+      "source": "gdelt",
+      "url": "https://eju.tv/2026/12/la-jefa-del-mi6-alerto-sobre-los-riesgos-catastroficos-de-la-ia-y-del-uso-de-la-guerra-cognitiva-por-parte-de-rusia/",
+      "title": "La jefa del MI6 alertó sobre los riesgos catastróficos de la IA y del uso de la guerra cognitiva por parte de Rusia – eju . tv",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "eju.tv",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:5d5001d4fc02",
+      "source": "gdelt",
+      "url": "https://www.inewsgr.com/3/metaxy-panikou-kai-siopis-OpenAI-Anthropic-kai-ipa-trechoun-na-thorakisoun-tin-kryptografisi-apenanti-stin-techniti-noimosyni.htm",
+      "title": "Μεταξύ πανικού και σιωπής : OpenAI , Anthropic και ΗΠΑ « τρέχουν » να θωρακίσουν την κρυπτογράφηση απέναντι στην τεχνητή νοημοσύνη",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "inewsgr.com",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:af584e8ca0de",
+      "source": "gdelt",
+      "url": "https://www.elidealgallego.com/a-coruna/2026-12-05/la-uie-tendra-el-primer-instituto-confucio-de-galicia-895086.html",
+      "title": "La UIE tendrá el primer Instituto Confucio de Galicia",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "elidealgallego.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:04a29f04abf3",
+      "source": "gdelt",
+      "url": "https://pulsoslp.com.mx/seguridad/inhiben-posible-robo-en-escuela-secundaria/2114593",
+      "title": "Inhiben posible robo en escuela secundaria",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "pulsoslp.com.mx",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:0bbfb614d1f5",
+      "source": "gdelt",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/05/per-il-2027-la-scuola-di-filosofia-di-trieste-si-interroga-sul-tema-quale-liberta_a516e767-f921-4ef7-97bc-314a4e7e032c.html",
+      "title": "Per il 2027 la Scuola di filosofia di Trieste si interroga sul tema Quale libertà - Libri - Approfondimenti",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "ansa.it",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:9fa29fbe56e5",
+      "source": "gdelt",
+      "url": "https://www.tdg.ch/fribourg-saint-nicolas-attire-30000-personnes-pour-son-cortege-940978799501",
+      "title": "Fribourg : saint Nicolas attire 30 000 personnes pour son cortège",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "tdg.ch",
+      "lang": "fr"
+    },
+    {
+      "id": "gdelt:68729b0eec9a",
+      "source": "gdelt",
+      "url": "https://www.lejournaldejoliette.ca/actualites-nationale/les-verts-du-nouveau-brunswick-elisent-megan-mitton-a-la-tete-du-parti/42113",
+      "title": "Les Verts du Nouveau - Brunswick élisent Megan Mitton à la tête du parti",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "publisher": "lejournaldejoliette.ca",
+      "lang": "fr"
+    },
+    {
+      "id": "gdelt:7fefde3ce399",
+      "source": "gdelt",
+      "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/intelligence-artificielle-anthropic-et-openai-ont-decouvert-des-faiblesses-dans-la-cryptographie-mais-ecartent-une-menace-immediate-31803377.php",
+      "title": "Intelligence artificielle : Anthropic et OpenAI ont découvert des faiblesses dans la cryptographie , mais écartent une menace immédiate",
+      "snippet": "",
+      "publishedAt": "2026-12-05T21:15:00.000Z",
+      "publisher": "sudouest.fr",
+      "lang": "fr"
+    },
+    {
+      "id": "gdelt:74b3a9f4d989",
+      "source": "gdelt",
+      "url": "https://pulsoslp.com.mx/slp/permisos-ambulantes-en-slp-bajan-23-segun-direccion-comercio/2114663",
+      "title": "Permisos ambulantes en SLP bajan 23 % según Dirección Comercio",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "pulsoslp.com.mx",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:71bbac375e5f",
+      "source": "gdelt",
+      "url": "https://pulsoslp.com.mx/mundo/cumbre-aleja-mas-a-milei-y-lula/2114618",
+      "title": "Cumbre aleja más a Milei y Lula",
+      "snippet": "",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publisher": "pulsoslp.com.mx",
+      "lang": "es"
+    },
+    {
+      "id": "huggingface:479aad624a0c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Trending open model: Qwen/Qwen4-35B-A3B",
+      "snippet": "Task: image-text-to-text. 5472 likes, 102783 downloads.",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "score": 4845,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:c3885bfd5623",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "title": "Trending open model: Amazon-FMR/Ergo",
+      "snippet": "Task: text-generation. 2423 likes, 22534 downloads.",
+      "publishedAt": "2026-11-23T19:59:25.000Z",
+      "score": 1959,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1ceec18528e4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "title": "Trending open model: unsloth/Qwen4-35B-A3B-GGUF",
+      "snippet": "Task: image-text-to-text. 1943 likes, 11246009 downloads.",
+      "publishedAt": "2026-12-03T04:11:31.000Z",
+      "score": 1751,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:59a89b432895",
+      "source": "huggingface",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "title": "Trending open model: baidu/Unlimited-SVG",
+      "snippet": "Task: image-text-to-text. 2391 likes, 25432 downloads.",
+      "publishedAt": "2026-11-25T03:40:42.000Z",
+      "score": 1645,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:15f7ae1fa1a4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "title": "Trending open model: ibm-granite/granite-docling-v2-2b",
+      "snippet": "Task: image-text-to-text. 592 likes, 12872 downloads.",
+      "publishedAt": "2026-11-23T14:03:57.000Z",
+      "score": 433,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:fb828fc93bb9",
+      "source": "huggingface",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "title": "Trending open model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "snippet": "Task: text-generation. 1317 likes, 1163594 downloads.",
+      "publishedAt": "2026-11-24T16:32:20.000Z",
+      "score": 431,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:f3cbf77cada1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 831 likes, 1876298 downloads.",
+      "publishedAt": "2026-12-04T06:23:33.000Z",
+      "score": 428.4,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}

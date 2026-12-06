@@ -1,0 +1,189 @@
+{
+  "topStories": [
+    {
+      "title": "AI Labs Confirm Internet Encryption Weaknesses, Trigger NSA Warning",
+      "itemIds": [
+        "feeds:01a3a9cc1b56",
+        "feeds:c8965f9fc3a8",
+        "feeds:4d5b933a91c8",
+        "techmeme:680e3ff95550",
+        "techmeme:c01e6f7870c5",
+        "feeds:be8d1dfc68a4",
+        "hackernews:e2c29b06b594"
+      ],
+      "dimensions": [
+        "safety",
+        "science",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "A Chipmaker's Chief Says 'I Do Not Recall' In Marathon Testimony, Fueling Lawsuits",
+      "itemIds": [
+        "feeds:6006ed602d69",
+        "feeds:db164f27165d",
+        "techmeme:2524e4aac33c",
+        "feeds:fa969b65f041",
+        "techmeme:6aeae72d3a16"
+      ],
+      "dimensions": [
+        "law",
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Brazil Bills A Tech Giant Over AI-Generated Fake Doctors On Its Video Platform",
+      "itemIds": [
+        "hackernews:e2b0e5e39def"
+      ],
+      "dimensions": [
+        "law",
+        "society",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "brazil-ai-fake-doctors-liability"
+    },
+    {
+      "title": "An AI Investor Warns Governments Are Unprepared For Extinction-Level Risk",
+      "itemIds": [
+        "feeds:4687a755c850",
+        "feeds:775a246fc72f",
+        "gdelt:df641cc44c5b",
+        "gdelt:244f9d8ed7ed",
+        "gdelt:a2d54115d9ba"
+      ],
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-investor-extinction-warning"
+    },
+    {
+      "title": "AI-Powered Companion Dolls Spread As Social Isolation Rises",
+      "itemIds": [
+        "techmeme:ebeb4f063f66"
+      ],
+      "dimensions": [
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-companion-dolls-isolation"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "brazil-ai-fake-doctors-liability",
+      "title": "Brazil Bills A Tech Giant Over AI-Generated Fake Doctors On Video",
+      "dimensions": [
+        "law",
+        "society",
+        "safety"
+      ],
+      "motifs": [
+        "an invoice landing on a video-platform play button",
+        "a white coat worn by a flickering AI face on a screen",
+        "a government stamp pressed onto a streaming screen"
+      ]
+    },
+    {
+      "id": "ai-investor-extinction-warning",
+      "title": "An AI Investor Warns Of Human Extinction Risk",
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "motifs": [
+        "an hourglass draining beside a world map with blinking warning dots",
+        "a human figure speaking into a megaphone at rows of empty government chairs",
+        "a countdown clock beside a shrugging globe"
+      ]
+    },
+    {
+      "id": "ai-companion-dolls-isolation",
+      "title": "AI-Powered Companion Dolls Spread Amid Rising Isolation",
+      "dimensions": [
+        "society"
+      ],
+      "motifs": [
+        "a human figure seated beside a doll-shaped AI companion on a couch",
+        "an empty side of a bed beside a glowing companion device",
+        "a heart icon flickering between a human silhouette and a doll silhouette"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The cryptography-weakness story alone scores 18 (novelty2×magnitude3×breadth3), far above both thresholds; the extinction-warning story (6) and Brazil ruling (12) also clear the 5-point bar required for non-industry stories, so fresh applies even though industry led the last three days.",
+  "motto": "Weak Locks, Weaker Memory",
+  "phrase": "Two AI labs found a crack in the internet's locks and alerted the authorities. A tech executive told lawmakers he could not recall or didn't know, 260 times combined.",
+  "phraseAlternatives": [
+    "Two AI labs quietly found a crack in the internet's locks and told regulators first. A tech executive, under oath, could not recall almost anything.",
+    "AI labs found a crack in global encryption and sounded the alarm first. A tech executive, before lawmakers, remembered almost nothing at all.",
+    "A country billed a tech giant for AI doctors on its video platform. Meanwhile, an investor warned that without rules, AI could end humanity.",
+    "Two AI labs discovered a weakness in the internet's encryption and called the regulators. A tech executive answered lawmakers with 'I don't know,' again and again."
+  ],
+  "brief": {
+    "concept": "A small AI robot points out a crack in the internet's giant padlock to a human researcher who is already writing it up for the authorities, while across the frame a human executive at a hearing podium answers every question with nothing but question marks.",
+    "metaphor": "The internet's lock gets a quiet, responsible checkup from the AI that found the flaw, while a company's own chief can't account for anything under oath.",
+    "cast": [
+      {
+        "who": "a giant padlock representing the internet's encryption, with a thin glowing crack",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot pointing a magnifying glass at the crack",
+        "kind": "ai"
+      },
+      {
+        "who": "a human researcher holding up a folded report",
+        "kind": "person"
+      },
+      {
+        "who": "a human executive standing at a hearing-room podium, speech bubble full of question marks",
+        "kind": "person"
+      },
+      {
+        "who": "a row of human lawmakers seated across from the podium",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split frame with a thin vertical divide. Left half: a cracked padlock glows faintly; a small AI robot points a magnifying glass at the crack while a human researcher beside it holds up a report. Right half: a human executive stands at a podium with a speech bubble full of question marks, facing a row of seated human lawmakers.",
+    "artType": "static",
+    "alt": "On one side, a small AI robot points a magnifying glass at a crack in a giant padlock while a human researcher holds up a report. On the other side, a human executive stands at a hearing podium with a speech bubble full of question marks, facing seated lawmakers."
+  },
+  "sourceIds": [
+    "feeds:01a3a9cc1b56",
+    "feeds:4d5b933a91c8",
+    "techmeme:680e3ff95550",
+    "feeds:6006ed602d69"
+  ],
+  "dimensions": {
+    "safety": 3,
+    "policy": 3,
+    "science": 2,
+    "law": 2,
+    "industry": 2,
+    "society": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
