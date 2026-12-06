@@ -1,0 +1,183 @@
+{
+  "topStories": [
+    {
+      "title": "AI Labs Confirm Cryptography Weaknesses, Say Not Urgent",
+      "itemIds": [
+        "feeds:01a3a9cc1b56",
+        "feeds:c8965f9fc3a8",
+        "feeds:4d5b933a91c8",
+        "techmeme:680e3ff95550",
+        "feeds:be8d1dfc68a4",
+        "hackernews:e2c29b06b594"
+      ],
+      "dimensions": [
+        "safety",
+        "science",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "Spy Chief Calls For AI Crisis Hotlines With China",
+      "itemIds": [
+        "techmeme:c01e6f7870c5"
+      ],
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-cyberattack-defense-warnings"
+    },
+    {
+      "title": "AI Investor Warns Of Human Extinction Within Years",
+      "itemIds": [
+        "feeds:4687a755c850",
+        "feeds:775a246fc72f"
+      ],
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-extinction-risk-warning"
+    },
+    {
+      "title": "Chip Maker's Chief Stonewalls Senate, Faces New Lawsuits",
+      "itemIds": [
+        "feeds:6006ed602d69",
+        "feeds:db164f27165d",
+        "techmeme:2524e4aac33c",
+        "feeds:fa969b65f041"
+      ],
+      "dimensions": [
+        "industry",
+        "law",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "The World Splits Into AI Haves And Have-Nots",
+      "itemIds": [
+        "techmeme:0dd5f853cb6f"
+      ],
+      "dimensions": [
+        "policy",
+        "industry",
+        "society"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-sovereignty-race"
+    },
+    {
+      "title": "Isolated Adults Turn To AI Dolls For Intimacy",
+      "itemIds": [
+        "techmeme:ebeb4f063f66"
+      ],
+      "dimensions": [
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-companion-dolls-intimacy"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-extinction-risk-warning",
+      "title": "An AI Investor Warns Of Human Extinction Risk",
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "motifs": [
+        "a human figure holding a ticking countdown clock labeled 'extinction'",
+        "a doom meter needle swinging toward red beside a calm boardroom",
+        "a small AI robot shrugging beside a worried human investor"
+      ]
+    },
+    {
+      "id": "ai-companion-dolls-intimacy",
+      "title": "AI Companion Dolls Offer Intimacy Amid Rising Isolation",
+      "dimensions": [
+        "society"
+      ],
+      "motifs": [
+        "a lifelike doll shape sitting beside an empty chair at a table",
+        "a heart-shaped speech bubble glowing between a human figure and a doll",
+        "a loneliness meter ticking up beside a doll's box on a shelf"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The cryptography-weakness story alone scores novelty 2 x magnitude 3 x breadth 3 = 18, far above the threshold (8, or 5 for non-industry stories), even though industry led the last three days and the balance rule would have required a higher bar for an industry-led day.",
+  "motto": "A Crack, Not A Crisis",
+  "phrase": "Two AI labs found cryptography weaknesses and alerted authorities. A spy chief warned of coming cyber disruption, and an investor separately warned AI could end humanity.",
+  "phraseAlternatives": [
+    "AI labs found cracks in encryption and called it 'not urgent.' A spy chief warned of cyber disruption; an investor separately warned of extinction.",
+    "Two labs quietly warned spies about a crack in the internet's encryption. Separately, an intelligence chief warned of cyber disruption and an investor warned of human extinction.",
+    "Encryption got a crack and a calm press release. A spy chief warned of cyber chaos; an investor, separately, warned humanity could end."
+  ],
+  "brief": {
+    "concept": "A giant cracked padlock representing internet encryption gets a calm, almost bored patch job from an AI robot, while nearby a human intelligence officer sounds a cyber alarm into a red phone and, separately, a human investor points at a meter swinging toward extinction.",
+    "metaphor": "The padlock crack is the day's cryptography scare and the labs' 'not an immediate threat' patch; the officer's red phone is the spy chief's cyber-disruption warning; the investor's meter, kept visually apart, is the separate extinction warning.",
+    "cast": [
+      {
+        "who": "a giant padlock with a crack down the middle, half patched",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot calmly pressing a bandage-shaped patch over the crack",
+        "kind": "ai"
+      },
+      {
+        "who": "a human intelligence officer shouting into a bright red phone",
+        "kind": "person"
+      },
+      {
+        "who": "a human investor standing apart, pointing at a meter needle swinging toward a red zone",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Left half: the padlock and the patching robot, calm and centered, with a small speech bubble reading 'NOT URGENT.' Right half, split into two distinct zones: the officer shouting into the red phone with a bubble reading 'CYBER ALERT,' and, kept visually separate, the investor pointing at a round meter dial in the red zone with a bubble reading 'EXTINCTION?'. Simple flat shapes, generous negative space to keep the two right-side figures and claims distinct.",
+    "artType": "static",
+    "alt": "A giant cracked padlock is calmly patched by a small AI robot with a speech bubble reading 'not urgent.' Nearby, a human intelligence officer separately shouts 'cyber alert' into a red phone, while another human investor, standing apart, points at a dial swinging toward a red zone labeled 'extinction.'"
+  },
+  "sourceIds": [
+    "feeds:01a3a9cc1b56",
+    "techmeme:680e3ff95550",
+    "feeds:4d5b933a91c8",
+    "techmeme:c01e6f7870c5",
+    "feeds:4687a755c850"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "planet": 1,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
