@@ -1,0 +1,17 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase states 'nearly half its conversations' for a claimed 42.8% figure from the source ('Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts')",
+          "suggestion": "Use a tighter paraphrase like 'more than four in ten conversations' or 'about 43%' instead of rounding up to 'nearly half'.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bot\" (robot) was moved 87 px, 0 px to stay inside the artboard",
+          "\"bot\" extends outside the safe area in the final frame (x 2…518, y 355…842)",
+          "\"official\" extends outside the safe area in the final frame (x 761…1080, y 372…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Cast is correctly human-vs-robot, but the piece fails on execution: the rulebook prop is essentially invisible, the stop sign's text didn't render, the padlock reads as a minor icon rather than 'giant', and both the robot and the sign clip outside the safe area per the lint warnings — this doesn't clear the bar for publish.",
+        "revisionNotes": [
+          "Pull \"bot\" right ~90px and rescale the sign on \"official\" so neither clips the safe area — the lint flags both crossing the frame edges (robot's left arm/yoyo and the sign box are cut off).",
+          "The rulebook/pen prop (attached to bot) isn't visibly rendering — show the rulebook with its yellow-highlighted rewritten line between the robot and the worker so the 'quietly rewrote the rules' half of the joke actually reads.",
+          "The \"STOP\" label on the official's sign is missing in the final render — the placard shows blank; fix the label attachment so the word is legible.",
+          "Scale the padlock up substantially (it reads as a small corner icon, not a 'giant' cracked padlock) and move it closer to center so it holds visual weight against the stop sign, which currently looks bigger than the threat it's warning about.",
+          "Add the dotted connector line between the boardroom scene and the padlock scene called for in the composition notes — right now the two halves feel like separate, unrelated images.",
+          "This lock+robot+blueprint-grid arrangement is very close to a recent tile (padlock, robot, two humans on a blue grid) — vary the prop set or palette accent to avoid the repeat."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bot\" extends outside the safe area in the final frame (x 58…310, y 355…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Reads as two loosely stitched vignettes rather than one clear joke: the rulebook prop is a shapeless blob, the padlock isn't giant or grounded, and the official's stop sign floats like a thought bubble instead of an action — average falls short of the publish bar.",
+        "revisionNotes": [
+          "Add the yellow highlight on the rewritten rulebook line the alt text promises — right now the book has no color accent, losing the \"quietly rewrote\" beat.",
+          "Redraw the rulebook/pen prop between bot and worker; the raw path renders as a jagged, shapeless blob rather than a legible book, confusing the focal action.",
+          "Shift 'bot' inward (it clips the safe area at x 58–310 per lint); move to x~0.20 and keep scale 1.0 so the whole robot sits inside the margin.",
+          "Ground the padlock on the shared baseline near the official and scale it to ~1.6 so it actually reads as 'giant'; right now it floats small in the gap between worker and official.",
+          "Give the official an arm-raised pose actually gripping the stop sign instead of a floating sign-bubble over the head, so 'holds up a stop sign toward the padlock' is legible as an action.",
+          "Swap out the cracked-padlock + robot + head-bubble combo for a fresher prop set; recent sloppers already used lock/keyhole + robot + speech-bubble imagery for an encryption gag."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"official\" (human) was moved -26 px, 0 px to stay inside the artboard",
+          "\"official\" extends outside the safe area in the final frame (x 809…1068, y 501…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The cast and style are on-model, but a safe-area clipping bug on the official, an overlapping rulebook/robot, a stop sign glued onto the padlock, and a near-invisible connector between the two sub-scenes blur the joke and echo recent padlock/encryption panels too closely — doesn't clear the bar today.",
+        "revisionNotes": [
+          "Official's pointing arm/hand extends outside the safe area (lint-flagged, x 809–1068); pull official in to ~x=0.78 or shorten the arm so the hand stays inboard.",
+          "Signboard (STOP) currently overlaps the padlock's shackle instead of being held up by the official; increase the offset so the sign reads as raised toward the lock, not fused onto it.",
+          "Book component overlaps the robot's torso/arm instead of sitting with the worker; push its offset further right/toward worker's hands to avoid the accidental overlap.",
+          "The connector between the two scenes is a near-invisible tiny dash; scale it up or add a small node/gear so the two-scene link actually reads as one story.",
+          "No boardroom table is drawn even though the brief calls for one; add a simple raw table shape under bot/worker so the scene isn't just a floating row of figures.",
+          "Cracked padlock + blueprint grid + robot/worker lineup repeats recent sloppers closely (encryption and padlock panels); vary the padlock's treatment or palette accent to differentiate."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}
