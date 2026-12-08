@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-07",
+  "number": 69,
+  "mode": "fresh",
+  "motto": "Send In The Auditors",
+  "phrase": "One AI lab found a crack in internet encryption; another lab replicated it weeks later, alarming a spy agency. Lawmakers now want auditors inside AI companies, too.",
+  "phraseAlternatives": [
+    "An encryption flaw appeared twice this fall — one AI lab found it, another replicated it weeks later — worrying a spy agency. One state now wants embedded auditors.",
+    "One AI lab cracked an encryption flaw in October; a rival lab replicated it weeks later, alarming a spy agency. Lawmakers want auditors inside AI companies.",
+    "The same hole in internet encryption turned up twice this fall: one lab found it, another replicated it, unsettling a spy agency. Lawmakers now want human auditors watching from inside.",
+    "Encryption's weak spot was found once, then replicated weeks later by a second AI lab, unsettling a spy agency. One government wants its own auditors inside AI firms."
+  ],
+  "alt": "A blueprint diagram: a padlock with a jagged yellow crack is marked by one robot, then retraced by a second robot under a tag reading weeks later. On the right, a lawmaker gestures while an auditor carrying a book walks toward a company building whose door stands propped open.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 3,
+    "safety": 3,
+    "society": 3,
+    "education": 2,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-threat-to-cryptography",
+    "nvidia-spy-case",
+    "california-ai-embedded-auditors-bill",
+    "google-school-ai-overviews-backlash",
+    "ai-agents-handle-payments",
+    "ai-disclosure-backlash-entertainment"
+  ],
+  "topStories": [
+    {
+      "title": "AI Lab Finds Crack In Encryption, Rival Lab Replicates It Weeks Later, Alarming Regulators",
+      "itemIds": [
+        "feeds:918b9d2d8868",
+        "techmeme:0e2568f18466",
+        "techmeme:b8bd3daa0249",
+        "feeds:0d6993f3eb1c",
+        "hackernews:60dcb5d62d20"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "science"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "Nvidia's Top Lawyer Contradicts CEO Amid Affair Fallout And Stock Slide",
+      "itemIds": [
+        "techmeme:26341713edab",
+        "techmeme:83ba07bd51e7",
+        "techmeme:64d3d8cc2dfc",
+        "techmeme:5f114fdaa8e4",
+        "techmeme:4e9d1d1f4c22",
+        "feeds:5595a522b0a8",
+        "feeds:455fd4757d9c"
+      ],
+      "dimensions": [
+        "industry",
+        "law",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "California Lawmakers Propose Embedding Auditors Inside AI Companies",
+      "itemIds": [
+        "techmeme:cab023c010d2"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "california-ai-embedded-auditors-bill"
+    },
+    {
+      "title": "New York City Schools Turn Off AI Search Features",
+      "itemIds": [
+        "hackernews:a75bcf2f4d8c"
+      ],
+      "dimensions": [
+        "education",
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-school-ai-overviews-backlash"
+    },
+    {
+      "title": "AI Agents Start Handling Payments And Deliveries On Your Behalf",
+      "itemIds": [
+        "techmeme:5b0a518696d3",
+        "feeds:6459b2c09a4f"
+      ],
+      "dimensions": [
+        "industry",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agents-handle-payments"
+    },
+    {
+      "title": "Entertainment Industry's Undisclosed AI Use Fuels Audience Distrust",
+      "itemIds": [
+        "feeds:d0c76a0acf38",
+        "feeds:b1dcbcc2f60c"
+      ],
+      "dimensions": [
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-disclosure-backlash-entertainment"
+    }
+  ],
+  "brief": {
+    "concept": "One AI lab finds a crack in internet encryption in October; another lab replicates the same flaw weeks later, worrying a spy agency enough that lawmakers now want human auditors stationed inside AI companies.",
+    "metaphor": "A crack found once gets confirmed again weeks later, so someone finally sends a person in to watch the watchers.",
+    "cast": [
+      {
+        "who": "a giant padlock split into two mirrored panels, each showing the same crack",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot finding and marking the crack in the left panel",
+        "kind": "ai"
+      },
+      {
+        "who": "an identical AI robot retracing the same crack in the right panel, weeks later",
+        "kind": "ai"
+      },
+      {
+        "who": "a human listener pressing an ear to the thin wall between the two panels",
+        "kind": "person"
+      },
+      {
+        "who": "a lawmaker holding a company building's door open for a human auditor carrying a clipboard",
+        "kind": "person"
+      },
+      {
+        "who": "a company building with its front door propped open",
+        "kind": "institution"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Two mirrored panels on the left show the same cracked padlock: a small AI robot discovers and circles the crack in the first panel, and a near-identical robot retraces the same crack later in the second, with a small clock between them marking time passing. A human listener presses an ear to the wall dividing the panels. On the right, a lawmaker holds a company building's door open for a human auditor stepping inside with a clipboard. A yellow highlight marks the matching cracks.",
+    "artType": "static",
+    "alt": "Two mirrored panels show a cracked padlock: in the first a small AI robot finds the crack, and in the second an identical robot retraces it later, with a listener's ear pressed to the wall between them; nearby, a lawmaker holds a company building's door open for a human auditor carrying a clipboard."
+  },
+  "sources": [
+    {
+      "id": "techmeme:0e2568f18466",
+      "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+      "url": "https://www.techmeme.com/261207/p61",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-07T23:50:12.000Z"
+    },
+    {
+      "id": "feeds:918b9d2d8868",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "feeds",
+      "publisher": "MIT Technology Review",
+      "publishedAt": "2026-12-07T18:28:21.000Z"
+    },
+    {
+      "id": "techmeme:b8bd3daa0249",
+      "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption (Minxiao Chang/South China Morning Post)",
+      "url": "https://www.techmeme.com/261207/p54",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-07T19:15:01.000Z"
+    },
+    {
+      "id": "feeds:0d6993f3eb1c",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-07T10:47:52.000Z"
+    },
+    {
+      "id": "techmeme:cab023c010d2",
+      "title": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training (Maxwell Zeff/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261207/p52",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-07T18:10:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.43,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-08T01:05:41.925Z"
+}

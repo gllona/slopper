@@ -1,0 +1,86 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"bot-left\" is cut off by the artboard edge in the final frame (x -9…257, y 176…542)"
+        ],
+        "warnings": [
+          "\"bot-left\" (robot) was moved 61 px, 0 px to stay inside the artboard",
+          "\"auditor\" (human) was moved -45 px, 0 px to stay inside the artboard",
+          "\"auditor\" extends outside the safe area in the final frame (x 875…1061, y 456…840)"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"weekslabel\" (label) was moved -26 px, 5 px to stay inside the safe area",
+          "\"bot-right\" extends outside the safe area in the final frame (x 683…1045, y 145…486)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "A legible blueprint diagram with correct human/robot casting, but it falls just short: it repeats a layout and palette seen in several recent blueprint sloppers, the right robot breaches the safe area, and the door/lawmaker staging muddies the 'auditor let into the building' beat.",
+        "revisionNotes": [
+          "bot-right (scale 0.7 at x=0.8) pushes its arm to x≈1045, outside the safe area per lint — scale to 0.6 or move anchor to x≈0.74 so it stays inside the margin.",
+          "This blueprint grid + human/robot-pair/datacenter triptych closely echoes recent pieces (STOCK, 603 BANS, ENCRYPTION) — swap the palette (e.g. cream background) or break the 3x2 grid layout to read as fresh.",
+          "The 'door' raw shape floats ambiguously between auditor and building — attach it flush to the building's left edge with a visible gap so it reads as a propped-open entrance, not a stray prop.",
+          "Lawmaker's pose is 'point', not 'holding the door open' as the brief intends — change pose to a door-holding gesture or place the lawmaker beside the door so the hand-off to the auditor is legible.",
+          "The 'alarmed spy agency' beat from the phrase has no visual anchor anywhere in frame — add a small prop (antenna, alert mark) near the building or drop that beat from the intended read.",
+          "Padlock is a single icon, not the brief's two mirrored panels — fine as a simplification, but then the listener-at-the-wall beat is gone entirely; either restore a thin dividing line + ear prop, or cut that detail from the brief."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bot-discover\" extends outside the safe area in the final frame (x 54…249, y 89…356)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Readable with effort but the metaphor is thinned out — the mirrored-panel/wall split and the human listener from the brief are missing, the spy-agency alert icon is ambiguous, and the blueprint look repeats recent compositions, so this doesn't clear the bar yet.",
+        "revisionNotes": [
+          "Split the padlock into two mirrored panels with a dividing wall, each showing the identical crack in yellow — right now it's one lock shared by both robots, which loses the 'independently replicated weeks later' idea.",
+          "Add the missing human listener pressing an ear to the wall between the panels (cast calls for it); this is the visual link to 'alarming a spy agency' and it's absent entirely.",
+          "Swap the small antenna/alert raw-shape (reads like an umbrella) for a clearer alarm icon — scale it to 1.2 and place it directly above bot-retrace so it reads as a spy-agency alert, not decoration.",
+          "Move bot-discover inward from x:0.14 to about x:0.18 and drop scale to 0.5 so its raised arms sit fully inside the safe margin (lint flags it crossing the boundary).",
+          "Give the lawmaker a visible 'holding the door' gesture — angle the door prop so one hand touches it, otherwise it reads as a random shape floating beside the building.",
+          "This blueprint palette plus a human-and-robot-flanking-an-object layout is close to at least two recent sloppers; vary the palette or add an asymmetric prop arrangement to stand apart."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    }
+  ]
+}
