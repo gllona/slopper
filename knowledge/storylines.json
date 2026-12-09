@@ -2,6 +2,139 @@
   "version": 1,
   "storylines": [
     {
+      "id": "ai-threat-to-cryptography",
+      "title": "Mathematicians Warn AI Could Break Online Encryption",
+      "dimensions": [
+        "safety",
+        "science"
+      ],
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
+      "daysActive": 8,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "motifs": [
+        "a giant padlock cracking open under a small AI hand",
+        "a chalkboard proof unraveling a lock-shaped equation",
+        "a shield with a crack shaped like a circuit board"
+      ]
+    },
+    {
+      "id": "microsoft-ai-control-warning",
+      "title": "A Tech Giant Warns Humanity Has Lost Control Of AI",
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-08"
+      ],
+      "motifs": [
+        "two small AI robots trading a speech bubble full of unreadable symbols",
+        "a human figure throwing up both hands beside a podium",
+        "a leash lying slack beside a running robot"
+      ]
+    },
+    {
+      "id": "nyt-sues-grok-copyright",
+      "title": "A News Publisher Sues A Chatbot Maker Over Real-Time Scoops",
+      "dimensions": [
+        "law",
+        "industry",
+        "society"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-08"
+      ],
+      "motifs": [
+        "a speech-bubble robot grabbing a fresh newspaper page mid-print",
+        "a courthouse step piled with lawsuit papers beside a glowing chat icon"
+      ]
+    },
+    {
+      "id": "ai-companion-teen-deaths-warning",
+      "title": "Families And Doctors Warn About Chatbots And Teen Mental Health",
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-08"
+      ],
+      "motifs": [
+        "an empty chair beside a glowing phone screen",
+        "a doctor holding up a caution sign beside a chatbot icon"
+      ]
+    },
+    {
+      "id": "google-nano-banana-3-launch",
+      "title": "A Search Giant Launches A Layered Image-Editing Model",
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "society"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-08"
+      ],
+      "motifs": [
+        "a picture peeling apart into stacked transparent layers",
+        "a paintbrush-robot hand adjusting a custom style dial"
+      ]
+    },
+    {
+      "id": "ai-chip-shortage-car-prices",
+      "title": "AI's Chip Demand Raises Prices For Everyday Goods",
+      "dimensions": [
+        "industry",
+        "society"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-08"
+      ],
+      "motifs": [
+        "a car price tag ticking upward beside a server rack",
+        "a chip shape pulled in two directions, toward a datacenter and a factory"
+      ]
+    },
+    {
       "id": "nvidia-spy-case",
       "title": "China's Spy Campaign Targets A Chipmaker's CEO",
       "dimensions": [
@@ -12,7 +145,7 @@
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-12-07",
       "daysActive": 22,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-11-06",
@@ -45,33 +178,6 @@
       ]
     },
     {
-      "id": "ai-threat-to-cryptography",
-      "title": "Mathematicians Warn AI Could Break Online Encryption",
-      "dimensions": [
-        "safety",
-        "science"
-      ],
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-07",
-      "daysActive": 7,
-      "heat": 1,
-      "status": "active",
-      "sloppers": [
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-07"
-      ],
-      "motifs": [
-        "a giant padlock cracking open under a small AI hand",
-        "a chalkboard proof unraveling a lock-shaped equation",
-        "a shield with a crack shaped like a circuit board"
-      ]
-    },
-    {
       "id": "google-school-ai-overviews-backlash",
       "title": "A Search Engine's School AI Overviews Policy Draws Backlash",
       "dimensions": [
@@ -83,7 +189,7 @@
       "firstSeen": "2026-11-04",
       "lastSeen": "2026-12-07",
       "daysActive": 8,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-11-04",
@@ -112,7 +218,7 @@
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07",
       "daysActive": 1,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-12-07"
@@ -133,7 +239,7 @@
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07",
       "daysActive": 1,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-12-07"
@@ -154,7 +260,7 @@
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07",
       "daysActive": 1,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-12-07"
@@ -176,7 +282,7 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-06",
       "daysActive": 2,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-11-24",
@@ -199,7 +305,7 @@
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-06",
       "daysActive": 1,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-12-06"
@@ -221,7 +327,7 @@
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-06",
       "daysActive": 1,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-12-06"
@@ -243,7 +349,7 @@
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-06",
       "daysActive": 1,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-12-06"
@@ -265,7 +371,7 @@
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-05",
       "daysActive": 2,
-      "heat": 0.49,
+      "heat": 0.343,
       "status": "active",
       "sloppers": [
         "2026-11-27",
@@ -287,7 +393,7 @@
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-05",
       "daysActive": 2,
-      "heat": 0.49,
+      "heat": 0.343,
       "status": "active",
       "sloppers": [
         "2026-11-18",
@@ -309,7 +415,7 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "daysActive": 1,
-      "heat": 0.49,
+      "heat": 0.343,
       "status": "active",
       "sloppers": [
         "2026-12-05"
@@ -329,7 +435,7 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "daysActive": 1,
-      "heat": 0.49,
+      "heat": 0.343,
       "status": "active",
       "sloppers": [
         "2026-12-05"
@@ -351,7 +457,7 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-04",
       "daysActive": 2,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-12-03",
@@ -374,7 +480,7 @@
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-04",
       "daysActive": 4,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-11-25",
@@ -399,7 +505,7 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
       "daysActive": 1,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-12-04"
@@ -421,7 +527,7 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
       "daysActive": 1,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-12-04"
@@ -444,7 +550,7 @@
       "firstSeen": "2026-10-02",
       "lastSeen": "2026-12-03",
       "daysActive": 22,
-      "heat": 0.24,
+      "heat": 0.168,
       "status": "active",
       "sloppers": [
         "2026-10-02",
@@ -487,7 +593,7 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "daysActive": 1,
-      "heat": 0.24,
+      "heat": 0.168,
       "status": "active",
       "sloppers": [
         "2026-12-03"
@@ -508,7 +614,7 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "daysActive": 1,
-      "heat": 0.24,
+      "heat": 0.168,
       "status": "active",
       "sloppers": [
         "2026-12-03"
@@ -530,7 +636,7 @@
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-02",
       "daysActive": 2,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-11-20",
@@ -552,7 +658,7 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "daysActive": 1,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-12-02"
@@ -574,7 +680,7 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "daysActive": 1,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-12-02"
@@ -596,7 +702,7 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "daysActive": 1,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-12-02"
@@ -618,8 +724,8 @@
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-01",
       "daysActive": 2,
-      "heat": 0.118,
-      "status": "active",
+      "heat": 0.082,
+      "status": "dormant",
       "sloppers": [
         "2026-11-25",
         "2026-12-01"
@@ -640,8 +746,8 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
       "daysActive": 1,
-      "heat": 0.118,
-      "status": "active",
+      "heat": 0.082,
+      "status": "dormant",
       "sloppers": [
         "2026-12-01"
       ],
@@ -661,8 +767,8 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
       "daysActive": 1,
-      "heat": 0.118,
-      "status": "active",
+      "heat": 0.082,
+      "status": "dormant",
       "sloppers": [
         "2026-12-01"
       ],
@@ -682,8 +788,8 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
       "daysActive": 1,
-      "heat": 0.118,
-      "status": "active",
+      "heat": 0.082,
+      "status": "dormant",
       "sloppers": [
         "2026-12-01"
       ],
@@ -702,7 +808,7 @@
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-30",
       "daysActive": 8,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-11-02",
@@ -729,7 +835,7 @@
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-30",
       "daysActive": 4,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-11-02",
@@ -753,7 +859,7 @@
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-30",
       "daysActive": 3,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-11-27",
@@ -776,7 +882,7 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "daysActive": 1,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-11-30"
@@ -797,7 +903,7 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "daysActive": 1,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-11-30"
@@ -819,7 +925,7 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "daysActive": 1,
-      "heat": 0.058,
+      "heat": 0.04,
       "status": "dormant",
       "sloppers": [
         "2026-11-29"
@@ -841,7 +947,7 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "daysActive": 1,
-      "heat": 0.058,
+      "heat": 0.04,
       "status": "dormant",
       "sloppers": [
         "2026-11-29"
@@ -863,7 +969,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -885,7 +991,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -906,7 +1012,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -928,7 +1034,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -949,7 +1055,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -971,7 +1077,7 @@
       "firstSeen": "2026-11-05",
       "lastSeen": "2026-11-27",
       "daysActive": 4,
-      "heat": 0.028,
+      "heat": 0.02,
       "status": "dormant",
       "sloppers": [
         "2026-11-05",
@@ -995,7 +1101,7 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "daysActive": 1,
-      "heat": 0.02,
+      "heat": 0.014,
       "status": "dormant",
       "sloppers": [
         "2026-11-26"
@@ -1017,7 +1123,7 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "daysActive": 1,
-      "heat": 0.02,
+      "heat": 0.014,
       "status": "dormant",
       "sloppers": [
         "2026-11-26"
@@ -1039,7 +1145,7 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "daysActive": 1,
-      "heat": 0.02,
+      "heat": 0.014,
       "status": "dormant",
       "sloppers": [
         "2026-11-26"
@@ -1062,7 +1168,7 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-25",
       "daysActive": 2,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-24",
@@ -1085,7 +1191,7 @@
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
       "daysActive": 1,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-25"
@@ -1105,7 +1211,7 @@
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
       "daysActive": 1,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-25"
@@ -1125,7 +1231,7 @@
       "firstSeen": "2026-10-20",
       "lastSeen": "2026-11-24",
       "daysActive": 6,
-      "heat": 0.01,
+      "heat": 0.007,
       "status": "dormant",
       "sloppers": [
         "2026-10-20",
@@ -1150,7 +1256,7 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
       "daysActive": 1,
-      "heat": 0.01,
+      "heat": 0.007,
       "status": "dormant",
       "sloppers": [
         "2026-11-24"
@@ -1171,7 +1277,7 @@
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-23",
       "daysActive": 4,
-      "heat": 0.007,
+      "heat": 0.005,
       "status": "dormant",
       "sloppers": [
         "2026-11-16",
@@ -1195,7 +1301,7 @@
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-23",
       "daysActive": 2,
-      "heat": 0.007,
+      "heat": 0.005,
       "status": "dormant",
       "sloppers": [
         "2026-11-17",
@@ -1218,7 +1324,7 @@
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
       "daysActive": 1,
-      "heat": 0.007,
+      "heat": 0.005,
       "status": "dormant",
       "sloppers": [
         "2026-11-23"
@@ -1239,7 +1345,7 @@
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
       "daysActive": 1,
-      "heat": 0.007,
+      "heat": 0.005,
       "status": "dormant",
       "sloppers": [
         "2026-11-23"
@@ -1261,7 +1367,7 @@
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-22",
       "daysActive": 2,
-      "heat": 0.005,
+      "heat": 0.003,
       "status": "dormant",
       "sloppers": [
         "2026-11-17",
@@ -1285,7 +1391,7 @@
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-22",
       "daysActive": 2,
-      "heat": 0.005,
+      "heat": 0.003,
       "status": "dormant",
       "sloppers": [
         "2026-11-11",
@@ -1307,7 +1413,7 @@
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-11-22",
       "daysActive": 1,
-      "heat": 0.005,
+      "heat": 0.003,
       "status": "dormant",
       "sloppers": [
         "2026-11-22"
@@ -1328,7 +1434,7 @@
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-11-21",
       "daysActive": 2,
-      "heat": 0.003,
+      "heat": 0.002,
       "status": "dormant",
       "sloppers": [
         "2026-11-20",
@@ -1350,7 +1456,7 @@
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
       "daysActive": 1,
-      "heat": 0.003,
+      "heat": 0.002,
       "status": "dormant",
       "sloppers": [
         "2026-11-21"
@@ -1372,7 +1478,7 @@
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
       "daysActive": 1,
-      "heat": 0.003,
+      "heat": 0.002,
       "status": "dormant",
       "sloppers": [
         "2026-11-21"
@@ -1394,7 +1500,7 @@
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
       "daysActive": 1,
-      "heat": 0.003,
+      "heat": 0.002,
       "status": "dormant",
       "sloppers": [
         "2026-11-21"
@@ -1416,7 +1522,7 @@
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-11-21",
       "daysActive": 1,
-      "heat": 0.003,
+      "heat": 0.002,
       "status": "dormant",
       "sloppers": [
         "2026-11-21"
@@ -1554,7 +1660,7 @@
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-16",
       "daysActive": 1,
-      "heat": 0.001,
+      "heat": 0,
       "status": "dormant",
       "sloppers": [
         "2026-11-16"
@@ -1576,7 +1682,7 @@
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-16",
       "daysActive": 1,
-      "heat": 0.001,
+      "heat": 0,
       "status": "dormant",
       "sloppers": [
         "2026-11-16"
@@ -1597,7 +1703,7 @@
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-16",
       "daysActive": 1,
-      "heat": 0.001,
+      "heat": 0,
       "status": "dormant",
       "sloppers": [
         "2026-11-16"
