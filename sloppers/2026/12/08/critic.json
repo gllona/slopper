@@ -1,0 +1,80 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"official\" is cut off by the artboard edge in the final frame (x -7…395, y 416…842)"
+        ],
+        "warnings": [
+          "\"official\" (human) was moved 10 px, 0 px to stay inside the artboard",
+          "\"secretbubble\" (speech-bubble) was moved 0 px, 50 px to stay inside the safe area"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The left panel (human overwhelmed by whispering robots) reads fine, but the right panel's joke collapses: the fence is barely visible, the padlock reads as a suitcase, and a label overlaps the speech bubble — this fails clarity, coherence, composition, and polish and needs another pass before publishing.",
+        "revisionNotes": [
+          "The fence renders as three stubby legs under the lock, not a picket barrier. Scale it to ~1.6 and set it fully in front of the lock so bars clearly separate the 'outsider' robot from the padlock; this is the whole right-side joke and currently doesn't read.",
+          "The padlock reads as a suitcase/bag, not a lock — add a visible keyhole slot and thicken the shackle so it's unambiguous, and scale it up to feel 'giant' next to the robot.",
+          "The speech bubble overlaps the word CONTROL in the LOST CONTROL label. Move label-lost up/left or nudge the bubble right so no text is covered.",
+          "Right panel is nearly empty in its top two-thirds while the left panel is stacked floor-to-ceiling — move the lock/fence/outsider group up and enlarge it, or add the brief's vertical divider line, to balance the square.",
+          "Replace the '???' bubble text with a few varied squiggle glyphs so it reads as an invented secret language rather than generic confusion.",
+          "Nudge bot1/bot2 slightly right or down so the cluster doesn't crowd the top-left label."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "The split-panel riso duotone looks fresh and the human/robot casting is correct, but the secret-language speech bubble is clipped by the panel divider and renders as garbled tofu-box glyphs, and it overlaps the padlock — these are rendering bugs, not jokes, so it fails on composition and polish.",
+        "revisionNotes": [
+          "Move secretbubble fully inside the left panel: shift bot1/bot2 left to x:0.10/0.26 and set the bubble's tail/side so it doesn't cross the divider at x:0.5 or overlap the lock.",
+          "Fix the bubble text glyphs — '∿¤§∆' is rendering as boxed '??8'; swap to a font-safe squiggle/placeholder set that the renderer actually supports.",
+          "Raise lock's y or shrink fence height so the fence bars don't visually puncture the lock body; keep a clean gap between the two shapes so the 'fence around the lock' reads clearly.",
+          "Add a small institution prop (a plain building silhouette, raw shape, scale ~0.5) near the fence on the right panel so it's clear who is quietly building it — right now the fence appears to build itself.",
+          "Official's pose reads closer to a shrug than 'alarm' — widen the arm angle a touch and raise them higher for a clearer throwing-up-hands beat.",
+          "Consider nudging the official down slightly or the bots up so the left panel's three elements (2 bots + human) don't feel top-light with empty space below the bots."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    }
+  ]
+}

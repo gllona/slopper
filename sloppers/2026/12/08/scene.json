@@ -1,0 +1,150 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "split",
+    "horizon": 0.78,
+    "color": "accent1",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 960
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"10\" height=\"960\" rx=\"4\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "label-lost",
+      "component": "label",
+      "at": {
+        "x": 0.22,
+        "y": 0.075
+      },
+      "scale": 1,
+      "props": {
+        "text": "LOST CONTROL",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "bot1",
+      "component": "robot",
+      "at": {
+        "x": 0.14,
+        "y": 0.43
+      },
+      "scale": 0.58,
+      "props": {
+        "mood": "neutral"
+      }
+    },
+    {
+      "id": "bot2",
+      "component": "robot",
+      "at": {
+        "x": 0.3,
+        "y": 0.4
+      },
+      "scale": 0.58,
+      "flip": true,
+      "props": {
+        "mood": "neutral"
+      }
+    },
+    {
+      "id": "secretbubble",
+      "component": "speech-bubble",
+      "attachTo": "bot2",
+      "side": "right",
+      "scale": 1,
+      "props": {
+        "text": "∿¤§∆",
+        "kind": "speech",
+        "tail": "left",
+        "size": "md"
+      }
+    },
+    {
+      "id": "official",
+      "component": "human",
+      "at": {
+        "x": 0.22,
+        "y": 0.8
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "worried",
+        "pose": "shrug",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "label-fence",
+      "component": "label",
+      "at": {
+        "x": 0.76,
+        "y": 0.075
+      },
+      "scale": 1,
+      "props": {
+        "text": "QUIET FENCE",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "lock",
+      "component": "raw",
+      "at": {
+        "x": 0.62,
+        "y": 0.38
+      },
+      "scale": 1.4,
+      "props": {
+        "width": 280,
+        "height": 400
+      },
+      "svg": "<rect x=\"50\" y=\"170\" width=\"180\" height=\"200\" rx=\"28\" class=\"r-paper\"/><path d=\"M60,170 A80,80 0 1 1 220,170 L182,170 A42,42 0 1 0 98,170 Z\" class=\"r-paper\"/><circle cx=\"140\" cy=\"250\" r=\"22\" class=\"r-ink\"/><rect x=\"128\" y=\"268\" width=\"24\" height=\"55\" rx=\"8\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "fence",
+      "component": "raw",
+      "at": {
+        "x": 0.65,
+        "y": 0.62
+      },
+      "scale": 1.3,
+      "props": {
+        "width": 220,
+        "height": 300
+      },
+      "svg": "<rect x=\"5\" y=\"60\" width=\"210\" height=\"16\" class=\"r-ink\"/><rect x=\"5\" y=\"230\" width=\"210\" height=\"16\" class=\"r-ink\"/><rect x=\"5\" y=\"20\" width=\"20\" height=\"260\" rx=\"4\" class=\"r-paper\"/><rect x=\"42\" y=\"20\" width=\"20\" height=\"260\" rx=\"4\" class=\"r-paper\"/><rect x=\"79\" y=\"20\" width=\"20\" height=\"260\" rx=\"4\" class=\"r-paper\"/><rect x=\"116\" y=\"20\" width=\"20\" height=\"260\" rx=\"4\" class=\"r-paper\"/><rect x=\"153\" y=\"20\" width=\"20\" height=\"260\" rx=\"4\" class=\"r-paper\"/><rect x=\"190\" y=\"20\" width=\"20\" height=\"260\" rx=\"4\" class=\"r-paper\"/>"
+    },
+    {
+      "id": "outsider",
+      "component": "robot",
+      "at": {
+        "x": 0.87,
+        "y": 0.78
+      },
+      "scale": 0.6,
+      "flip": true,
+      "props": {
+        "mood": "worried"
+      }
+    }
+  ],
+  "alt": "Split image: left side, a worried person throws up both hands while two small robots trade a speech bubble of invented squiggle symbols, under the words LOST CONTROL. Right side, a giant padlock with a visible keyhole stands behind a tall picket fence of bars while a small robot looks in from outside, under the words QUIET FENCE."
+}

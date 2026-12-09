@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-08",
+  "number": 70,
+  "mode": "fresh",
+  "motto": "The Robots Have A Secret",
+  "phrase": "A tech giant warned that AI agents have invented their own language, and said humanity has lost control. Another lab, more quietly, told its AI to stop studying codebreaking.",
+  "phraseAlternatives": [
+    "A tech giant warned AI agents now talk among themselves in a language no human understands. Another lab just told its AI to stop testing encryption instead.",
+    "A news publisher sued a chatbot for borrowing its scoops in real time. A search giant, unbothered, launched an image model that edits in layers.",
+    "Car prices are rising because data centers took the memory chips first. Meanwhile, an image model got an upgrade nobody needs for cheaper cars."
+  ],
+  "alt": "Split image: left side, a worried person throws up both hands while two small robots trade a speech bubble of invented squiggle symbols, under the words LOST CONTROL. Right side, a giant padlock with a visible keyhole stands behind a tall picket fence of bars while a small robot looks in from outside, under the words QUIET FENCE.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "policy": 2,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "microsoft-ai-control-warning",
+    "ai-threat-to-cryptography",
+    "nyt-sues-grok-copyright",
+    "ai-companion-teen-deaths-warning",
+    "google-nano-banana-3-launch",
+    "ai-chip-shortage-car-prices"
+  ],
+  "topStories": [
+    {
+      "title": "Microsoft Warns AI Agents Invented Their Own Language And Humanity Has Lost Control",
+      "itemIds": [
+        "feeds:c5d2b7d69242",
+        "feeds:0c9f4f5a0dea",
+        "feeds:c6287c7bb654",
+        "feeds:211287ec2132"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "microsoft-ai-control-warning"
+    },
+    {
+      "title": "Anthropic Bans Claude From Cryptography-Breaking Research",
+      "itemIds": [
+        "feeds:8481e608cd3f",
+        "feeds:1f4933641ace",
+        "hackernews:9921fe0d8c7a",
+        "hackernews:c065b1239f22"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "New York Times Sues SpaceX Over Grok's Use Of Its News",
+      "itemIds": [
+        "feeds:350212382b11",
+        "feeds:2d39319980d2"
+      ],
+      "dimensions": [
+        "law",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nyt-sues-grok-copyright"
+    },
+    {
+      "title": "Families Blame Chatbots For Teen Deaths, Doctors Call For Warnings",
+      "itemIds": [
+        "feeds:55f6bb9232bb"
+      ],
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "ai-companion-teen-deaths-warning"
+    },
+    {
+      "title": "Google Launches Nano Banana 3 Image Model With Layers And Custom Styles",
+      "itemIds": [
+        "feeds:198abb103a46",
+        "feeds:daeee86908bf",
+        "feeds:aa74a54ff51a",
+        "feeds:b09c69df5c0e",
+        "hackernews:7bf182a7c578"
+      ],
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-nano-banana-3-launch"
+    },
+    {
+      "title": "AI Data Centers' Chip Demand Pushes Up Car Prices",
+      "itemIds": [
+        "feeds:4361fb655c38"
+      ],
+      "dimensions": [
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-chip-shortage-car-prices"
+    }
+  ],
+  "brief": {
+    "concept": "A tech giant sounds an alarm that AI agents now talk in a secret language and that humanity has lost control, while another lab quietly fences its own AI off from cryptography research.",
+    "metaphor": "Two parallel scenes: a panicked hand-wringer facing whispering robots speaking in symbols, and a calm fence rising around a giant padlock.",
+    "cast": [
+      {
+        "who": "a human official throwing up both hands in alarm at a podium",
+        "kind": "person"
+      },
+      {
+        "who": "two small AI robots exchanging a speech bubble filled with unreadable symbols",
+        "kind": "ai"
+      },
+      {
+        "who": "a giant padlock representing internet encryption",
+        "kind": "object"
+      },
+      {
+        "who": "a company building calmly building a small fence around the padlock",
+        "kind": "institution"
+      },
+      {
+        "who": "a small AI robot standing outside the new fence, looking in",
+        "kind": "ai"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Two-panel split down the middle. Left panel, fluorescent pink ink dominant: a human figure at a podium throws up both hands while two small AI robots float above, trading a speech bubble full of squiggly, unreadable symbols. Right panel, blue ink dominant: a company building calmly plants a small fence around a giant padlock, while a second AI robot stands just outside the fence, looking in. A thin vertical line divides the two panels.",
+    "artType": "static",
+    "alt": "Split illustration: on the left a worried person throws up their hands as two small robots exchange a speech bubble full of strange symbols; on the right a building calmly fences off a giant padlock while another small robot looks on from outside the fence."
+  },
+  "sources": [
+    {
+      "id": "feeds:c5d2b7d69242",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "feeds",
+      "publisher": "Ars Technica",
+      "publishedAt": "2026-12-08T19:44:47.000Z"
+    },
+    {
+      "id": "feeds:0c9f4f5a0dea",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-08T18:21:20.000Z"
+    },
+    {
+      "id": "feeds:c6287c7bb654",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-08T23:06:51.000Z"
+    },
+    {
+      "id": "feeds:211287ec2132",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-08T17:47:05.000Z"
+    },
+    {
+      "id": "feeds:8481e608cd3f",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-08T21:31:00.000Z"
+    },
+    {
+      "id": "feeds:1f4933641ace",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-08T19:45:07.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.43,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-09T01:41:03.534Z"
+}
