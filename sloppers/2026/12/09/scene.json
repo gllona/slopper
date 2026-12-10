@@ -1,0 +1,134 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {
+    "type": "solid",
+    "color": "bg"
+  },
+  "elements": [
+    {
+      "id": "seam",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "opacity": 0.9,
+      "props": {
+        "width": 12,
+        "height": 960
+      },
+      "svg": "<line x1=\"6\" y1=\"0\" x2=\"6\" y2=\"960\" class=\"r-line\"/>"
+    },
+    {
+      "id": "building",
+      "component": "raw",
+      "at": {
+        "x": 0.15,
+        "y": 0.676
+      },
+      "scale": 0.75,
+      "props": {
+        "width": 240,
+        "height": 300
+      },
+      "svg": "<polygon class=\"r-shade\" points=\"0,90 120,8 240,90\"/><rect class=\"r-body-alt\" x=\"10\" y=\"86\" width=\"220\" height=\"204\" rx=\"10\"/><rect class=\"r-ink\" x=\"92\" y=\"168\" width=\"56\" height=\"122\" rx=\"4\"/><rect class=\"r-paper\" x=\"42\" y=\"170\" width=\"16\" height=\"110\" rx=\"3\" transform=\"rotate(-22 50 280)\"/><rect class=\"r-paper\" x=\"182\" y=\"170\" width=\"16\" height=\"110\" rx=\"3\" transform=\"rotate(22 190 280)\"/><circle class=\"r-ink\" cx=\"55\" cy=\"125\" r=\"9\"/><circle class=\"r-ink\" cx=\"185\" cy=\"125\" r=\"9\"/>"
+    },
+    {
+      "id": "boss",
+      "component": "human",
+      "at": {
+        "x": 0.39,
+        "y": 0.78
+      },
+      "scale": 1,
+      "props": {
+        "mood": "neutral",
+        "pose": "stand",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "coin",
+      "component": "label",
+      "attachTo": "boss",
+      "side": "center",
+      "offset": [
+        0,
+        -70
+      ],
+      "scale": 1.1,
+      "props": {
+        "text": "$1",
+        "size": "lg",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": {
+        "x": 0.611,
+        "y": 0.78
+      },
+      "scale": 0.8,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "bot",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "new rule",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "gate",
+      "component": "raw",
+      "attachTo": "bubble",
+      "side": "center",
+      "offset": [
+        0,
+        -4
+      ],
+      "scale": 1,
+      "rotate": -6,
+      "props": {
+        "width": 170,
+        "height": 46
+      },
+      "svg": "<rect class=\"r-ink\" x=\"6\" y=\"3\" width=\"12\" height=\"40\" rx=\"4\"/><circle class=\"r-accent\" cx=\"12\" cy=\"10\" r=\"6\"/><rect class=\"r-accent\" x=\"12\" y=\"7\" width=\"152\" height=\"14\" rx=\"7\"/><circle class=\"r-ink\" cx=\"55\" cy=\"14\" r=\"3\"/><circle class=\"r-ink\" cx=\"110\" cy=\"14\" r=\"3\"/>"
+    },
+    {
+      "id": "teen",
+      "component": "human",
+      "at": {
+        "x": 0.86,
+        "y": 0.88
+      },
+      "scale": 1,
+      "props": {
+        "mood": "neutral",
+        "pose": "sit",
+        "kind": "child",
+        "holds": "phone",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A paper-cutout scene divided by a thin vertical seam. Left: a building with open front doors beside an executive holding a coin marked one dollar at chest height, neutral expression. Right: a small robot's speech bubble reading new rule is crossed by a swinging gate bar, while a teenager sits apart in the foreground holding a phone."
+}

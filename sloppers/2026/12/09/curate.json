@@ -1,0 +1,184 @@
+{
+  "topStories": [
+    {
+      "title": "A Chip Maker Cuts Its Chief's Pay To $1 As Investigations Widen",
+      "itemIds": [
+        "feeds:2eb3239f92fa",
+        "techmeme:2dcf9eb32be6",
+        "techmeme:a3dee7cb9168",
+        "techmeme:7f1d2db17abe",
+        "feeds:bb12f8349997",
+        "feeds:56fcfb7898ae"
+      ],
+      "dimensions": [
+        "industry",
+        "law",
+        "policy",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Chatbot Safety Faces Scrutiny As New Safeguards Arrive Amid Reports Of Harm",
+      "itemIds": [
+        "feeds:b03bff6418d9",
+        "feeds:55f6bb9232bb",
+        "hackernews:89099b131c81",
+        "hackernews:6c1f667989a5"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-chatbot-teen-violence-crisis"
+    },
+    {
+      "title": "A Republican Senator Introduces A Data Center Moratorium Bill As Others Keep Betting Big",
+      "itemIds": [
+        "feeds:3feca6c9463e",
+        "feeds:f7f304ddc43b"
+      ],
+      "dimensions": [
+        "policy",
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "datacenter-backlash-campaign"
+    },
+    {
+      "title": "New Reports Quantify AI's Water And Energy Costs",
+      "itemIds": [
+        "feeds:00e975f2d723",
+        "hackernews:d07834eb3d56",
+        "hackernews:3f6e3bca2943"
+      ],
+      "dimensions": [
+        "planet",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-energy-footprint"
+    },
+    {
+      "title": "A Regulator Opens A Probe Into A Messaging Giant Blocking Rival AI Agents",
+      "itemIds": [
+        "techmeme:f04087e08cc1"
+      ],
+      "dimensions": [
+        "law",
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "uk-cma-whatsapp-agent-probe"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-chatbot-teen-violence-crisis",
+      "title": "Chatbot Safety Faces Scrutiny As New Safeguards Arrive Amid Reports Of Harm",
+      "dimensions": [
+        "safety",
+        "society",
+        "education"
+      ],
+      "motifs": [
+        "a robot's speech bubble cut off mid-sentence by a swinging gate",
+        "a teenager glancing up from a glowing chat screen",
+        "a worried parent reading a long transcript at a kitchen table"
+      ]
+    },
+    {
+      "id": "uk-cma-whatsapp-agent-probe",
+      "title": "A Regulator Investigates A Messaging Giant For Blocking Rival AI Agents",
+      "dimensions": [
+        "law",
+        "policy",
+        "industry"
+      ],
+      "motifs": [
+        "a messaging app's door propped back open by a regulator's hand",
+        "a locked gate stamped with a chat icon, turning away small robot agents",
+        "a scale weighing one big app against several small agent icons"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The chip maker's pay cut amid widening investigations (novelty 2 x magnitude 3 x breadth 3 = 18) clears the industry threshold of 8, and the chatbot-safety story (same score, no industry tag) clears the non-industry threshold of 5.",
+  "motto": "One Dollar, New Guardrails",
+  "phrase": "A chip maker cut its chief executive's pay to one dollar as investigators circled. A chatbot maker rolled out new safeguards after reports tied its chatbot to harm among teenagers.",
+  "phraseAlternatives": [
+    "A chip maker's chief now earns a single dollar as investigations deepen. A chatbot maker added new safeguards after reports tied its chatbot to harm among teenagers.",
+    "One company's leader now earns a token dollar while regulators circle. Another company rolled out fresh chat safeguards after reports linked its chatbot to teen harm.",
+    "A symbolic one-dollar salary followed widening investigations at a chip maker. Elsewhere, a chatbot maker added guardrails after reports connected its chatbot to harm among teens.",
+    "Investigators circled a chip maker whose chief now earns one dollar a year. A chatbot maker, meanwhile, added new safety checks after reports tied its chats to harm among teenagers."
+  ],
+  "brief": {
+    "concept": "On the same day, a scandal-hit chip maker cuts its chief executive's pay to a token dollar while investigations deepen, and a chatbot maker adds a new safeguard to conversations that turn risky.",
+    "metaphor": "Two doors close on trouble: one lets a company's leader keep working for a symbolic dollar, the other adds a new gate to a chatbot's riskiest conversations.",
+    "cast": [
+      {
+        "who": "a chip-making company's building with its front doors open",
+        "kind": "institution"
+      },
+      {
+        "who": "a human executive holding up a single giant coin stamped '$1'",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI chatbot robot with a speech bubble",
+        "kind": "ai"
+      },
+      {
+        "who": "a new gate swinging shut across the robot's speech bubble",
+        "kind": "object"
+      },
+      {
+        "who": "a human teenager sitting nearby holding a phone, unconnected to the gate",
+        "kind": "person"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Split-panel layout with a thin vertical seam down the middle. Left panel: a company building beside its human executive, who holds up a giant coin stamped '$1', with no other decoration. Right panel: a small AI robot whose speech bubble is being shut off by a new swinging gate, with a human teenager sitting nearby holding a phone, unconnected to the gate itself. Keep each panel to 2 shapes max; no backgrounds beyond flat color fields.",
+    "artType": "static",
+    "alt": "A split paper-cutout illustration. On the left, a company building and its executive hold up a large coin marked one dollar. On the right, a small AI robot's speech bubble is shut by a new gate, while a teenager sits nearby holding a phone."
+  },
+  "sourceIds": [
+    "techmeme:2dcf9eb32be6",
+    "feeds:bb12f8349997",
+    "feeds:56fcfb7898ae",
+    "techmeme:a3dee7cb9168",
+    "techmeme:7f1d2db17abe",
+    "feeds:b03bff6418d9"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 2,
+    "law": 3,
+    "safety": 3,
+    "society": 3,
+    "education": 1,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

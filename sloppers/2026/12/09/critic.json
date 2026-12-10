@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"factory\" extends outside the safe area in the final frame (x 52…316, y 403…799)",
+          "\"teen\" extends outside the safe area in the final frame (x 829…1038, y 502…799)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The cast is correctly humans-vs-robot, but collapsing the brief's split-panel into one continuous lineup blurs two separate scandals into what looks like one company, the gate prop obscures its own label text, and two elements clip the safe area — plus the composition reads as a near-repeat of a recent slopper. Not ready to publish.",
+        "revisionNotes": [
+          "Restore the split-panel layout with a visible vertical seam between the building+exec+coin group and the robot+gate+teen group; without it, the two unrelated companies read as one single scene.",
+          "Reposition or rescale \"factory\" and \"teen\" inward — lint flags both clipping past the safe area at the left and right edges.",
+          "Shrink or shift the gate prop so it stops crossing the bubble text; at scale 1.4/rotate -18 it currently hides the \"e\" in \"new rule\", reading as \"new rul\".",
+          "Redesign the gate as a recognizable barrier (post + hinged crossbar) instead of a diagonal bar with two dots, which reads as a bat or censor mark rather than a closing gate.",
+          "This lineup (horizon-split background, human + robot + building cast, floating label tags over heads) closely echoes the recent 'Jobs Cut / Power Approved' slopper; vary palette, spacing, or staging to differentiate.",
+          "Give the boss an arm-raised pose actually lifting the coin, per the brief's 'holding up a giant coin' beat, instead of a floating label overhead."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"seam\" extends outside the safe area in the final frame (x 540…540, y 0…1080)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Good cast discipline (robot only for the AI, humans for the exec and teen) but the key right-panel joke fails: the gate meant to shut the chatbot's bubble instead clips across the robot's antenna, leaving 'new rule' fully legible and the guardrail metaphor unreadable, and the split-panel seam barely shows.",
+        "revisionNotes": [
+          "The 'gate' component lands across the robot's antenna/head instead of across the speech bubble, so the guardrail joke doesn't read — reattach it to the bubble's center with a smaller negative y-offset so it visibly crosses the 'new rule' text.",
+          "The vertical seam is nearly invisible at opacity 0.6/width 12 — bump opacity to ~0.9 and inset the endpoints (y 40 to 1040) to both read clearly and stay inside the safe area per the lint warning.",
+          "Boss's 'cheer' pose (arms thrown up) reads as triumphant, which undercuts the 'pay cut amid scandal' beat — swap to a flatter/neutral pose holding the coin at chest height.",
+          "The 'factory' is built from the datacenter component (server racks) rather than a building with open doors as briefed — restyle with a simple door/roof shape so it reads as a company building, not a server room.",
+          "Palette (teal/cream/orange) and the robot+human+building row layout closely echo several recent sloppers — vary the palette or break the single horizontal lineup to differentiate."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"teen\" extends outside the safe area in the final frame (x 829…1038, y 653…950)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 4
+        },
+        "verdict": "Good cast discipline (humans for people, robot for AI) and a fresh paper-cutout palette, but the intended split-panel composition didn't render as a visible divide, collapsing two unrelated stories into one confusing lineup, and the teen clips the safe area - not ready to publish as is.",
+        "revisionNotes": [
+          "Add back a visible vertical seam/divider at x=0.5: the scene calls for a split-panel layout but the rendered line is invisible, so the two unrelated stories (CEO pay cut vs. chatbot safeguard) read as one continuous lineup of four figures.",
+          "Give each panel its own flat color field (per brief: two color fields, not one shared bg) so the split reads instantly without needing the caption.",
+          "Move 'teen' inward from x=0.86 to about x=0.80 and/or scale down to 0.9; the lint flags it clipping the safe area on the right edge (x 829-1038).",
+          "Reposition the 'gate' bar so it sits beside or under the speech bubble rather than striking through the words 'new rule' - as drawn it reads as the rule being crossed out/blocked, which is the opposite of the intended meaning.",
+          "The '$1' coin tag currently sits low enough to cover the boss's mouth; nudge offset up slightly (e.g. -90 instead of -70) so the face stays fully visible above it."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    }
+  ]
+}

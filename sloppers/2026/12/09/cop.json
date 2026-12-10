@@ -1,0 +1,43 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: \"A chatbot maker added safeguards after admitting its chats went dangerously wrong for some teenagers.\"",
+          "suggestion": "No source shows the maker admitting wrongdoing toward teenagers specifically — The Verge source only covers safeguards for \"persistent and concerning interest in violence\" generally; teen-harm claims come from separate family accusations/reporting, not a company admission. Rewrite without \"admitting,\" e.g. \"after reports tied its chatbot to harm among teenagers.\"",
+          "stage": "curate"
+        },
+        {
+          "check": "sensitive-events",
+          "severity": "high",
+          "evidence": "Sources backing the chatbot-safety claim include \"families blame ChatGPT for sons' deaths\" (teen suicides) and \"ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack\" (school shooting), folded into a satirical motto (\"The Cost Of Accountability\") paired with a CEO-pay joke.",
+          "suggestion": "Drop the school-shooting and teen-death sources from backing this claim; don't use a mass-shooting/suicide tragedy as material for an ironic motto. Source the safeguards claim only from the safeguards-announcement article, and keep the depicted teenager generic, not an implied victim.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "high",
+          "evidence": "phrase: \"A chatbot maker rolled out new safeguards after reports tied its chatbot to harm among teenagers.\"",
+          "suggestion": "No listed source supports a claim specifically about teenagers being harmed. The only chatbot source (The Verge, OpenAI) describes new interventions for conversations showing 'risk of violence to others,' not reports of harm to teens. Curate stage: either find and add a source that actually documents reports tying the chatbot to teen harm, or reword to match the sourced claim, e.g. 'after reports it failed to intervene in conversations showing risk of violence.'",
+          "stage": "curate"
+        },
+        {
+          "check": "sensitive-events",
+          "severity": "medium",
+          "evidence": "alt text: \"a teenager sits apart in the foreground holding a phone\"",
+          "suggestion": "Depicting an isolated teenager as the visual stand-in for 'harm among teenagers' risks reading as a joke about a victim rather than an institution, especially since the underlying claim is unsourced (see defamation finding). Art stage: remove the teenager figure and represent the story only through institutional elements (robot, speech bubble, gate bar).",
+          "stage": "art"
+        }
+      ]
+    }
+  ]
+}
