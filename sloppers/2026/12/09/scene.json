@@ -1,0 +1,144 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "solid",
+    "color": "bg"
+  },
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": "center",
+      "scale": 1,
+      "props": {
+        "width": 16,
+        "height": 960
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"16\" height=\"960\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "chart",
+      "component": "chart",
+      "at": {
+        "x": 0.22,
+        "y": 0.22
+      },
+      "scale": 0.6,
+      "props": {
+        "type": "line",
+        "values": [
+          0.8,
+          0.68,
+          0.55,
+          0.4,
+          0.3,
+          0.18
+        ],
+        "highlight": "last",
+        "arrow": true,
+        "frame": false
+      }
+    },
+    {
+      "id": "paycut",
+      "component": "label",
+      "attachTo": "chart",
+      "side": "bottom",
+      "scale": 1,
+      "props": {
+        "text": "Pay Cut",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "building",
+      "component": "datacenter",
+      "at": "left-third",
+      "scale": 1,
+      "props": {
+        "racks": 2,
+        "lights": "busy",
+        "steam": false,
+        "fans": false
+      }
+    },
+    {
+      "id": "bills",
+      "component": "raw",
+      "attachTo": "building",
+      "side": "top",
+      "offset": [
+        -90,
+        0
+      ],
+      "scale": 0.5,
+      "props": {
+        "width": 100,
+        "height": 150
+      },
+      "svg": "<rect x=\"20\" y=\"0\" width=\"60\" height=\"150\" rx=\"10\" class=\"r-thin\"/><rect x=\"20\" y=\"115\" width=\"60\" height=\"35\" rx=\"8\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "human",
+      "component": "human",
+      "at": {
+        "x": 0.602,
+        "y": 0.78
+      },
+      "scale": 0.75,
+      "props": {
+        "mood": "neutral",
+        "pose": "point",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": {
+        "x": 0.778,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "worried",
+        "arms": "down",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "bot",
+      "side": "top",
+      "scale": 0.75,
+      "props": {
+        "text": "Safeguards Added",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "brake",
+      "component": "raw",
+      "attachTo": "bubble",
+      "side": "bottom",
+      "offset": [
+        0,
+        -50
+      ],
+      "scale": 1,
+      "props": {
+        "width": 200,
+        "height": 50
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"180\" height=\"30\" rx=\"12\" class=\"r-accent\"/><circle cx=\"35\" cy=\"25\" r=\"8\" class=\"r-ink\"/><circle cx=\"165\" cy=\"25\" r=\"8\" class=\"r-ink\"/>"
+    }
+  ],
+  "alt": "A square image split by a thin vertical line. Left: a building beneath a falling stock-chart line and a tag reading Pay Cut, with a small block of bills sitting on its roof where a much taller ghost-outlined stack used to be. Right: a worried round robot whose speech bubble, reading Safeguards Added, is pinned flat by a red bar, while a human figure stands beside it pointing toward the bubble."
+}
