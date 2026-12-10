@@ -1,0 +1,108 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bot\" (robot) was moved 80 px, 0 px to stay inside the artboard",
+          "\"bot\" extends outside the safe area in the final frame (x 2…518, y 355…842)",
+          "\"exec\" extends outside the safe area in the final frame (x 743…1057, y 416…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The key joke prop — the coin — floats disconnected in the corner instead of being held, an orphaned limb sticks off the robot past the frame edge, and an unidentified dark shape overlaps the parent's legs, so the two-part joke doesn't read without the caption; this needs another pass before publishing.",
+        "revisionNotes": [
+          "Reattach the coin directly to exec's raised hand (side: \"top\", smaller negative offset, overlapping the palm) so it reads as held, not a separate floating ring in the empty corner.",
+          "Remove or redesign the rod-and-ball shape jutting off the robot's left side past the canvas edge; it reads as a broken extra limb, not an \"arms: out\" gesture — keep within the safe area.",
+          "Move the brake prop to overlap/dent the bubble's right edge (reduce offset to a slight negative overlap) so it visibly presses into \"I think—\", instead of floating beside it with a gap.",
+          "Reposition the door asset so it sits clearly at the datacenter's base as a distinct open-door silhouette; right now a dark tilted shape bleeds into the parent's legs and reads as debris.",
+          "Add the thin vertical divider line from the brief to separate the two halves; currently there is no split, so the two-story structure doesn't read.",
+          "Pull bot and exec fully inside the safe area per the lint warnings — both are currently clipped at the canvas edges."
+        ]
+      },
+      "average": 2.43,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bubble\" (speech-bubble) was moved 2 px, 0 px to stay inside the safe area",
+          "\"exec\" (human) was moved -4 px, 0 px to stay inside the artboard",
+          "\"bot\" extends outside the safe area in the final frame (x 58…310, y 355…842)",
+          "\"exec\" extends outside the safe area in the final frame (x 826…1069, y 523…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The split-screen device and the token-coin metaphor both fail to render as scripted — no visible divider, and the coin floats disconnected from the exec's hand — so the second half of the joke doesn't land; this does not pass.",
+        "revisionNotes": [
+          "Render the scripted split background (two-tone bg/paper halves with the vertical divider line) — the still shows one flat beige background with no divider, merging two separate beats into a single confusing lineup of four figures.",
+          "Attach the oversized coin to the exec's raised hand so he is visibly holding it; right now the coin floats disconnected above the group, so the 'token salary instead of a paycheck' joke doesn't read.",
+          "Give the building a legible open doorway (a dark cutout gap at its base, with the exec stepping through it) — the current black rectangle reads as a server vent, not a 'front door standing open'.",
+          "Pull 'bot' and 'exec' fully inside the safe margins: lint flags both clipped at the final-frame edges (bot x 58-310, y 355-842; exec x 826-1069, y 523-842); rescale/reposition to sit within the 1080 safe area.",
+          "Let the brake shape actually overlap and dent the speech bubble rather than touching its corner, so 'stopped mid-sentence' is unmistakable at a glance.",
+          "This cast (robot + two humans + building + coin, teal/orange/cream palette) closely echoes the recent 'STOCK' slopper — vary the coin's rendering or add a distinguishing prop/palette shift to keep it fresh."
+        ]
+      },
+      "average": 2.57,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bubble\" (speech-bubble) was moved 5 px, 0 px to stay inside the safe area",
+          "\"backdrop\" extends outside the safe area in the final frame (x 534…1080, y 0…1080)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "The split-screen idea and paper-cutout style are solid, but the two key metaphor props fail to connect: the brake floats beside the speech bubble instead of denting it, and the coin hovers disconnected above the exec's empty raised hands instead of being held, so the joke needs the caption to be understood. Does not pass today.",
+        "revisionNotes": [
+          "Attach the coin to the exec's raised hands (set holds=\"coin\" or anchor the coin between the hands) instead of floating above the head on a cord — right now it reads as a medal/halo, not a paycheck being held.",
+          "Overlap the brake shape onto the right edge of the speech bubble so it visibly dents/cuts the \"I think—\" text; currently the brake floats beside the bubble with no contact, so the 'stopped mid-sentence' beat doesn't land.",
+          "Simplify the right-side building: the datacenter racks and the door raw-shape overlap into one muddy teal/black block. Drop to 1 rack or recolor the door panel (lighter r-body-alt vs darker ink) so the open doorway reads clearly against the racks.",
+          "Close the vertical gap on the right half: move exec/coin group down or building up so there's one tight cluster instead of empty space between the coin and the building roofline.",
+          "Inset the backdrop rect a few px from x=1080 to clear the safe-area lint warning on the right panel.",
+          "Thicken or enlarge the bubble's cut edge where the brake meets it so the 'brake pressing into speech' reads at thumbnail size, not just on close inspection."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}

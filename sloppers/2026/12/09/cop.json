@@ -1,0 +1,43 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "medium",
+          "evidence": "\"A chip maker's chief took a one-dollar salary amid a smuggling probe.\"",
+          "suggestion": "The combination of a highly specific, uniquely-reported fact (a chip-company CEO's salary cut to $1, concurrent with a chip-smuggling scandal) makes this an unmistakable identification of Jensen Huang/Nvidia even without naming him, similar to the prohibited 'richest man's rocket company CEO' pattern. Generalize the financial detail (e.g. 'took a token salary') or otherwise reduce the combination of identifying specifics so the individual isn't pinpointed.",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "\"amid a smuggling probe\" placed directly after \"A chip maker's chief\"",
+          "suggestion": "Sources tie the chip-smuggling allegations to a different named individual ('Alice Huang's alleged role in smuggling Nvidia chips to China'), with the chip maker's chief himself only described as having unspecified 'missteps' that charges 'tiptoe around.' Rephrase so the probe is clearly attached to the company/chips rather than implying the chief personally is its target, e.g. 'amid a probe into chip smuggling at his company' instead of leaving the referent ambiguous.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "high",
+          "evidence": "Phrase: \"A chip maker's chief took a token salary amid a smuggling probe at his company.\" This pairs two specific, concurrent, real facts (salary cut to $1; concurrent chip-smuggling probe) that uniquely and unmistakably identify Nvidia CEO Jensen Huang, as confirmed by the listed sources which name him directly. This is exactly the kind of identification-by-description the rubric forbids even without using his name.",
+          "suggestion": "Rewrite the clause to remove the unique identifying combination, e.g. generalize to just the salary gesture without pairing it to the smuggling probe (\"A tech company's chief took a token $1 salary amid investor concern\"), or make the institutional/policy angle (corporate symbolic pay cuts as PR) the target of the joke instead of the individual.",
+          "stage": "curate"
+        },
+        {
+          "check": "trademarks",
+          "severity": "low",
+          "evidence": "Right-side art: the server-tower building is rendered in teal/green tones with a green accent dot on the circular medallion/coin icon above it, echoing Nvidia's signature brand green and reinforcing the real-company identification.",
+          "suggestion": "Recolor the server building and accent dot to a neutral palette (grey/blue/black) instead of green tones to avoid evoking a specific company's brand color.",
+          "stage": "art"
+        }
+      ]
+    }
+  ]
+}

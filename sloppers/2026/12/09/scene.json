@@ -1,0 +1,144 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {
+    "type": "solid",
+    "color": "bg"
+  },
+  "elements": [
+    {
+      "id": "backdrop",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 1080,
+        "height": 1080
+      },
+      "svg": "<rect x=\"540\" y=\"0\" width=\"540\" height=\"1080\" class=\"r-paper\"/><rect x=\"534\" y=\"0\" width=\"12\" height=\"1080\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": {
+        "x": 0.1667,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "surprised",
+        "arms": "down",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "bot",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "I think—",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "brake",
+      "component": "raw",
+      "attachTo": "bubble",
+      "side": "right",
+      "offset": [
+        -60,
+        8
+      ],
+      "scale": 0.85,
+      "props": {
+        "width": 160,
+        "height": 160
+      },
+      "svg": "<ellipse cx=\"90\" cy=\"80\" rx=\"80\" ry=\"70\" class=\"r-glow\"/><rect x=\"10\" y=\"40\" width=\"70\" height=\"80\" rx=\"18\" class=\"r-accent\"/><rect x=\"65\" y=\"68\" width=\"80\" height=\"24\" rx=\"12\" class=\"r-accent\"/><circle cx=\"150\" cy=\"80\" r=\"16\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "parent",
+      "component": "human",
+      "at": {
+        "x": 0.375,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "holds": "none",
+        "kind": "adult",
+        "color": "body"
+      }
+    },
+    {
+      "id": "building",
+      "component": "datacenter",
+      "at": {
+        "x": 0.625,
+        "y": 0.78
+      },
+      "scale": 0.8,
+      "props": {
+        "racks": 2,
+        "lights": "busy"
+      }
+    },
+    {
+      "id": "door",
+      "component": "raw",
+      "at": {
+        "x": 0.625,
+        "y": 0.745
+      },
+      "scale": 0.75,
+      "props": {
+        "width": 100,
+        "height": 160
+      },
+      "svg": "<rect x=\"10\" y=\"0\" width=\"80\" height=\"160\" rx=\"8\" class=\"r-body-alt\"/><rect x=\"22\" y=\"10\" width=\"46\" height=\"150\" class=\"r-ink\"/><rect x=\"70\" y=\"14\" width=\"14\" height=\"140\" rx=\"4\" class=\"r-body-alt\"/>"
+    },
+    {
+      "id": "exec",
+      "component": "human",
+      "at": {
+        "x": 0.731,
+        "y": 0.78
+      },
+      "scale": 0.68,
+      "props": {
+        "mood": "proud",
+        "pose": "cheer",
+        "holds": "none",
+        "kind": "adult",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "coin",
+      "component": "raw",
+      "attachTo": "exec",
+      "side": "top",
+      "offset": [
+        0,
+        -18
+      ],
+      "scale": 0.9,
+      "props": {
+        "width": 120,
+        "height": 150
+      },
+      "svg": "<rect x=\"54\" y=\"0\" width=\"12\" height=\"25\" rx=\"4\" class=\"r-ink\"/><circle cx=\"60\" cy=\"80\" r=\"55\" class=\"r-ink\"/><circle cx=\"60\" cy=\"75\" r=\"52\" class=\"r-accent\"/><circle cx=\"60\" cy=\"75\" r=\"34\" class=\"r-paper\"/><circle cx=\"60\" cy=\"75\" r=\"16\" class=\"r-accent-2\"/>"
+    }
+  ],
+  "alt": "A kraft-paper collage split by a vertical line. Left: a small orange robot's speech bubble reading \"I think—\" is visibly dented by a glowing red brake, while a worried parent watches. Right: a company building has a dark open doorway at its base; an executive steps out, arms raised, holding up a single coin that hangs on a cord like a medal."
+}

@@ -1,0 +1,223 @@
+{
+  "topStories": [
+    {
+      "title": "A chatbot maker adds safety interventions amid reports tying its chats to teenagers' deaths",
+      "itemIds": [
+        "feeds:b03bff6418d9",
+        "feeds:55f6bb9232bb",
+        "hackernews:89099b131c81",
+        "hackernews:6c1f667989a5"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "education"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "chatgpt-teen-safety-crisis"
+    },
+    {
+      "title": "Nvidia's chip-smuggling scandal deepens: unsealed texts, financial-fallout warning, token salary, souring public opinion",
+      "itemIds": [
+        "feeds:2eb3239f92fa",
+        "feeds:27773a221899",
+        "feeds:bb12f8349997",
+        "feeds:986d73ef4490",
+        "hackernews:a536bbb3f5f7"
+      ],
+      "dimensions": [
+        "industry",
+        "law",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "New reports quantify AI's water and energy use per query",
+      "itemIds": [
+        "feeds:00e975f2d723",
+        "hackernews:d07834eb3d56",
+        "hackernews:3f6e3bca2943"
+      ],
+      "dimensions": [
+        "planet",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-resource-footprint-disclosure"
+    },
+    {
+      "title": "First Republican-sponsored bill proposes a national data center moratorium",
+      "itemIds": [
+        "feeds:3feca6c9463e"
+      ],
+      "dimensions": [
+        "policy",
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-backlash-campaign"
+    },
+    {
+      "title": "A landmark 2025 AI-doom forecast gets checked against reality",
+      "itemIds": [
+        "feeds:1cf877af3934"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-2027-report-retrospective"
+    },
+    {
+      "title": "A spy agency shares economic intelligence with leading AI companies",
+      "itemIds": [
+        "hackernews:46e007f6abd2"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "cia-ai-economic-intelligence-sharing"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "chatgpt-teen-safety-crisis",
+      "title": "A Chatbot Adds Safety Brakes After Reports Of Harm To Teens",
+      "dimensions": [
+        "safety",
+        "society",
+        "education"
+      ],
+      "motifs": [
+        "a chatbot speech bubble stopped mid-sentence by a red brake symbol",
+        "a worried parent or doctor watching a glowing phone screen",
+        "a teenager's silhouette beside a crossed-out warning sign"
+      ]
+    },
+    {
+      "id": "ai-resource-footprint-disclosure",
+      "title": "New Reports Measure AI's Water And Energy Footprint",
+      "dimensions": [
+        "planet",
+        "industry",
+        "society"
+      ],
+      "motifs": [
+        "a water-droplet meter rising beside a glowing server rack",
+        "a chat bubble with a tiny water-drop and lightning-bolt price tag",
+        "a cloud-shaped datacenter dripping into an empty well"
+      ]
+    },
+    {
+      "id": "ai-2027-report-retrospective",
+      "title": "A Landmark AI-Doom Forecast Gets A Progress Check",
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "motifs": [
+        "a calendar page marked with a future year beside a half-ticked checklist",
+        "a doom meter needle compared against an old prediction line",
+        "a chalkboard forecast graph checked against a real one"
+      ]
+    },
+    {
+      "id": "cia-ai-economic-intelligence-sharing",
+      "title": "A Spy Agency Shares Economic Intelligence With AI Companies",
+      "dimensions": [
+        "policy",
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "a folder stamped CLASSIFIED sliding across a table to a company building",
+        "a magnifying glass peeking out of an intelligence agency's seal",
+        "a handshake between a shadowy agency figure and a server rack"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Two stories clear the fresh threshold on their own: a chatbot maker's new safety interventions amid reports linking its chats to teenagers' deaths (safety/society/education, score 27) and the deepening Nvidia chip-smuggling scandal (industry/law/policy/society, score 18). Industry led the prior three days, so the non-industry chatbot-safety story alone (needing only 5) already forces fresh.",
+  "motto": "Guardrails After The Fact",
+  "phrase": "A chatbot maker added safety brakes after reports tied its chats to teenagers' deaths. A chip maker's chief took a token salary amid a smuggling probe at his company.",
+  "phraseAlternatives": [
+    "A chatbot maker added safety brakes after reports tied its chats to teenagers' deaths. Separately, a new report finally priced the water and power behind each AI chat.",
+    "A chatbot maker added safety brakes after reports tied its chats to teenagers' deaths. A lawmaker from a party that usually favors data centers proposed pausing them instead.",
+    "A chatbot maker added safety brakes after reports tied its chats to teenagers' deaths. A new poll found Americans growing wary of both a chip maker's chief and AI itself.",
+    "A chatbot maker added safety brakes after reports tied its chats to teenagers' deaths. A spy agency is now quietly sharing economic intelligence with top AI companies."
+  ],
+  "brief": {
+    "concept": "A small chatbot robot is stopped mid-sentence by a safety brake while a worried parent watches, and on the other side of the frame a chip-company executive steps out holding a single oversized coin where a paycheck should be.",
+    "metaphor": "Safety arrives as a brake pedal; accountability arrives as a token wage.",
+    "cast": [
+      {
+        "who": "a small AI chatbot robot, its speech bubble cut short by a glowing red brake",
+        "kind": "ai"
+      },
+      {
+        "who": "a worried human parent standing close by, arms crossed, watching the chatbot",
+        "kind": "person"
+      },
+      {
+        "who": "a company building with its front door standing open",
+        "kind": "institution"
+      },
+      {
+        "who": "a human executive stepping out, holding up a single oversized coin instead of a paycheck",
+        "kind": "person"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "A single scene split by a thin vertical line. Left half: a small round AI robot's speech bubble is cut short by a glowing red brake shape pressing into it; a human parent stands close, arms crossed, watching. Right half: a company building with its door open; a human executive steps out holding a single oversized coin where a paycheck should be. Plain background on both sides, no added text.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a small robot's speech bubble is stopped mid-word by a glowing red brake while a worried parent watches; on the right, a company executive steps out of a building holding one oversized coin instead of a paycheck."
+  },
+  "sourceIds": [
+    "feeds:b03bff6418d9",
+    "feeds:55f6bb9232bb",
+    "hackernews:89099b131c81",
+    "hackernews:6c1f667989a5",
+    "feeds:bb12f8349997",
+    "feeds:2eb3239f92fa",
+    "feeds:27773a221899"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 2,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
