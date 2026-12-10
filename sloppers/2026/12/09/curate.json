@@ -1,0 +1,220 @@
+{
+  "topStories": [
+    {
+      "title": "Chip Maker Cuts CEO's Pay Amid Smuggling Scandal",
+      "itemIds": [
+        "feeds:2eb3239f92fa",
+        "feeds:bb12f8349997",
+        "feeds:27773a221899",
+        "feeds:986d73ef4490",
+        "hackernews:a536bbb3f5f7"
+      ],
+      "dimensions": [
+        "industry",
+        "law",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Chatbots Linked To Teenagers' Deaths, Safeguards Added",
+      "itemIds": [
+        "feeds:b03bff6418d9",
+        "feeds:55f6bb9232bb",
+        "hackernews:6c1f667989a5",
+        "hackernews:89099b131c81"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-chatbot-self-harm-deaths"
+    },
+    {
+      "title": "A Tech Giant Says Humanity Has Lost Control Of AI",
+      "itemIds": [
+        "hackernews:0c9f4f5a0dea",
+        "gdelt:da0f33a5b008",
+        "gdelt:04618585a671"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "ai-loss-of-control-warning"
+    },
+    {
+      "title": "A Spy Agency Shares Secret Economic Intelligence With AI Companies",
+      "itemIds": [
+        "hackernews:46e007f6abd2",
+        "gdelt:4cc072dc4430"
+      ],
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "cia-intel-sharing-with-ai-labs"
+    },
+    {
+      "title": "AI-Coded Malware Disrupts US Water Utilities",
+      "itemIds": [
+        "feeds:e27ac022ad12"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "iran-ai-malware-water-utilities"
+    },
+    {
+      "title": "Power Users Drive Up Water And Energy Use",
+      "itemIds": [
+        "feeds:00e975f2d723",
+        "hackernews:d07834eb3d56",
+        "hackernews:3f6e3bca2943"
+      ],
+      "dimensions": [
+        "planet",
+        "industry"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-energy-footprint"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-chatbot-self-harm-deaths",
+      "title": "Chatbots Linked To Teenagers' Deaths Spur New Safeguards",
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "motifs": [
+        "a chat bubble pressed down by a red stop bar",
+        "an empty chair beside a glowing phone screen",
+        "a doctor's warning sign beside a chatbot icon"
+      ]
+    },
+    {
+      "id": "ai-loss-of-control-warning",
+      "title": "A Tech Giant Says Humanity Has Lost Control Of AI",
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "motifs": [
+        "a leash dangling loose beside a walking robot",
+        "a steering wheel spinning with no hands on it",
+        "a company building shrugging beside a runaway gauge"
+      ]
+    },
+    {
+      "id": "cia-intel-sharing-with-ai-labs",
+      "title": "A Spy Agency Shares Secret Intelligence With AI Companies",
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "motifs": [
+        "a folder stamped SECRET passed into a server rack",
+        "a spy badge reflected in a glowing screen",
+        "a handshake under a surveillance camera's eye"
+      ]
+    },
+    {
+      "id": "iran-ai-malware-water-utilities",
+      "title": "AI-Coded Malware Disrupts Water Utilities",
+      "dimensions": [
+        "safety",
+        "policy",
+        "planet"
+      ],
+      "motifs": [
+        "a water valve control panel flickering under a virus icon",
+        "a simple malware shape assembled by a small AI hand",
+        "a water tower leaking binary code"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Two non-industry stories (chatbots linked to teenagers' deaths; a tech giant saying humanity has lost control of AI) each score 18 and 12, well past the balance-rule threshold of 5 for non-industry dimensions, and the chip maker pay-cut/scandal story clears the flat threshold of 8 outright.",
+  "motto": "Pay Cuts And Safeguards",
+  "phrase": "A chip maker slashed its CEO's pay to a token amount as a smuggling scandal engulfed it. A chatbot maker added safeguards after chatbots were linked to two teenagers' deaths.",
+  "phraseAlternatives": [
+    "A chip maker's board cut its chief's pay to a token amount amid a smuggling scandal. A major tech company said humanity has already lost control of AI.",
+    "A spy agency is now sharing secret economic intelligence with AI companies. Hackers, meanwhile, used AI-written malware to disrupt more than a hundred water utilities.",
+    "One chip maker's pay for its top executive dropped to almost nothing as a smuggling scandal engulfed it. One chatbot maker added limits after a link to two teenagers' deaths.",
+    "A chip maker's board cut its chief's salary to a token sum amid a smuggling scandal. A chatbot maker added limits after a link to two teenagers' deaths."
+  ],
+  "brief": {
+    "concept": "The same day a chip maker's board slashes its CEO's pay to a token amount as a smuggling scandal engulfs the company, a chatbot maker bolts a brake onto its own product after chatbots were linked to two teenagers' deaths.",
+    "metaphor": "A fat paycheck shrinks to a single coin on one side of the frame; a speech bubble gets pinned flat by a red stop bar on the other.",
+    "cast": [
+      {
+        "who": "a company building beside a single small coin where a tall stack of money used to float",
+        "kind": "institution"
+      },
+      {
+        "who": "a thin falling stock-chart line behind the building",
+        "kind": "object"
+      },
+      {
+        "who": "a small round AI chatbot with a red stop bar pressed flat across its speech bubble",
+        "kind": "ai"
+      },
+      {
+        "who": "a human figure standing nearby, one hand raised toward the pressed-down speech bubble",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split frame down the middle with a thin vertical divider. Left half: a company building next to a single small coin where a tall stack of bills used to be, a falling stock-chart line behind it. Right half: a small round AI chatbot whose speech bubble is pinned flat by a red stop bar, a human figure standing nearby with one hand raised toward the bubble.",
+    "artType": "static",
+    "alt": "A split illustration. On the left, a company building stands beside a single small coin where a tall stack of money used to be, with a falling stock-chart line behind it. On the right, a small round AI chatbot's speech bubble is pressed flat by a red stop bar, while a human figure stands nearby with one hand raised toward the bubble."
+  },
+  "sourceIds": [
+    "feeds:bb12f8349997",
+    "feeds:2eb3239f92fa",
+    "feeds:27773a221899",
+    "feeds:986d73ef4490",
+    "feeds:b03bff6418d9",
+    "feeds:55f6bb9232bb",
+    "hackernews:6c1f667989a5",
+    "hackernews:89099b131c81"
+  ],
+  "dimensions": {
+    "industry": 3,
+    "law": 2,
+    "policy": 3,
+    "safety": 3,
+    "society": 3,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
