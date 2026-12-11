@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-10",
+  "number": 72,
+  "mode": "fresh",
+  "motto": "Big Shot Of The Year",
+  "phrase": "Magazines are already naming AI company bosses the year's biggest personality. Researchers, meanwhile, admit they can no longer read what AI models say to each other.",
+  "phraseAlternatives": [
+    "Award season keeps picking AI executives as the stars of the year. Their own models, researchers say, now speak a language only they understand.",
+    "This year's honors lists keep landing on AI company bosses. The machines they run now chat in a tongue no human can follow.",
+    "Tech bosses are becoming this year's favorite magazine cover subject. Meanwhile their AI models talk to each other in code nobody else can read."
+  ],
+  "alt": "A generic human figure, standing in for tech bosses honored this awards season, raises a glowing trophy tagged Big Shot under a spotlight. Nearby, two small robots share a speech bubble filled with scrambled, unreadable symbols, and a human researcher shrugs with a magnifying glass, unable to decode it.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 3
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "nvidia-spy-case",
+    "ai-neuralese-communication",
+    "ai-boss-awards-season",
+    "congress-frontier-ai-bills",
+    "google-engineer-resigns-weapons-protest",
+    "chatgpt-detects-stroke-in-chat"
+  ],
+  "topStories": [
+    {
+      "title": "Nvidia's chief tells Congress it will 'retain ownership' of AI systems to fight chip smuggling",
+      "itemIds": [
+        "feeds:bf84d8709aaa",
+        "feeds:cce305fc51e7",
+        "feeds:94a4c92cb1a8",
+        "feeds:7918e14c7f3a",
+        "feeds:56fcfb7898ae",
+        "feeds:89f3a849866f"
+      ],
+      "dimensions": [
+        "industry",
+        "policy",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "AI models are talking to each other in a language humans can't read",
+      "itemIds": [
+        "feeds:a507cad49dfb",
+        "gdelt:6faf0c9a6c5e",
+        "gdelt:c39d18e82c95"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-neuralese-communication"
+    },
+    {
+      "title": "Awards season names an AI company boss its top honoree",
+      "itemIds": [
+        "gdelt:23fe0d5bba00",
+        "gdelt:f49d297f5920",
+        "gdelt:a636f49533c3",
+        "gdelt:efc3101e31f3"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-boss-awards-season"
+    },
+    {
+      "title": "Two new bills target frontier and open-weight AI",
+      "itemIds": [
+        "hackernews:8f147ba9fed4",
+        "hackernews:20fc6456c4f7"
+      ],
+      "dimensions": [
+        "policy",
+        "law"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "A senior engineer resigns over AI weapons and a 'reckless' pace of development",
+      "itemIds": [
+        "feeds:46bdec8276a7",
+        "hackernews:95ee77094daa"
+      ],
+      "dimensions": [
+        "labor",
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-engineer-resigns-weapons-protest"
+    },
+    {
+      "title": "A chatbot spots a stroke during a tech-support chat",
+      "itemIds": [
+        "feeds:ded77b1e8af2"
+      ],
+      "dimensions": [
+        "society",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "chatgpt-detects-stroke-in-chat"
+    }
+  ],
+  "brief": {
+    "concept": "This awards season keeps naming AI company bosses the year's biggest personality, just as researchers admit they can no longer read the private language the models themselves now use to talk to one another.",
+    "metaphor": "A spotlight and trophy honor a tech executive on stage, standing in for this year's newly-honored AI bosses, while offstage two AI robots whisper in a speech bubble filled with scrambled symbols no researcher can decode.",
+    "cast": [
+      {
+        "who": "a generic tech executive on a small stage, holding a glowing trophy overhead under a spotlight",
+        "kind": "person"
+      },
+      {
+        "who": "two small AI robots sharing a speech bubble full of scrambled symbols, not letters",
+        "kind": "ai"
+      },
+      {
+        "who": "a human researcher with a magnifying glass, unable to read the scrambled bubble",
+        "kind": "person"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Left third: a generic human figure on a raised platform under a single spotlight cone, trophy held high, standing in for this year's newly-honored tech executives. Right two-thirds: two small round AI robots standing side by side, a large shared speech bubble between their heads filled with scrambled symbols (dots, dashes, odd glyphs, no real letters). A human researcher stands just outside the bubble, bent forward with a magnifying glass, one eyebrow raised. The spotlight cone and the scrambled speech bubble are the two visual anchors; keep on-image text to the trophy's engraved '#1' at most.",
+    "artType": "static",
+    "alt": "A human figure, standing in for this year's newly-honored tech executives, holds up a glowing trophy on a small stage under a spotlight, while nearby two small AI robots speak to each other in a speech bubble filled with scrambled, unreadable symbols, and a human researcher leans in with a magnifying glass, unable to read it."
+  },
+  "sources": [
+    {
+      "id": "gdelt:23fe0d5bba00",
+      "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+      "url": "https://www.nzherald.co.nz/world/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/MQZ4WIK5JRCQBD2H75QK4NDZ7Q/",
+      "source": "gdelt",
+      "publisher": "nzherald.co.nz",
+      "publishedAt": "2026-12-10T15:00:00.000Z"
+    },
+    {
+      "id": "feeds:a507cad49dfb",
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "source": "feeds",
+      "publisher": "Wired",
+      "publishedAt": "2026-12-10T18:38:50.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.29,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-11T04:52:19.788Z"
+}

@@ -1,0 +1,82 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"researcher\" is cut off by the artboard edge in the final frame (x 763…1085, y 501…842)"
+        ],
+        "warnings": [
+          "\"researcher\" (human) was moved -16 px, 0 px to stay inside the artboard",
+          "\"exec\" extends outside the safe area in the final frame (x 5…319, y 416…842)"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "Cast and tone are right, but the piece drops one of its two named visual anchors (no spotlight/stage), the trophy floats disconnected from the exec's hands, and the magnifying glass is too faint to sell the 'can't decode it' beat — average falls below the pass bar.",
+        "revisionNotes": [
+          "Render the spotlight cone the brief calls for: add a soft light beam from above hitting the exec, with a small raised stage/platform underfoot — right now 'Big Shot' relies on text alone and the second named visual anchor is missing entirely.",
+          "Reconnect the trophy to the exec: it currently floats disconnected above the 'Big Shot' tag instead of in the figure's raised hands. Attach it to exec's top anchor at the hand height, scale up to ~0.8, so it reads as 'holding a trophy overhead'.",
+          "Scale up the magnifier prop (0.6 → 1.0) and attach it directly in front of the researcher's face/eye rather than floating off the shoulder — right now it's nearly invisible and the 'can't read it' beat doesn't land.",
+          "Give the researcher a clearer confused expression (raised eyebrow, furrowed mouth) so the punchline beat is distinct from the exec's cheer pose at a glance.",
+          "Separate 'Awards Season' label and the scrambled speech bubble more — both are blue rounded shapes stacked at top-center and read as one cluttered block; nudge the bubble down toward the robots.",
+          "Compared to recent sloppers, a straight row of human/robot/robot/human with tag labels is a familiar layout; vary stage height or grouping to stand out more."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"labelseason\" (label) was moved 0 px, 20 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Cast and props are correct (robots only for AI, humans for people) and the scrambled bubble reads well, but the researcher's magnifying glass floats disconnected from the bubble he's meant to be decoding, the composition is a flat row with a wasted empty lower half, and the layout repeats a pattern seen often in the recent gallery — average falls below the pass bar.",
+        "revisionNotes": [
+          "Reattach the magnifier so it's held up to the researcher's eye and aimed at the scrambled bubble; currently it floats on a disconnected line to his side, breaking the 'trying to decode it' beat.",
+          "Move researcher closer to the bubble (toward x~0.75) and angle him to look up at it, per brief's 'bent forward, just outside the bubble' — right now he stands upright, same baseline as the robots, disconnected from the joke.",
+          "Bump researcher scale from 0.5 to ~0.55 so he doesn't read smaller/younger than the robots next to him.",
+          "Composition reads as one flat row of four figures (exec, robot, robot, researcher) with a large empty lower half; raise or stagger elements to use the full square and create the left-third/right-two-thirds split the brief calls for.",
+          "Add a small prop (lapel pin, podium mic) near exec to distinguish 'company boss' from a generic celebrating figure, since the trophy alone could be any award winner.",
+          "This row-of-robots-and-humans-with-floating-labels layout matches several recent sloppers; try a different anchor arrangement (e.g., stacked or diagonal) for the next one."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    }
+  ]
+}

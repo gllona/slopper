@@ -1,0 +1,43 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "trademarks",
+          "severity": "medium",
+          "evidence": "motto: \"Person Of The Year\"",
+          "suggestion": "Replace the motto with a generic equivalent that doesn't reproduce Time's actual trademarked award title, e.g. \"Big Shot Of The Year\" or \"Top Boss Of The Year\".",
+          "stage": "curate"
+        },
+        {
+          "check": "real-people",
+          "severity": "medium",
+          "evidence": "phrase: \"A magazine named an AI company's boss its person of the year\" combined with motto \"Person Of The Year\" and alt text's single human executive figure",
+          "suggestion": "The motto quoting the real award title plus the singular, timely, uniquely-identifiable news event (only one AI company boss received this specific honor this year per the sources) amounts to an unmistakable description of a real, identifiable individual even without naming him. Broaden the premise (e.g. reference a hypothetical or composite 'tech awards season' instead of this one unique real event) or drop the literal award-title motto so the reference is no longer singularly identifying.",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "phrase: \"Researchers meanwhile admit they can no longer understand what AI models say to each other\"",
+          "suggestion": "Source snippet only supports that AI-only 'neuralese' communication is becoming an understanding problem for humans, not that researchers formerly understood it and have since lost that ability, nor that there was a formal 'admission.' Soften to something like 'Researchers meanwhile say they can't fully decode what AI models say to each other' to track the source more closely.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "\"Magazines are already naming AI company bosses the year's biggest personality.\" — only one source (Time/Dario Amodei) is listed, but the phrase uses the plural \"Magazines\"",
+          "suggestion": "Soften to singular/trend framing, e.g. \"A magazine is already naming an AI company boss the year's biggest personality\" or add another supporting source for the plural claim.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
