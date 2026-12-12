@@ -1,0 +1,145 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {
+    "type": "split",
+    "horizon": 0.74,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "map",
+      "component": "raw",
+      "at": "center",
+      "offset": [
+        160,
+        -140
+      ],
+      "scale": 0.75,
+      "opacity": 0.5,
+      "props": {
+        "width": 680,
+        "height": 380
+      },
+      "svg": "<path class=\"r-paper\" d=\"M30,210 C10,130 70,50 170,45 C280,15 390,10 500,40 C600,55 650,120 630,195 C660,250 600,320 480,340 C370,370 240,360 150,345 C70,335 30,280 30,210 Z\"/><rect class=\"r-ink\" x=\"140\" y=\"130\" width=\"52\" height=\"38\" rx=\"9\"/><rect class=\"r-ink\" x=\"210\" y=\"170\" width=\"48\" height=\"36\" rx=\"9\"/><rect class=\"r-ink\" x=\"290\" y=\"120\" width=\"52\" height=\"38\" rx=\"9\"/><rect class=\"r-ink\" x=\"250\" y=\"220\" width=\"46\" height=\"34\" rx=\"9\"/><rect class=\"r-ink\" x=\"370\" y=\"180\" width=\"50\" height=\"36\" rx=\"9\"/>"
+    },
+    {
+      "id": "podium",
+      "component": "raw",
+      "at": "left-third",
+      "offset": [
+        -40,
+        -36
+      ],
+      "scale": 0.8,
+      "props": {
+        "width": 160,
+        "height": 90
+      },
+      "svg": "<path class=\"r-ink\" d=\"M10,90 L150,90 L128,12 L32,12 Z\"/>"
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "attachTo": "podium",
+      "side": "top",
+      "scale": 0.8,
+      "props": {
+        "mood": "proud",
+        "arms": "up"
+      }
+    },
+    {
+      "id": "badge",
+      "component": "label",
+      "attachTo": "bot",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "CRITICAL",
+        "size": "lg",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "human-1",
+      "component": "human",
+      "at": "center-third",
+      "offset": [
+        20,
+        0
+      ],
+      "scale": 0.5,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "human-2",
+      "component": "human",
+      "at": "center-third",
+      "offset": [
+        130,
+        0
+      ],
+      "scale": 0.5,
+      "props": {
+        "mood": "exhausted",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "human-3",
+      "component": "human",
+      "at": "center-third",
+      "offset": [
+        240,
+        0
+      ],
+      "scale": 0.5,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "building",
+      "component": "raw",
+      "at": "right-third",
+      "offset": [
+        217,
+        0
+      ],
+      "scale": 0.76,
+      "props": {
+        "width": 170,
+        "height": 380
+      },
+      "svg": "<rect class=\"r-ink\" x=\"0\" y=\"18\" width=\"170\" height=\"16\" rx=\"4\"/><rect class=\"r-paper\" x=\"12\" y=\"34\" width=\"146\" height=\"346\" rx=\"6\"/><rect class=\"r-ink\" x=\"32\" y=\"60\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"78\" y=\"60\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"124\" y=\"60\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"32\" y=\"120\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"78\" y=\"120\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"124\" y=\"120\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"32\" y=\"180\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"78\" y=\"180\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"124\" y=\"180\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"32\" y=\"240\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"78\" y=\"240\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"124\" y=\"240\" width=\"26\" height=\"34\" rx=\"3\"/><rect class=\"r-ink\" x=\"24\" y=\"300\" width=\"42\" height=\"80\" rx=\"4\"/>"
+    },
+    {
+      "id": "offline-sign",
+      "component": "label",
+      "attachTo": "building",
+      "side": "bottom",
+      "offset": [
+        -45,
+        -20
+      ],
+      "scale": 1,
+      "props": {
+        "text": "OFFLINE",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A small robot stands proudly on a raised pedestal holding up a pill-shaped badge that reads 'critical.' To the right, three plain human figures wait quietly, clearly separated from the robot, in front of a plain office building with rows of dark windows and an 'offline' sign propped by its door. A faint shaded map sits behind the building."
+}

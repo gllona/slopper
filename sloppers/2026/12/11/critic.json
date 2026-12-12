@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The core gag (proud robot badge vs. offline office/sad queue) is readable but undercut by an overlap bug (human head clipping into the robot's torso), a missing third human, a cropped building, and a map so faint it fails to convey the '25 states' beat — this needs a polish pass before publishing.",
+        "revisionNotes": [
+          "Robot's torso is clipping into human-1's head — add vertical gap (~40px) between podium group and the human line, or shift humans down/right of center-third.",
+          "Only two humans render; restore human-3 at center-third +190 so the queue reads as the intended trio, per brief.",
+          "Building is cropped at the right canvas edge; scale down to ~0.85 and shift left so the full rack silhouette sits inside the safe area.",
+          "Map is reduced to a pale, unreadable blob at 0.3 opacity; raise opacity to ~0.5 and darken the 'r-shade' rectangles so the state clusters actually read as a map.",
+          "OFFLINE sign floats disconnected from the building on the horizon line; reattach it to the building's doorway (side: bottom-left, closer offset) instead of a freestanding post.",
+          "Swap the 'datacenter' server-rack look for a plainer office-building silhouette with window rows, so it reads as the government unemployment office rather than a data center."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 3,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The core gag reads clearly, but the cut-paper map is shaped and placed like a speech bubble by the robot's head, cluttering the layout, while the dark building is corner-crammed and too small. A marginal pass that needs a composition fix before publishing.",
+        "revisionNotes": [
+          "Reanchor the 'map' element behind the building (attachTo: building, side: top) instead of center+offset; as placed it floats between the robot's head and the queue and reads like a speech/thought bubble, not a background map.",
+          "The map's cloud-bump silhouette plus its near-background tone make it look like dialogue coming from the robot — simplify to a flatter, more rectangular map shape or drop opacity further so it's clearly a backdrop, not a bubble.",
+          "Scale up the building (currently tiny at bottom-right, ~170px wide) to ~1.0-1.1 so the 'real emergency' side carries as much visual weight as the robot/podium side; right now the robot dominates and the offline building reads as an afterthought.",
+          "Shift the building+queue group left, off the corner, so the right-two-thirds composition promised in the brief actually fills that space instead of clustering in the bottom-right.",
+          "Trim the CRITICAL tag scale slightly so it doesn't crowd the top edge right where the map blob currently sits.",
+          "Novelty: robot-on-pedestal-with-raised-arms-and-overhead-badge is a repeated motif in recent work (e.g. 'Awards Season', 'Weeks Later'); vary the pose, podium shape, or badge treatment next time."
+        ]
+      },
+      "average": 3.57,
+      "passed": true
+    }
+  ]
+}

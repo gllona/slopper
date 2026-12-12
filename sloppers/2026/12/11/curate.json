@@ -1,0 +1,201 @@
+{
+  "topStories": [
+    {
+      "title": "AI-Blamed Cyberattack Forces Emergency Across 25 US States",
+      "itemIds": [
+        "techmeme:4682f342f79a",
+        "hackernews:e15c20c52301"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "us-state-ai-cyberattack-emergency"
+    },
+    {
+      "title": "New Flagship Model Declared 'Critical' For Cybersecurity, 'High' For Self-Improvement",
+      "itemIds": [
+        "feeds:e5773043faaa",
+        "techmeme:3b92a7fa370f",
+        "techmeme:78da1648f4fa",
+        "hackernews:a784a5303c50"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "frontier-model-risk-threshold-crossed"
+    },
+    {
+      "title": "Chip CEO's Capitol Hill Testimony Backfires, Stock Slide Deepens",
+      "itemIds": [
+        "feeds:8f9b0b042c58",
+        "feeds:88f6d59e1ceb",
+        "feeds:2dccb816c444",
+        "techmeme:62e57764ac80",
+        "feeds:5bdecc29ce31"
+      ],
+      "dimensions": [
+        "industry",
+        "policy",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Backlash Grows Over Plans To Restrict Open-Weight AI",
+      "itemIds": [
+        "hackernews:0e6525780b25",
+        "hackernews:ff5432ff1ab8",
+        "hackernews:aadd54951392",
+        "techmeme:bb492d72254f",
+        "hackernews:c8b01c97c285"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "capabilities",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "Spending Bill Quietly Hands The White House Power Over AI Copyright Policy",
+      "itemIds": [
+        "techmeme:f50be1569b49"
+      ],
+      "dimensions": [
+        "law",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-copyright-office-control"
+    },
+    {
+      "title": "Bankrupt Chatbot Company Moves To Sell 21 Million Chat Histories",
+      "itemIds": [
+        "hackernews:94ba5b19f698"
+      ],
+      "dimensions": [
+        "law",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "character-ai-data-auction-fight"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "us-state-ai-cyberattack-emergency",
+      "title": "An AI-Blamed Cyberattack Wave Hits US State Government Systems",
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "motifs": [
+        "a capitol-style building flashing an emergency siren beside a dark screen",
+        "a government benefits counter stamped OFFLINE under a flickering icon",
+        "an outline map with a cluster of state shapes shaded darker"
+      ]
+    },
+    {
+      "id": "frontier-model-risk-threshold-crossed",
+      "title": "A Flagship Model Crosses Its Maker's Own Danger Thresholds",
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "a meter needle swinging past a line marked CRITICAL on a dashboard",
+        "a small AI robot handed a red warning badge at its own unveiling",
+        "two rising meters side by side, one for skill and one for risk"
+      ]
+    },
+    {
+      "id": "ai-copyright-office-control",
+      "title": "A Government Reshuffles Who Controls AI Copyright Policy",
+      "dimensions": [
+        "law",
+        "policy"
+      ],
+      "motifs": [
+        "a hand reaching into a copyright office's nameplate slot to swap a name",
+        "a stack of copyright stamps shifting from a court seal to a company seal",
+        "a spending-bill folder hiding a small key labeled COPYRIGHT"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Two stories clear the fresh bar by wide margins: a state-of-emergency cyberattack story (novelty 3 x magnitude 3 x breadth 3 = 27, non-industry threshold is 5) and a new model crossing declared safety thresholds (3x3x2=18). Neither repeats yesterday's awards-season/neuralese story, so today stands on its own.",
+  "motto": "Same Day, Two Alarms",
+  "phrase": "The same day one AI model was declared 'critical' for cybersecurity, a governor blamed an AI-driven cyberattack for Maryland's unemployment outages, as the attacks spread to at least 25 states.",
+  "phraseAlternatives": [
+    "One new AI model was rated 'critical' for cybersecurity skill. The same day, a governor blamed an AI-driven cyberattack for unemployment-system outages, as attacks spread to at least 25 states.",
+    "A lab called its newest model critical-level skilled at cybersecurity. The same day, a governor blamed an AI-driven cyberattack for unemployment outages, as attacks spread to at least 25 states.",
+    "This week's newest AI model earned a 'critical' cybersecurity rating. This week, a governor blamed an AI-driven cyberattack for unemployment outages that spread to at least 25 states."
+  ],
+  "brief": {
+    "concept": "The same day a flagship AI model proudly crosses a 'critical' cybersecurity risk threshold, a governor blames an AI-driven cyberattack for unemployment-system outages that have spread to at least 25 states.",
+    "metaphor": "An award ceremony for danger versus a real blackout happening one room over, on the very same day.",
+    "cast": [
+      {
+        "who": "a small AI robot standing on a low pedestal, holding a round badge marked CRITICAL overhead",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain government office building with its windows dark and an OFFLINE sign propped in the doorway",
+        "kind": "institution"
+      },
+      {
+        "who": "a short line of generic human figures waiting patiently outside the dark building",
+        "kind": "person"
+      },
+      {
+        "who": "a faint outline map in the background with a cluster of shapes shaded darker to suggest many states",
+        "kind": "object"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Split composition on a kraft card background. Left third: the small AI robot on a pedestal under a warm spotlight-shaped paper layer, holding its CRITICAL badge up proudly, cast paper shadow beneath. Right two-thirds: the dark office building with the OFFLINE sign, a short queue of 3-4 simple human shapes standing outside with patient postures, and a faint cut-paper map silhouette behind the building with a handful of shapes shaded a darker tone. A thin vertical paper edge divides the two halves, implying 'same day, two scenes'.",
+    "artType": "static",
+    "alt": "A small robot proudly holds up a badge marked 'critical' on one side of the image. On the other side, a dark government office building has an 'offline' sign in its doorway while a few people wait quietly outside."
+  },
+  "sourceIds": [
+    "techmeme:3b92a7fa370f",
+    "techmeme:4682f342f79a",
+    "hackernews:e15c20c52301"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "policy": 3,
+    "law": 3,
+    "safety": 3,
+    "society": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
