@@ -10,8 +10,8 @@
         "industry"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-10",
-      "daysActive": 24,
+      "lastSeen": "2026-12-11",
+      "daysActive": 25,
       "heat": 1,
       "status": "active",
       "sloppers": [
@@ -38,12 +38,126 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "motifs": [
         "a shadowy figure photographing a glowing chip blueprint",
         "a handshake hiding a tiny recording device",
         "a corporate badge flipping over to reveal a spy symbol"
+      ]
+    },
+    {
+      "id": "congress-frontier-ai-bills",
+      "title": "Lawmakers Draft New Bills For Frontier And Open-Weight AI",
+      "dimensions": [
+        "policy",
+        "law"
+      ],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "daysActive": 2,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "motifs": [
+        "a stack of bill papers stamped 'FRONTIER AI' piling on a lawmaker's desk",
+        "a small AI robot showing an ID card at a velvet rope marked KYC",
+        "a padlock closing over an open folder of model weights"
+      ]
+    },
+    {
+      "id": "character-ai-data-auction-fight",
+      "title": "State Attorneys General Fight A Bankrupt Chatbot Company's Data Auction",
+      "dimensions": [
+        "law",
+        "safety",
+        "society"
+      ],
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-11",
+      "daysActive": 5,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-11-25",
+        "2026-11-26",
+        "2026-12-01",
+        "2026-12-04",
+        "2026-12-11"
+      ],
+      "motifs": [
+        "a gavel stopping an auctioneer's hammer over a pile of chat bubbles",
+        "a locked filing cabinet labeled PRIVATE up for auction",
+        "a courthouse step blocking a cart of data boxes"
+      ]
+    },
+    {
+      "id": "us-state-ai-cyberattack-emergency",
+      "title": "An AI-Blamed Cyberattack Wave Hits US State Government Systems",
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-11"
+      ],
+      "motifs": [
+        "a capitol-style building flashing an emergency siren beside a dark screen",
+        "a government benefits counter stamped OFFLINE under a flickering icon",
+        "an outline map with a cluster of state shapes shaded darker"
+      ]
+    },
+    {
+      "id": "frontier-model-risk-threshold-crossed",
+      "title": "A Flagship Model Crosses Its Maker's Own Danger Thresholds",
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "industry"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-11"
+      ],
+      "motifs": [
+        "a meter needle swinging past a line marked CRITICAL on a dashboard",
+        "a small AI robot handed a red warning badge at its own unveiling",
+        "two rising meters side by side, one for skill and one for risk"
+      ]
+    },
+    {
+      "id": "ai-copyright-office-control",
+      "title": "A Government Reshuffles Who Controls AI Copyright Policy",
+      "dimensions": [
+        "law",
+        "policy"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "daysActive": 1,
+      "heat": 1,
+      "status": "active",
+      "sloppers": [
+        "2026-12-11"
+      ],
+      "motifs": [
+        "a hand reaching into a copyright office's nameplate slot to swap a name",
+        "a stack of copyright stamps shifting from a court seal to a company seal",
+        "a spending-bill folder hiding a small key labeled COPYRIGHT"
       ]
     },
     {
@@ -56,7 +170,7 @@
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
       "daysActive": 1,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-12-10"
@@ -78,7 +192,7 @@
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
       "daysActive": 1,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-12-10"
@@ -87,27 +201,6 @@
         "two small AI robots sharing a speech bubble full of scrambled symbols",
         "a human researcher squinting through a magnifying glass at unreadable code",
         "a translation book slamming shut in front of two chatting robots"
-      ]
-    },
-    {
-      "id": "congress-frontier-ai-bills",
-      "title": "Lawmakers Draft New Bills For Frontier And Open-Weight AI",
-      "dimensions": [
-        "policy",
-        "law"
-      ],
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "daysActive": 1,
-      "heat": 1,
-      "status": "active",
-      "sloppers": [
-        "2026-12-10"
-      ],
-      "motifs": [
-        "a stack of bill papers stamped 'FRONTIER AI' piling on a lawmaker's desk",
-        "a small AI robot showing an ID card at a velvet rope marked KYC",
-        "a padlock closing over an open folder of model weights"
       ]
     },
     {
@@ -122,7 +215,7 @@
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
       "daysActive": 1,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-12-10"
@@ -143,7 +236,7 @@
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
       "daysActive": 1,
-      "heat": 1,
+      "heat": 0.7,
       "status": "active",
       "sloppers": [
         "2026-12-10"
@@ -164,7 +257,7 @@
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-12-09",
       "daysActive": 5,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-11-16",
@@ -190,7 +283,7 @@
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09",
       "daysActive": 1,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-12-09"
@@ -212,7 +305,7 @@
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09",
       "daysActive": 1,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-12-09"
@@ -233,7 +326,7 @@
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09",
       "daysActive": 1,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-12-09"
@@ -255,7 +348,7 @@
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09",
       "daysActive": 1,
-      "heat": 0.7,
+      "heat": 0.49,
       "status": "active",
       "sloppers": [
         "2026-12-09"
@@ -276,7 +369,7 @@
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-07",
       "daysActive": 7,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-11-27",
@@ -305,7 +398,7 @@
       "firstSeen": "2026-11-04",
       "lastSeen": "2026-12-07",
       "daysActive": 8,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-11-04",
@@ -334,7 +427,7 @@
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07",
       "daysActive": 1,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-12-07"
@@ -355,7 +448,7 @@
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07",
       "daysActive": 1,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-12-07"
@@ -376,7 +469,7 @@
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07",
       "daysActive": 1,
-      "heat": 0.343,
+      "heat": 0.24,
       "status": "active",
       "sloppers": [
         "2026-12-07"
@@ -398,7 +491,7 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-06",
       "daysActive": 2,
-      "heat": 0.24,
+      "heat": 0.168,
       "status": "active",
       "sloppers": [
         "2026-11-24",
@@ -421,7 +514,7 @@
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-06",
       "daysActive": 1,
-      "heat": 0.24,
+      "heat": 0.168,
       "status": "active",
       "sloppers": [
         "2026-12-06"
@@ -443,7 +536,7 @@
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-06",
       "daysActive": 1,
-      "heat": 0.24,
+      "heat": 0.168,
       "status": "active",
       "sloppers": [
         "2026-12-06"
@@ -465,7 +558,7 @@
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-06",
       "daysActive": 1,
-      "heat": 0.24,
+      "heat": 0.168,
       "status": "active",
       "sloppers": [
         "2026-12-06"
@@ -487,7 +580,7 @@
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-05",
       "daysActive": 2,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-11-27",
@@ -509,7 +602,7 @@
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-05",
       "daysActive": 2,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-11-18",
@@ -531,7 +624,7 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "daysActive": 1,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-12-05"
@@ -551,7 +644,7 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "daysActive": 1,
-      "heat": 0.168,
+      "heat": 0.118,
       "status": "active",
       "sloppers": [
         "2026-12-05"
@@ -573,8 +666,8 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-04",
       "daysActive": 2,
-      "heat": 0.118,
-      "status": "active",
+      "heat": 0.082,
+      "status": "dormant",
       "sloppers": [
         "2026-12-03",
         "2026-12-04"
@@ -583,31 +676,6 @@
         "a toy shelf with a small chatty AI toy being pulled off by a human hand",
         "a toy box stamped 'PRE-APPROVAL REQUIRED'",
         "a child's toy robot with a crossed-out speech bubble"
-      ]
-    },
-    {
-      "id": "character-ai-data-auction-fight",
-      "title": "State Attorneys General Fight A Bankrupt Chatbot Company's Data Auction",
-      "dimensions": [
-        "law",
-        "safety",
-        "society"
-      ],
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-04",
-      "daysActive": 4,
-      "heat": 0.118,
-      "status": "active",
-      "sloppers": [
-        "2026-11-25",
-        "2026-11-26",
-        "2026-12-01",
-        "2026-12-04"
-      ],
-      "motifs": [
-        "a gavel stopping an auctioneer's hammer over a pile of chat bubbles",
-        "a locked filing cabinet labeled PRIVATE up for auction",
-        "a courthouse step blocking a cart of data boxes"
       ]
     },
     {
@@ -621,8 +689,8 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
       "daysActive": 1,
-      "heat": 0.118,
-      "status": "active",
+      "heat": 0.082,
+      "status": "dormant",
       "sloppers": [
         "2026-12-04"
       ],
@@ -643,8 +711,8 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
       "daysActive": 1,
-      "heat": 0.118,
-      "status": "active",
+      "heat": 0.082,
+      "status": "dormant",
       "sloppers": [
         "2026-12-04"
       ],
@@ -666,7 +734,7 @@
       "firstSeen": "2026-10-02",
       "lastSeen": "2026-12-03",
       "daysActive": 22,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-10-02",
@@ -709,7 +777,7 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "daysActive": 1,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-12-03"
@@ -730,7 +798,7 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "daysActive": 1,
-      "heat": 0.082,
+      "heat": 0.058,
       "status": "dormant",
       "sloppers": [
         "2026-12-03"
@@ -752,7 +820,7 @@
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-02",
       "daysActive": 2,
-      "heat": 0.058,
+      "heat": 0.04,
       "status": "dormant",
       "sloppers": [
         "2026-11-20",
@@ -774,7 +842,7 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "daysActive": 1,
-      "heat": 0.058,
+      "heat": 0.04,
       "status": "dormant",
       "sloppers": [
         "2026-12-02"
@@ -796,7 +864,7 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "daysActive": 1,
-      "heat": 0.058,
+      "heat": 0.04,
       "status": "dormant",
       "sloppers": [
         "2026-12-02"
@@ -818,7 +886,7 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "daysActive": 1,
-      "heat": 0.058,
+      "heat": 0.04,
       "status": "dormant",
       "sloppers": [
         "2026-12-02"
@@ -840,7 +908,7 @@
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-01",
       "daysActive": 2,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-11-25",
@@ -862,7 +930,7 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-12-01"
@@ -883,7 +951,7 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-12-01"
@@ -904,7 +972,7 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
       "daysActive": 1,
-      "heat": 0.04,
+      "heat": 0.028,
       "status": "dormant",
       "sloppers": [
         "2026-12-01"
@@ -924,7 +992,7 @@
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-30",
       "daysActive": 8,
-      "heat": 0.028,
+      "heat": 0.02,
       "status": "dormant",
       "sloppers": [
         "2026-11-02",
@@ -951,7 +1019,7 @@
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-30",
       "daysActive": 4,
-      "heat": 0.028,
+      "heat": 0.02,
       "status": "dormant",
       "sloppers": [
         "2026-11-02",
@@ -975,7 +1043,7 @@
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-30",
       "daysActive": 3,
-      "heat": 0.028,
+      "heat": 0.02,
       "status": "dormant",
       "sloppers": [
         "2026-11-27",
@@ -998,7 +1066,7 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "daysActive": 1,
-      "heat": 0.028,
+      "heat": 0.02,
       "status": "dormant",
       "sloppers": [
         "2026-11-30"
@@ -1019,7 +1087,7 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "daysActive": 1,
-      "heat": 0.028,
+      "heat": 0.02,
       "status": "dormant",
       "sloppers": [
         "2026-11-30"
@@ -1041,7 +1109,7 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "daysActive": 1,
-      "heat": 0.02,
+      "heat": 0.014,
       "status": "dormant",
       "sloppers": [
         "2026-11-29"
@@ -1063,7 +1131,7 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "daysActive": 1,
-      "heat": 0.02,
+      "heat": 0.014,
       "status": "dormant",
       "sloppers": [
         "2026-11-29"
@@ -1085,7 +1153,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -1107,7 +1175,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -1128,7 +1196,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -1150,7 +1218,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -1171,7 +1239,7 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "daysActive": 1,
-      "heat": 0.014,
+      "heat": 0.01,
       "status": "dormant",
       "sloppers": [
         "2026-11-28"
@@ -1193,7 +1261,7 @@
       "firstSeen": "2026-11-05",
       "lastSeen": "2026-11-27",
       "daysActive": 4,
-      "heat": 0.01,
+      "heat": 0.007,
       "status": "dormant",
       "sloppers": [
         "2026-11-05",
@@ -1217,7 +1285,7 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "daysActive": 1,
-      "heat": 0.007,
+      "heat": 0.005,
       "status": "dormant",
       "sloppers": [
         "2026-11-26"
@@ -1239,7 +1307,7 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "daysActive": 1,
-      "heat": 0.007,
+      "heat": 0.005,
       "status": "dormant",
       "sloppers": [
         "2026-11-26"
@@ -1261,7 +1329,7 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "daysActive": 1,
-      "heat": 0.007,
+      "heat": 0.005,
       "status": "dormant",
       "sloppers": [
         "2026-11-26"
@@ -1284,7 +1352,7 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-25",
       "daysActive": 2,
-      "heat": 0.005,
+      "heat": 0.003,
       "status": "dormant",
       "sloppers": [
         "2026-11-24",
@@ -1307,7 +1375,7 @@
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
       "daysActive": 1,
-      "heat": 0.005,
+      "heat": 0.003,
       "status": "dormant",
       "sloppers": [
         "2026-11-25"
@@ -1327,7 +1395,7 @@
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25",
       "daysActive": 1,
-      "heat": 0.005,
+      "heat": 0.003,
       "status": "dormant",
       "sloppers": [
         "2026-11-25"
@@ -1347,7 +1415,7 @@
       "firstSeen": "2026-10-20",
       "lastSeen": "2026-11-24",
       "daysActive": 6,
-      "heat": 0.003,
+      "heat": 0.002,
       "status": "dormant",
       "sloppers": [
         "2026-10-20",
@@ -1372,7 +1440,7 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
       "daysActive": 1,
-      "heat": 0.003,
+      "heat": 0.002,
       "status": "dormant",
       "sloppers": [
         "2026-11-24"
@@ -1459,7 +1527,7 @@
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-22",
       "daysActive": 2,
-      "heat": 0.002,
+      "heat": 0.001,
       "status": "dormant",
       "sloppers": [
         "2026-11-17",
@@ -1483,7 +1551,7 @@
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-22",
       "daysActive": 2,
-      "heat": 0.002,
+      "heat": 0.001,
       "status": "dormant",
       "sloppers": [
         "2026-11-11",
@@ -1505,7 +1573,7 @@
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-11-22",
       "daysActive": 1,
-      "heat": 0.002,
+      "heat": 0.001,
       "status": "dormant",
       "sloppers": [
         "2026-11-22"
