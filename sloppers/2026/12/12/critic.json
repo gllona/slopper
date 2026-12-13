@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"researcher\" (human) was moved -44 px, 0 px to stay inside the artboard",
+          "\"vault\" extends outside the safe area in the final frame (x 45…195, y 444…744)",
+          "\"eraser\" extends outside the safe area in the final frame (x 971…1031, y 581…615)",
+          "\"researcher\" extends outside the safe area in the final frame (x 893…1071, y 198…432)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Fails: the two robots read as identical, cheering figures with no legible link to the vault, screen, chalkboard, or researcher, and three elements spill outside the safe area with a floating, disconnected eraser and a stretched off-canvas arm on the researcher.",
+        "revisionNotes": [
+          "Pose bot-left reaching toward the screen (arms forward/up, leaning in) instead of a cheering 'arms up' pose; right now it reads as celebrating, not being distracted mid-heist.",
+          "Anchor the eraser onto the chalkboard surface (overlap its bottom edge) instead of floating detached to the right at scale 1 — it's currently isolated and spills outside the safe area (x 971-1031).",
+          "Redraw the vault as a clearly half-open door with a visible cracked lock on the full card; pull it inward so it stops clipping the left edge (x 45-195 extends past bounds).",
+          "Scale researcher to ~0.4 and move inward from the corner; the pointing arm currently stretches off-canvas (x 893-1071) and reads as a broken limb rather than a gesture.",
+          "Replace the 'board' raw shape with one that shows an erased step under a circled answer — the current card reads as a blank certificate with a red dot, not a math board being doctored.",
+          "Add a visible vertical divider between the two halves per the brief's split composition; the current horizontal ground wave doesn't separate the vault story from the chalkboard story."
+        ]
+      },
+      "average": 2.57,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 4,
+          "style": 4,
+          "polish": 4,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The cast and split layout are legible, but the key props — vault/lock, game screen, and chalkboard erasure/circled answer — are too abstract to actually convey either half of the joke without the caption, and the composition/palette closely echo a very recent slopper; this doesn't clear the bar for publishing today.",
+        "revisionNotes": [
+          "Rebuild the \"vault\" prop with an obvious cracked padlock and a visible door gap — the current rectangle-with-circle reads as a mirror or plain door, so the hacking half of the joke doesn't land.",
+          "Scale up and redesign the \"screen\" prop (push past the current ~0.72 attach scale) into a recognizable blocky game sprite — four flat color squares at this size read as an abstract swatch, not a video game.",
+          "Rebuild the \"board\" prop as a real chalkboard: add visible chalk-mark lines, an eraser smudge over one step, and a clearly circled answer — right now it reads as a plain dark card or slide with no writing, so the research-rigging half of the joke is unreadable.",
+          "Differentiate the two robots' poses by action: left robot reaching/leaning toward the screen, right robot's arm lowered holding an eraser to the board, instead of both mirrored in the same arms-up pose.",
+          "The thin-vertical-line split composition and navy/cream/pink duotone closely repeats a very recent slopper's layout and palette; try a single unified scene or shift the palette to stand apart.",
+          "Scale up the researcher (currently 0.4, tucked in the far corner) so they register as a clear human watcher rather than a near-invisible detail that could be mistaken for a third robot at a glance."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 1,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 1,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "Fails — the still drops the chalkboard, eraser, and circled answer entirely, strands the game screen as a disconnected framed picture, and merges the window into the researcher into a robot-like hybrid, so neither half of the two-part joke reads.",
+        "revisionNotes": [
+          "Render the 'board' (chalkboard) and 'eraser' components on the right side — they are missing entirely, so the 'tampering with research' half of the joke doesn't exist in the still.",
+          "The 'window' and 'researcher' components have merged: grid lines run through the human's head and torso, making them read as a boxy robot rather than a person watching through glass. Re-anchor window behind/above the researcher with clear separation.",
+          "Reattach the 'screen' (game) raw shape to bot-left at its specified offset (top, -25/65) — it currently floats as a disconnected framed picture near the top of the frame, so the 'distracted by a game' beat never lands.",
+          "Differentiate bot-left and bot-right: spec calls for contrasting moods/arms (happy reaching toward a game vs proud/sneaky lowering an eraser). In the still both robots share the same happy expression and symmetric reaching arms, reading as a high-five rather than two different behaviors.",
+          "Add the thin vertical divider line from the composition brief to split vault-side from chalkboard-side; without it the two unrelated-looking robots read as one scene.",
+          "Rebalance the layout: left half is crowded with vault+robots+floating screen while right half is nearly empty (just a figure and a cabinet) above a large flat ground band — redistribute so the circled-answer/chalkboard occupies the right third."
+        ]
+      },
+      "average": 2.43,
+      "passed": false
+    }
+  ]
+}

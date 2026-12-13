@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-12",
+  "fetchedAt": "2026-12-13T17:21:38.920Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "source": "gdelt",
+      "ok": false,
+      "count": 0,
+      "error": "all GDELT queries failed"
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:8cd1a5ce9415",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:803a504f7307",
+      "source": "feeds",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:c08fd95bdd04",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "snippet": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI…",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:f53b4417e45d",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "snippet": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:884ef5579822",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "snippet": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "publishedAt": "2026-12-12T10:30:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:1fdd10391b26",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:3c0dfe4adc74",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:90ea77f72bdc",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "snippet": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "score": 197,
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:491ca8157d3b",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:68ba022bdf55",
+      "source": "hackernews",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "snippet": "748 points and 211 comments on Hacker News (https://news.ycombinator.com/item?id=50863065).",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "score": 748,
+      "publisher": "danshapiro.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:50222d37d081",
+      "source": "hackernews",
+      "url": "https://no-slop-ui.dev/",
+      "title": "Show HN: No Slop UI",
+      "snippet": "191 points and 129 comments on Hacker News (https://news.ycombinator.com/item?id=50865101).",
+      "publishedAt": "2026-12-12T12:34:40.000Z",
+      "score": 191,
+      "publisher": "no-slop-ui.dev",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:3b4a005225e6",
+      "source": "hackernews",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "snippet": "114 points and 46 comments on Hacker News (https://news.ycombinator.com/item?id=50868134).",
+      "publishedAt": "2026-12-12T18:35:46.000Z",
+      "score": 114,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:2260d27773ae",
+      "source": "hackernews",
+      "url": "https://eraofai.org/",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "snippet": "99 points and 42 comments on Hacker News (https://news.ycombinator.com/item?id=50861666).",
+      "publishedAt": "2026-12-12T01:34:36.000Z",
+      "score": 99,
+      "publisher": "eraofai.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:8954d4e45862",
+      "source": "hackernews",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "snippet": "55 points and 21 comments on Hacker News (https://news.ycombinator.com/item?id=50869673).",
+      "publishedAt": "2026-12-12T21:12:56.000Z",
+      "score": 55,
+      "publisher": "100toolkit.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:17b311412db5",
+      "source": "hackernews",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "title": "Show HN: Hacker News Power Tools",
+      "snippet": "39 points and 22 comments on Hacker News (https://news.ycombinator.com/item?id=50867755).",
+      "publishedAt": "2026-12-12T17:58:30.000Z",
+      "score": 39,
+      "publisher": "veeragoni.github.io",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:efb32bc22f7d",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "snippet": "36 points and 23 comments on Hacker News (https://news.ycombinator.com/item?id=50864361).",
+      "publishedAt": "2026-12-12T10:19:00.000Z",
+      "score": 36,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:02c96f58f133",
+      "source": "hackernews",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "snippet": "30 points and 12 comments on Hacker News (https://news.ycombinator.com/item?id=50870210).",
+      "publishedAt": "2026-12-12T22:03:58.000Z",
+      "score": 30,
+      "publisher": "twitter.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0b758d97cc0f",
+      "source": "hackernews",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "snippet": "29 points and 46 comments on Hacker News (https://news.ycombinator.com/item?id=50863489).",
+      "publishedAt": "2026-12-12T07:46:04.000Z",
+      "score": 29,
+      "publisher": "blog.peng.ly",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f00fa2b80229",
+      "source": "hackernews",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "snippet": "27 points and 5 comments on Hacker News (https://news.ycombinator.com/item?id=50868301).",
+      "publishedAt": "2026-12-12T18:52:38.000Z",
+      "score": 27,
+      "publisher": "bleepingcomputer.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:53933a2bcedb",
+      "source": "hackernews",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "snippet": "21 points and 3 comments on Hacker News (https://news.ycombinator.com/item?id=50866957).",
+      "publishedAt": "2026-12-12T16:36:49.000Z",
+      "score": 21,
+      "publisher": "cribbinsb.github.io",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:479aad624a0c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Trending open model: Qwen/Qwen4-35B-A3B",
+      "snippet": "Task: image-text-to-text. 9161 likes, 290818 downloads.",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "score": 2233,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1a0b3b89eb0d",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "title": "Trending open model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "snippet": "Task: image-text-to-text. 2022 likes, 4099129 downloads.",
+      "publishedAt": "2026-12-05T18:27:15.000Z",
+      "score": 1169,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1ceec18528e4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "title": "Trending open model: unsloth/Qwen4-35B-A3B-GGUF",
+      "snippet": "Task: image-text-to-text. 3688 likes, 28462711 downloads.",
+      "publishedAt": "2026-12-03T04:11:31.000Z",
+      "score": 1075,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:f3cbf77cada1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 3394 likes, 10046735 downloads.",
+      "publishedAt": "2026-12-04T06:23:33.000Z",
+      "score": 1026.2,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:e8dd2d0261d0",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "title": "Trending open model: ideogram-ai/Ideogram-4.6-dev",
+      "snippet": "Task: image-to-image. 972 likes, 6432 downloads.",
+      "publishedAt": "2026-12-01T19:10:20.000Z",
+      "score": 745,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:6db4baca7435",
+      "source": "huggingface",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "title": "Trending open model: CohereLabs/cohere-transcribe-2.0",
+      "snippet": "Task: automatic-speech-recognition. 936 likes, 26424 downloads.",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "score": 637,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:c780fca3156b",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "title": "Trending open model: Nanbeige/Nanbeige4.3-3B",
+      "snippet": "Task: text-generation. 1252 likes, 10420 downloads.",
+      "publishedAt": "2026-12-08T01:40:01.000Z",
+      "score": 564,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:225b05dda418",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "title": "Trending open model: ACE-Music/ACE-Music-V1-Flash",
+      "snippet": "Task: text-to-audio. 530 likes, 3428 downloads.",
+      "publishedAt": "2026-12-11T04:24:00.000Z",
+      "score": 474,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}

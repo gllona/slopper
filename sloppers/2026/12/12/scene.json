@@ -1,0 +1,132 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "split",
+    "horizon": 0.78,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 960
+      },
+      "svg": "<rect x=\"2\" y=\"0\" width=\"6\" height=\"960\" rx=\"3\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "vault",
+      "component": "raw",
+      "at": {
+        "x": 0.125,
+        "y": 0.705
+      },
+      "scale": 1,
+      "props": {
+        "width": 90,
+        "height": 200
+      },
+      "svg": "<rect x=\"6\" y=\"8\" width=\"78\" height=\"184\" rx=\"12\" class=\"r-line\"/><path d=\"M16 20 L16 180 L76 165 L76 35 Z\" class=\"r-shade\"/><path d=\"M16 20 L48 28 L48 172 L16 180 Z\" class=\"r-body\"/><circle cx=\"32\" cy=\"100\" r=\"13\" class=\"r-accent\"/><path d=\"M23 93 L32 100 L25 110 L37 106\" class=\"r-line\"/>"
+    },
+    {
+      "id": "bot-left",
+      "component": "robot",
+      "at": {
+        "x": 0.32,
+        "y": 0.78
+      },
+      "scale": 0.72,
+      "rotate": -8,
+      "props": {
+        "mood": "worried",
+        "arms": "up",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "screen",
+      "component": "raw",
+      "attachTo": "bot-left",
+      "side": "top",
+      "offset": [
+        45,
+        10
+      ],
+      "scale": 1,
+      "props": {
+        "width": 100,
+        "height": 80
+      },
+      "svg": "<rect x=\"5\" y=\"5\" width=\"90\" height=\"70\" rx=\"14\" class=\"r-glow\"/><rect x=\"13\" y=\"13\" width=\"74\" height=\"54\" rx=\"8\" class=\"r-ink\"/><rect x=\"24\" y=\"22\" width=\"12\" height=\"12\" class=\"r-accent\"/><rect x=\"44\" y=\"40\" width=\"12\" height=\"12\" class=\"r-accent\"/><rect x=\"64\" y=\"22\" width=\"12\" height=\"12\" class=\"r-accent-2\"/><rect x=\"24\" y=\"48\" width=\"12\" height=\"12\" class=\"r-accent-2\"/>"
+    },
+    {
+      "id": "bot-right",
+      "component": "robot",
+      "at": {
+        "x": 0.66,
+        "y": 0.78
+      },
+      "scale": 0.68,
+      "props": {
+        "mood": "neutral",
+        "arms": "up",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "board",
+      "component": "raw",
+      "attachTo": "bot-right",
+      "side": "top",
+      "offset": [
+        0,
+        -20
+      ],
+      "scale": 1,
+      "props": {
+        "width": 280,
+        "height": 220
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"260\" height=\"200\" rx=\"16\" class=\"r-ink\"/><circle cx=\"215\" cy=\"45\" r=\"26\" class=\"r-accent\"/><rect x=\"35\" y=\"80\" width=\"120\" height=\"12\" rx=\"6\" class=\"r-paper\"/><rect x=\"35\" y=\"115\" width=\"110\" height=\"12\" rx=\"6\" class=\"r-paper\" opacity=\"0.3\"/><circle cx=\"150\" cy=\"132\" r=\"3\" class=\"r-paper\" opacity=\"0.5\"/><circle cx=\"163\" cy=\"127\" r=\"2.5\" class=\"r-paper\" opacity=\"0.5\"/><rect x=\"35\" y=\"150\" width=\"70\" height=\"12\" rx=\"6\" class=\"r-paper\"/><rect x=\"118\" y=\"116\" width=\"72\" height=\"30\" rx=\"8\" class=\"r-body\"/>"
+    },
+    {
+      "id": "window",
+      "component": "raw",
+      "at": {
+        "x": 0.855,
+        "y": 0.175
+      },
+      "scale": 1,
+      "props": {
+        "width": 120,
+        "height": 130
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"100\" height=\"110\" rx=\"10\" class=\"r-body-alt\"/><path d=\"M60 10 L60 120\" class=\"r-line\"/><path d=\"M10 65 L110 65\" class=\"r-line\"/>"
+    },
+    {
+      "id": "researcher",
+      "component": "human",
+      "at": {
+        "x": 0.855,
+        "y": 0.41
+      },
+      "scale": 0.4,
+      "props": {
+        "mood": "surprised",
+        "pose": "stand",
+        "holds": "book",
+        "color": "body"
+      }
+    }
+  ],
+  "alt": "A scene split by a vertical line. Left: a worried robot leans toward a glowing blocky game screen beside a half-open vault door with a cracked lock. Right: a robot erases a chalkboard step beneath a circled answer, an eraser resting on the smudge, while a small surprised researcher holding a book watches through a window above."
+}
