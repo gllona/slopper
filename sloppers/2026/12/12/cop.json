@@ -1,0 +1,36 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "trademarks",
+          "severity": "medium",
+          "evidence": "motto: \"The Tetris Defense\"",
+          "suggestion": "Replace the trademarked game name with a generic description, e.g. \"The Falling-Blocks Defense\" or \"The Block Game Defense\", matching the generic 'video game' and 'falling blocks' language already used in the phrase and alt text.",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "phrase: \"an AI-driven cyberattack hit systems in dozens of states\" vs sources reporting 17 states (life.ru) and 25 states (sankei.com)",
+          "suggestion": "Align the quantifier with the sourced figures, e.g. \"nearly two dozen states\" or cite a specific count, rather than the vaguer/higher 'dozens of states'.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase states the AI-driven cyberattack 'hit systems in dozens of states,' but the listed sources disagree on the count: sankei.com reports 25 states, while life.ru reports 17 states, and the English sources (wtvr.com, citynews.ca) have no snippet confirming any specific count.",
+          "suggestion": "Replace 'dozens of states' with a safer, source-backed phrasing such as 'systems in multiple states' or 'systems in at least 17 states' (citing the lowest confirmed figure), since 17 does not clearly round to 'dozens' and the two numeric sources conflict.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
