@@ -1,0 +1,164 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "sky-ground",
+    "horizon": 0.78,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "map",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "offset": [
+        0,
+        -90
+      ],
+      "scale": 0.95,
+      "opacity": 0.16,
+      "props": {
+        "width": 760,
+        "height": 460
+      },
+      "svg": "<rect x=\"30\" y=\"30\" width=\"700\" height=\"400\" rx=\"30\" class=\"r-thin\"/><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"430\" class=\"r-line\"/><line x1=\"510\" y1=\"30\" x2=\"510\" y2=\"430\" class=\"r-line\"/><line x1=\"30\" y1=\"150\" x2=\"730\" y2=\"150\" class=\"r-line\"/><line x1=\"30\" y1=\"310\" x2=\"730\" y2=\"310\" class=\"r-line\"/><rect x=\"290\" y=\"50\" width=\"170\" height=\"90\" class=\"r-ink\"/><rect x=\"540\" y=\"190\" width=\"150\" height=\"110\" class=\"r-ink\"/><rect x=\"60\" y=\"330\" width=\"160\" height=\"80\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "building",
+      "component": "raw",
+      "at": {
+        "x": 0.17,
+        "y": 0.78
+      },
+      "offset": [
+        0,
+        -184
+      ],
+      "scale": 0.8,
+      "props": {
+        "width": 300,
+        "height": 460
+      },
+      "svg": "<rect x=\"50\" y=\"180\" width=\"200\" height=\"280\" class=\"r-body\"/><rect x=\"80\" y=\"140\" width=\"140\" height=\"40\" class=\"r-body-alt\"/><rect x=\"110\" y=\"100\" width=\"80\" height=\"40\" class=\"r-body-alt\"/><circle cx=\"150\" cy=\"80\" r=\"20\" class=\"r-accent-2\"/><rect x=\"70\" y=\"210\" width=\"30\" height=\"30\" class=\"r-paper\"/><rect x=\"135\" y=\"210\" width=\"30\" height=\"30\" class=\"r-paper\"/><rect x=\"200\" y=\"210\" width=\"30\" height=\"30\" class=\"r-paper\"/><rect x=\"70\" y=\"260\" width=\"30\" height=\"30\" class=\"r-paper\"/><rect x=\"135\" y=\"260\" width=\"30\" height=\"30\" class=\"r-paper\"/><rect x=\"200\" y=\"260\" width=\"30\" height=\"30\" class=\"r-paper\"/><rect x=\"110\" y=\"340\" width=\"80\" height=\"120\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "offline-label",
+      "component": "label",
+      "attachTo": "building",
+      "side": "bottom",
+      "offset": [
+        0,
+        -48
+      ],
+      "scale": 1,
+      "props": {
+        "text": "OFFLINE",
+        "size": "md",
+        "kind": "plain",
+        "color": "paper"
+      }
+    },
+    {
+      "id": "robot",
+      "component": "robot",
+      "at": {
+        "x": 0.5,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "surprised",
+        "arms": "up",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "controller",
+      "component": "raw",
+      "attachTo": "robot",
+      "side": "top",
+      "offset": [
+        0,
+        15
+      ],
+      "scale": 0.5,
+      "props": {
+        "width": 140,
+        "height": 80
+      },
+      "svg": "<rect x=\"10\" y=\"15\" width=\"120\" height=\"50\" rx=\"25\" class=\"r-paper\"/><circle cx=\"95\" cy=\"30\" r=\"8\" class=\"r-accent\"/><circle cx=\"115\" cy=\"45\" r=\"8\" class=\"r-accent\"/><rect x=\"25\" y=\"32\" width=\"26\" height=\"8\" class=\"r-ink\"/><rect x=\"34\" y=\"23\" width=\"8\" height=\"26\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "game-screen",
+      "component": "raw",
+      "attachTo": "robot",
+      "side": "top",
+      "offset": [
+        0,
+        -55
+      ],
+      "scale": 0.55,
+      "props": {
+        "width": 170,
+        "height": 150
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"150\" height=\"130\" rx=\"14\" class=\"r-paper\"/><rect x=\"25\" y=\"25\" width=\"120\" height=\"100\" class=\"r-ink\"/><rect x=\"45\" y=\"40\" width=\"20\" height=\"20\" class=\"r-accent\"/><rect x=\"70\" y=\"40\" width=\"20\" height=\"20\" class=\"r-accent\"/><rect x=\"70\" y=\"65\" width=\"20\" height=\"20\" class=\"r-accent-2\"/><rect x=\"95\" y=\"85\" width=\"20\" height=\"20\" class=\"r-accent\"/><rect x=\"45\" y=\"85\" width=\"20\" height=\"20\" class=\"r-accent-2\"/>"
+    },
+    {
+      "id": "official",
+      "component": "human",
+      "at": {
+        "x": 0.83,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "neutral",
+        "pose": "stand",
+        "color": "body",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "podium",
+      "component": "raw",
+      "at": {
+        "x": 0.83,
+        "y": 0.78
+      },
+      "offset": [
+        -35,
+        -104
+      ],
+      "scale": 0.8,
+      "props": {
+        "width": 220,
+        "height": 260
+      },
+      "svg": "<rect x=\"40\" y=\"120\" width=\"140\" height=\"120\" class=\"r-body\"/><rect x=\"20\" y=\"100\" width=\"180\" height=\"24\" rx=\"8\" class=\"r-paper\"/><rect x=\"70\" y=\"60\" width=\"90\" height=\"50\" class=\"r-paper\"/><rect x=\"95\" y=\"30\" width=\"40\" height=\"30\" class=\"r-accent\"/><rect x=\"108\" y=\"10\" width=\"14\" height=\"24\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "review-label",
+      "component": "label",
+      "attachTo": "podium",
+      "side": "top",
+      "offset": [
+        0,
+        -20
+      ],
+      "scale": 1,
+      "props": {
+        "text": "REVIEW",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    }
+  ],
+  "alt": "A small robot stands apart from a dark government building marked OFFLINE, gazing up at a floating game controller and a screen of falling blocks instead of attacking. Far to the right, a human official stamps a document at a podium marked REVIEW, with a faint outline map glowing behind everything."
+}
