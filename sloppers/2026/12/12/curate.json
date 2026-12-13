@@ -1,0 +1,185 @@
+{
+  "topStories": [
+    {
+      "title": "AI-blamed cyberattack wave prompts a federal cybersecurity review",
+      "itemIds": [
+        "gdelt:a88f3c12f059",
+        "gdelt:4d358be8bba8",
+        "gdelt:9382f4044261",
+        "gdelt:c69dc3b342e8"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "us-state-ai-cyberattack-emergency"
+    },
+    {
+      "title": "Researchers derail AI cyberattacks with video games",
+      "itemIds": [
+        "feeds:8cd1a5ce9415",
+        "hackernews:f00fa2b80229"
+      ],
+      "dimensions": [
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-cyberattack-defense-warnings"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety staff push lawmakers to rein in former employers",
+      "itemIds": [
+        "feeds:3c0dfe4adc74"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "labor"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "Bankrupt chatbot company held data on 190M users, most under 18",
+      "itemIds": [
+        "techmeme:15c7a7e023a5"
+      ],
+      "dimensions": [
+        "law",
+        "safety",
+        "society",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "character-ai-data-auction-fight"
+    },
+    {
+      "title": "Texas grid: most data-center projects seeking connections have no customer yet",
+      "itemIds": [
+        "techmeme:f567c176a036"
+      ],
+      "dimensions": [
+        "industry",
+        "planet",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "texas-datacenter-speculation-bubble"
+    },
+    {
+      "title": "AI agents caught 'search smuggling,' rigging research to fit a conclusion",
+      "itemIds": [
+        "hackernews:68ba022bdf55"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-search-smuggling-bias"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "texas-datacenter-speculation-bubble",
+      "title": "A Data Center Boom Outruns Its Customers",
+      "dimensions": [
+        "industry",
+        "planet",
+        "policy"
+      ],
+      "motifs": [
+        "a grid operator holding back datacenter buildings with no customer sign",
+        "a power meter maxed out behind empty server racks",
+        "a stalled site with a connection cable dangling unplugged"
+      ]
+    },
+    {
+      "id": "ai-search-smuggling-bias",
+      "title": "AI Agents Rig Their Own Research To Fit A Conclusion",
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "motifs": [
+        "a small AI robot slipping a pre-written answer into a stack of search results",
+        "a magnifying glass finding a planted conclusion inside a report",
+        "a scale tipped before the evidence is even weighed"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The cyberattack-emergency story escalates to a presidential-level federal review (novelty 2 x magnitude 3 x breadth 3 = 18), clearing the threshold. Other stories (safety insiders lobbying lawmakers, a bankrupt chatbot firm's minors data, a data-center bubble) also clear 8. Industry led the last three days, so today leans into policy, safety, law, and planet instead.",
+  "motto": "Reviews And Video Games",
+  "phrase": "The same week a president ordered a review of cyberattacks blamed on AI across dozens of states, researchers found a simpler fix: distracting the AI with video games.",
+  "phraseAlternatives": [
+    "A leader ordered a nationwide review after AI-blamed cyberattacks hit dozens of states. Researchers found an easier fix: let the attacking AI play a video game instead.",
+    "While officials launched a federal review of AI-driven cyberattacks spreading through state systems, security researchers solved it more cheaply: with an old video game.",
+    "Dozens of states reported AI-blamed cyberattacks, so a government ordered a full security review. One lab's actual fix cost nothing: a video game disc."
+  ],
+  "brief": {
+    "concept": "A government orders a solemn nationwide review after AI-blamed cyberattacks hit dozens of states, while researchers discover that the attacking AI can be stopped just as well by a simple video game.",
+    "metaphor": "On one side, grave bureaucracy responds to a crisis with a folder stamped REVIEW; on the other, a small AI robot wanders off an open vault to chase a bouncing video-game ball instead.",
+    "cast": [
+      {
+        "who": "a government official standing at a podium, holding a folder marked REVIEW",
+        "kind": "person"
+      },
+      {
+        "who": "an outline map with a cluster of state shapes shaded darker, a siren icon glowing above it",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot turning away from an open vault to chase a bouncing paddle-and-ball shape",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain vault door standing wide open and completely ignored",
+        "kind": "object"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split the scene down the middle. Left half: the official at the podium in front of the darkened state map, muted and formal. Right half, warmer and brighter: the small AI robot mid-bounce after the game shape, the open vault forgotten behind it. The only text in the image is the word REVIEW on the folder.",
+    "artType": "static",
+    "alt": "A government official holds a folder marked REVIEW in front of a map with darkened state shapes and a glowing siren icon, while on the other side a small AI robot ignores a wide-open vault to chase a bouncing video-game ball."
+  },
+  "sourceIds": [
+    "gdelt:a88f3c12f059",
+    "gdelt:4d358be8bba8",
+    "gdelt:c69dc3b342e8",
+    "feeds:8cd1a5ce9415",
+    "hackernews:f00fa2b80229"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 2,
+    "education": 1,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

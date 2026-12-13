@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-12",
+  "fetchedAt": "2026-12-13T02:39:20.989Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "source": "gdelt",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:8cd1a5ce9415",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:803a504f7307",
+      "source": "feeds",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:c08fd95bdd04",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "snippet": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI…",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:f53b4417e45d",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "snippet": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:884ef5579822",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "snippet": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "publishedAt": "2026-12-12T10:30:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:1fdd10391b26",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:3c0dfe4adc74",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:90ea77f72bdc",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "snippet": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "score": 140,
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:491ca8157d3b",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:4add689bbe17",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p18",
+      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more (Bloomberg)",
+      "snippet": "Bloomberg : A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more — Facing old age alone, people are dressing, cuddling and caring for robots — offering a glimpse of how humans might…",
+      "publishedAt": "2026-12-12T20:26:06.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:15c7a7e023a5",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p17",
+      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
+      "snippet": "Dietrich Knauth / Reuters : Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog — Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18, but uncertainty…",
+      "publishedAt": "2026-12-12T19:00:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:18cf5568ab32",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p16",
+      "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
+      "snippet": "Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst — Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform …",
+      "publishedAt": "2026-12-12T17:56:08.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:3e49d6a69f85",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p15",
+      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+      "snippet": "Eli Tan / New York Times : Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work — As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other…",
+      "publishedAt": "2026-12-12T17:05:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:d57c18b5b2f0",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p12",
+      "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
+      "snippet": "Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments — Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.",
+      "publishedAt": "2026-12-12T14:55:47.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:d04432755028",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p11",
+      "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
+      "snippet": "Nature : Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more — - Nisha Gaind — Search author on: — PubMed Google Scholar — Davide Castelvecchi — Search author on: — PubMed Google Scholar",
+      "publishedAt": "2026-12-12T12:50:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:f567c176a036",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p10",
+      "title": "Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand (Naureen S Malik/Bloomberg)",
+      "snippet": "Naureen S Malik / Bloomberg : Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand — Two-thirds of the data center projects seeking to hook up to Texas' power supplies don't yet have a customer …",
+      "publishedAt": "2026-12-12T07:50:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:7da5540e63dd",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261212/p8",
+      "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+      "snippet": "Meir Orbach / CTech : Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock — Gen Labs had raised $34 million from investors including a16z crypto before being acquired. Its three founders will…",
+      "publishedAt": "2026-12-12T07:15:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:68ba022bdf55",
+      "source": "hackernews",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "snippet": "706 points and 200 comments on Hacker News (https://news.ycombinator.com/item?id=50863065).",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "score": 706,
+      "publisher": "danshapiro.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:50222d37d081",
+      "source": "hackernews",
+      "url": "https://no-slop-ui.dev/",
+      "title": "Show HN: No Slop UI",
+      "snippet": "117 points and 92 comments on Hacker News (https://news.ycombinator.com/item?id=50865101).",
+      "publishedAt": "2026-12-12T12:34:40.000Z",
+      "score": 117,
+      "publisher": "no-slop-ui.dev",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:2260d27773ae",
+      "source": "hackernews",
+      "url": "https://eraofai.org/",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "snippet": "96 points and 40 comments on Hacker News (https://news.ycombinator.com/item?id=50861666).",
+      "publishedAt": "2026-12-12T01:34:36.000Z",
+      "score": 96,
+      "publisher": "eraofai.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:3b4a005225e6",
+      "source": "hackernews",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "snippet": "72 points and 21 comments on Hacker News (https://news.ycombinator.com/item?id=50868134).",
+      "publishedAt": "2026-12-12T18:35:46.000Z",
+      "score": 72,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:8954d4e45862",
+      "source": "hackernews",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "snippet": "46 points and 18 comments on Hacker News (https://news.ycombinator.com/item?id=50869673).",
+      "publishedAt": "2026-12-12T21:12:56.000Z",
+      "score": 46,
+      "publisher": "100toolkit.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:efb32bc22f7d",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "snippet": "35 points and 23 comments on Hacker News (https://news.ycombinator.com/item?id=50864361).",
+      "publishedAt": "2026-12-12T10:19:00.000Z",
+      "score": 35,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:17b311412db5",
+      "source": "hackernews",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "title": "Show HN: Hacker News Power Tools",
+      "snippet": "34 points and 20 comments on Hacker News (https://news.ycombinator.com/item?id=50867755).",
+      "publishedAt": "2026-12-12T17:58:30.000Z",
+      "score": 34,
+      "publisher": "veeragoni.github.io",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0b758d97cc0f",
+      "source": "hackernews",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "snippet": "29 points and 46 comments on Hacker News (https://news.ycombinator.com/item?id=50863489).",
+      "publishedAt": "2026-12-12T07:46:04.000Z",
+      "score": 29,
+      "publisher": "blog.peng.ly",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:02c96f58f133",
+      "source": "hackernews",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "snippet": "27 points and 7 comments on Hacker News (https://news.ycombinator.com/item?id=50870210).",
+      "publishedAt": "2026-12-12T22:03:58.000Z",
+      "score": 27,
+      "publisher": "twitter.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f00fa2b80229",
+      "source": "hackernews",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "snippet": "21 points and 2 comments on Hacker News (https://news.ycombinator.com/item?id=50868301).",
+      "publishedAt": "2026-12-12T18:52:38.000Z",
+      "score": 21,
+      "publisher": "bleepingcomputer.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:d8a0605a592c",
+      "source": "gdelt",
+      "url": "http://spanish.xinhuanet.com/20261212/a399f04f726c41e8b454f7b68accc557/c.html",
+      "title": "Se inaugura la Conferencia Global de IA de Hong Kong de la WAIC",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "spanish.xinhuanet.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:f47210980253",
+      "source": "gdelt",
+      "url": "https://tn.com.ar/tecno/novedades/2026/12/11/crearon-una-tipografia-para-enganar-a-la-inteligencia-artificial-y-proteger-los-textos-publicados-en-internet/",
+      "title": "Crearon una tipografía para engañar a la inteligencia artificial y proteger los textos publicados en Internet",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "tn.com.ar",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:165df0b6d5a6",
+      "source": "gdelt",
+      "url": "https://www.estadao.com.br/economia/cade-instaura-processo-contra-a-meta-por-restricoes-a-oferta-de-ia-no-whatsapp/",
+      "title": "Cade instaura processo contra a Meta por restries à oferta de IA no WhatsApp",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "estadao.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:16e3c092e16d",
+      "source": "gdelt",
+      "url": "https://www.diariovasco.com/startinnova/integrar-inteligencia-artificial-ensenanza-entregarle-llaves-aulas-20261212075013-nt.html",
+      "title": "Integrar la inteligencia artificial en la enseñanza sin entregarle las llaves de las aulas",
+      "snippet": "",
+      "publishedAt": "2026-12-12T08:30:00.000Z",
+      "publisher": "diariovasco.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:1fee8f0f2bb7",
+      "source": "gdelt",
+      "url": "https://larepublica.pe/buena-oferta/2026/12/11/cuales-son-los-regalos-que-mas-compran-los-peruanos-en-navidad-esto-dice-la-ia-397628",
+      "title": "¿ Cuáles son los regalos que más compran los peruanos en Navidad ? Esto dice la IA",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "larepublica.pe",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:c521dee392a9",
+      "source": "gdelt",
+      "url": "https://life.ru/p/pervoe-v-istorii-obyavlenie-chp-iz-za-kiberatak-v-ssha-na-borbu-brosili",
+      "title": "В США впервые объявили ЧП из - за кибератак с помощью ИИ на 17 штатов",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "life.ru",
+      "lang": "ru"
+    },
+    {
+      "id": "gdelt:83b57faf37b7",
+      "source": "gdelt",
+      "url": "https://uainfo.org/blognews/1797053986-tramp-pid-chas-rozmovi-iz-zelenskim-pidvishchuvav-golos--.html",
+      "title": "Трамп під час розмови із Зеленським підвищував голос ,",
+      "snippet": "",
+      "publishedAt": "2026-12-12T08:30:00.000Z",
+      "publisher": "uainfo.org",
+      "lang": "uk"
+    },
+    {
+      "id": "gdelt:b65a3acd030e",
+      "source": "gdelt",
+      "url": "https://www.news4jax.com/news/local/2026/12/11/jacksonville-cfo-anna-brosche-to-step-down-jan-31/",
+      "title": "Jacksonville CFO Anna Brosche to step down Jan . 31",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "news4jax.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:c69dc3b342e8",
+      "source": "gdelt",
+      "url": "https://www.sankei.com/article/20261212-3KCRPWIJQVJ75IYGHKMRIJWXIQ/",
+      "title": "サイバー攻撃で非常事態 米東部メリーランド州宣言 、 25州で確認",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "sankei.com",
+      "lang": "ja"
+    },
+    {
+      "id": "gdelt:9382f4044261",
+      "source": "gdelt",
+      "url": "https://www.news4jax.com/news/politics/2026/12/11/cisa-failed-to-fully-test-cybersecurity-tools-inspector-general-says/",
+      "title": "CISA failed to fully test cybersecurity tools , Inspector General says",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "news4jax.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:a88f3c12f059",
+      "source": "gdelt",
+      "url": "https://www.wtvr.com/science-and-tech/data-privacy-and-cybersecurity/trump-orders-federal-review-of-cybersecurity-posture-as-ai-attacks-test-systems-nationwide",
+      "title": "Trump orders federal review of cybersecurity posture in face of new AI attacks",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "wtvr.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:54278c5175d6",
+      "source": "gdelt",
+      "url": "https://biz.heraldcorp.com/article/10967401",
+      "title": "앤트로픽 공동창업자 , 트럼프 행정부 아동 자산 형성 사업 동참 … 3조 규모 주식 기부",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "biz.heraldcorp.com",
+      "lang": "ko"
+    },
+    {
+      "id": "gdelt:71f7d10c304c",
+      "source": "gdelt",
+      "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/?source=iedfolrf0000001",
+      "title": "Why Howmet Aerospace Soared Almost 6 % Skyward on Friday",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "fool.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:5e7fe9ba7eac",
+      "source": "gdelt",
+      "url": "https://www.fool.com/investing/2026/12/11/why-fortinet-stock-bumped-higher-today/?source=iedfolrf0000001",
+      "title": "Why Fortinet Stock Bumped Higher Today | The Motley Fool",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "fool.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:de3a4f12d5d3",
+      "source": "gdelt",
+      "url": "https://navbharattimes.indiatimes.com/world/nepal/us-envoy-megan-bouldin-meet-balen-shah-minister-nepal-laws-favour-china-companies/articleshow/136674911.cms",
+      "title": "नेपाल के कानून चीन के पक्ष में झुके , अमेरिकी दूत की बालेन शाह के मंत्री से मुलाकात , बताई चिंता",
+      "snippet": "",
+      "publishedAt": "2026-12-12T08:30:00.000Z",
+      "publisher": "navbharattimes.indiatimes.com",
+      "lang": "hi"
+    },
+    {
+      "id": "gdelt:da46c323b98e",
+      "source": "gdelt",
+      "url": "https://www.wboc.com/news/national/ex-student-charged-with-posting-fake-photo-of-gunman-during-swatting-call-at-quinnipiac-university/article_93f6d7b3-bb5f-5ff8-a697-a0b405e0bf99.html",
+      "title": "Ex - student charged with posting fake photo of gunman during swatting call at Quinnipiac University",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "wboc.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:1d70b4512f88",
+      "source": "gdelt",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+      "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ?",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "fool.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:d5b2bfa67223",
+      "source": "gdelt",
+      "url": "https://www.lr-online.de/nachrichten/politik/waffenruhen-ueber-die-feiertage-nach-gespraech-mit-trump-selenskyj-unterstuetzt-drei-waffenruhen-79848765.html",
+      "title": "Krieg in der Ukraine : Auch Selenskyj unterstützt Waffenruhen über die Feiertage",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "lr-online.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:a0b801bc51af",
+      "source": "gdelt",
+      "url": "https://wnyc.org/npr/nx-s1-6076340",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "wnyc.org",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:6e2fc21750de",
+      "source": "gdelt",
+      "url": "https://www.schwarzwaelder-bote.de/lokales/balingen/verkaufsstandort-im-gewerbegebiet-schliesst-rogg-amp-roll-zieht-in-die-widerholdstrasse-79845441.html",
+      "title": "Möbel - Abholmarkt schließt : Rogg & Roll verlässt Standort im Balinger Gewerbegebiet Gehrn",
+      "snippet": "",
+      "publishedAt": "2026-12-12T08:30:00.000Z",
+      "publisher": "schwarzwaelder-bote.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:e5cb49fedf42",
+      "source": "gdelt",
+      "url": "https://www.heraldnet.com/2026/12/11/nehring-why-i-am-proposing-a-ban-on-hyperscale-data-centers/",
+      "title": "Nehring : Why I am proposing a ban on hyperscale data centers",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "heraldnet.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:325b03e75989",
+      "source": "gdelt",
+      "url": "http://www.bgnes.com/technology/openai-unveils-new-ai-model-amid-growing-safety-concerns",
+      "title": "OpenAI Unveils New AI Model Amid Growing Safety Concerns",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "bgnes.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:0f34e658ad65",
+      "source": "gdelt",
+      "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c1ce1fc6c83d40a8b4580.html",
+      "title": "La radical idea de Ucrania para armar a su ejército : dejar que los soldados compren sus propias armas",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "elmundo.es",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:488e28e1b9f9",
+      "source": "gdelt",
+      "url": "https://www.eltiempo.com/economia/sector-financiero/la-pelea-de-las-aseguradoras-por-llegar-a-mas-colombianos-con-tecnologia-y-mayores-coberturas-3608806",
+      "title": "La pelea de las aseguradoras por llegar a más colombianos con tecnología y mayores coberturas",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "eltiempo.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:e2a2cf70d56d",
+      "source": "gdelt",
+      "url": "http://russian.news.cn/20261212/13edba14678040a0aa0da69a1164dc0c/c.html",
+      "title": "Развитие в центре повестки -- видение Си Цзиньпина в отношении глобального экономического управления _ Russian . news . cn",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "russian.news.cn",
+      "lang": "ru"
+    },
+    {
+      "id": "gdelt:b381c2d73a42",
+      "source": "gdelt",
+      "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/reconoce-diaz-canel-tiempos-tan-duros-para-cuba-en-festival-de-cine/",
+      "title": "Reconoce Díaz - Canel tiempos tan duros para Cuba , en festival de cine",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "dca.gob.gt",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:4d358be8bba8",
+      "source": "gdelt",
+      "url": "https://toronto.citynews.ca/2026/12/11/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "title": "Trump orders federal cybersecurity review as AI - fueled attacks hit states",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "toronto.citynews.ca",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:554c23cbbcde",
+      "source": "gdelt",
+      "url": "https://www.zazoom.it/2026-12-12/cosa-cambia-ora-con-eisenkot/20046636/",
+      "title": "Cosa cambia ora con Eisenkot ?",
+      "snippet": "",
+      "publishedAt": "2026-12-12T08:30:00.000Z",
+      "publisher": "zazoom.it",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:8f477002f47a",
+      "source": "gdelt",
+      "url": "https://www.hometownregister.com/news/national/newsom-calls-for-guardrails-says-ai-is-moving-fast/article_eb4f52d5-6eee-573e-80fa-3acb6ff9aeeb.html",
+      "title": "Newsom calls for guardrails , says AI is moving fast | National",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "hometownregister.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:4ac99bb1fcc7",
+      "source": "gdelt",
+      "url": "https://www.dailygazette.com/hv360/news/matlta-cameras-route-67-flock/article_db3aaf14-202f-4d4b-85f8-87f655b68405.html",
+      "title": "Malta traffic cameras belong to NDS , not Flock | News",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "dailygazette.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:8c053d4e8da9",
+      "source": "gdelt",
+      "url": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/",
+      "title": "Could California Pull the Plug on AI ? Gavin Newsom Signs New Executive Order",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "ivn.us",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:ad9b83d3f427",
+      "source": "gdelt",
+      "url": "https://www.estense.com/2026/1222596/truffe-online-minaccia-sempre-piu-alta-con-lintelligenza-artificiale/",
+      "title": "Truffe online . Minaccia sempre più alta con lintelligenza artificiale",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "estense.com",
+      "lang": "it"
+    },
+    {
+      "id": "gdelt:6cebf998844f",
+      "source": "gdelt",
+      "url": "https://online-news.it/manovra-2027-accordo-sul-superbollo-esenzione-per-81mila-auto-ma-il-condono-divide-ancora-la-maggioranza/",
+      "title": "Manovra 2027 , accordo sul superbollo : esenzione per 81mila auto , ma il condono divide ancora la maggioranza",
+      "snippet": "",
+      "publishedAt": "2026-12-12T01:30:00.000Z",
+      "publisher": "online-news.it",
+      "lang": "it"
+    },
+    {
+      "id": "huggingface:479aad624a0c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Trending open model: Qwen/Qwen4-35B-A3B",
+      "snippet": "Task: image-text-to-text. 8918 likes, 269386 downloads.",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "score": 2401,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1a0b3b89eb0d",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "title": "Trending open model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "snippet": "Task: image-text-to-text. 1946 likes, 3618347 downloads.",
+      "publishedAt": "2026-12-05T18:27:15.000Z",
+      "score": 1367,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1ceec18528e4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "title": "Trending open model: unsloth/Qwen4-35B-A3B-GGUF",
+      "snippet": "Task: image-text-to-text. 3602 likes, 26277564 downloads.",
+      "publishedAt": "2026-12-03T04:11:31.000Z",
+      "score": 1167,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:f3cbf77cada1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 3263 likes, 8804525 downloads.",
+      "publishedAt": "2026-12-04T06:23:33.000Z",
+      "score": 1094.1,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:e8dd2d0261d0",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "title": "Trending open model: ideogram-ai/Ideogram-4.6-dev",
+      "snippet": "Task: image-to-image. 913 likes, 5285 downloads.",
+      "publishedAt": "2026-12-01T19:10:20.000Z",
+      "score": 702,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:6db4baca7435",
+      "source": "huggingface",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "title": "Trending open model: CohereLabs/cohere-transcribe-2.0",
+      "snippet": "Task: automatic-speech-recognition. 908 likes, 23495 downloads.",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "score": 613,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:c780fca3156b",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "title": "Trending open model: Nanbeige/Nanbeige4.3-3B",
+      "snippet": "Task: text-generation. 1197 likes, 8899 downloads.",
+      "publishedAt": "2026-12-08T01:40:01.000Z",
+      "score": 527,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}

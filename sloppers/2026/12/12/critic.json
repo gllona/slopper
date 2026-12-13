@@ -1,0 +1,98 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The cast and style are fine, but the actual joke — a robot ignoring a wide-open vault to chase a video game — isn't visible: the vault reads as closed, the game prop is swallowed by an arm/folder overlap, and the promised muted-vs-warm split never happens, so the punchline doesn't land. Fails; needs a composition and prop rework before publishing.",
+        "revisionNotes": [
+          "The paddle-and-ball prop (robot's game distraction) isn't legible — it's lost in the overlap with the folder. Detach it, place it to the robot's left at scale 1.2, clear of other elements.",
+          "Official and robot are crowded together center-stage, and the robot's arm clips the REVIEW folder text. Move official to left-third and robot to right-third with real gap between them.",
+          "The vault reads as a closed icon, not an open, ignored door. Draw it with a visible open-door arc/gap, scale 1.1, so 'wide open and forgotten' is unmistakable.",
+          "The siren is a tiny, low-contrast dot next to the map and barely registers. Scale it to 1.4 and use a brighter glow/accent color so the crisis cue reads at a glance.",
+          "The brief calls for a muted left half vs warm/bright right half; the current background is just one flat sky/ground split with no mood contrast. Shift the right-side background toward a warmer accent color.",
+          "Give the robot a clear mid-bounce chase pose (torso turned, one arm reaching toward the ball) instead of a static front-facing arms-out stance, so the 'turning away from the vault to play' beat is readable."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"vault\" extends outside the safe area in the final frame (x 717…1029, y 94…347)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The core gag doesn't read: the video-game ball is missing entirely, the vault is an unrecognizable shape clipped outside the safe area, the REVIEW label is obscured, and the composition ignores the specified left/right split in favor of a cluttered, overlapping duo — this needs a rebuild, not polish.",
+        "revisionNotes": [
+          "Add the missing paddle-and-ball prop near the robot (right-third, scale 1.2) — without it the whole 'distracted by video game' punchline is gone.",
+          "Rebuild the background as a true left/right vertical split (official+map muted on the left, robot+vault warm on the right) instead of the current top/bottom ground split; the brief calls for a side-by-side split, not a horizon.",
+          "Separate the official and the robot: the robot's arm currently overlaps and grabs the official's torso, contradicting 'robot turns away toward the ball' and reading as the two touching.",
+          "Fix the REVIEW label: it's clipped under the robot's arm and illegible — recenter it on the folder, bump to 'lg', and keep a clear margin around it.",
+          "Redraw the vault as a recognizable open door (per the scene's svg) anchored at top-right within the safe area; lint flags it exceeding x1029 — scale to ~0.9 and nudge left/down.",
+          "Space out the three top icons (map, siren, vault) so they read as distinct props with breathing room instead of a cluttered row touching the frame edges."
+        ]
+      },
+      "average": 2.43,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 1,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 1,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "Fails outright: the robot's chase-the-ball punchline has no ball at all, the REVIEW folder is misattached onto the robot instead of the official, and the top icons overlap into an unreadable cluster — the joke cannot be read from the still.",
+        "revisionNotes": [
+          "Reattach the folder to the official's hand (right side, held at chest height) — right now it has drifted onto the robot's torso and the REVIEW label is clipped and overlapping the robot's body, making it unreadable.",
+          "The bouncing paddle-and-ball — the entire punchline of the robot abandoning the vault — is missing from the frame. Add it back near the robot at right-third, scale ~1.3, with the robot's arm reaching toward it so the chase reads instantly.",
+          "Separate the siren and vault: pull the vault further right and down (offset further from siren), and move the siren glow left over the map only; currently their shapes overlap into one unreadable blob at top-right.",
+          "Rebuild the background as a true vertical left/right split (muted color behind the official, warmer color behind the robot) per the brief — the current horizontal sky/ground split erases the left-vs-right contrast the joke depends on.",
+          "Give the robot a clear 'reaching/distracted' pose toward the (currently absent) ball instead of blank arms-out at rest, so its mood matches 'surprised' and the open vault behind it reads as ignored.",
+          "Scale up or add a contrast fill to the darkened-state cluster on the map so it reads as a map with flagged states rather than four loose squares."
+        ]
+      },
+      "average": 2.29,
+      "passed": false
+    }
+  ]
+}

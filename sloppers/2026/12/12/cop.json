@@ -1,0 +1,17 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "phrase: \"across dozens of states\"",
+          "suggestion": "Sources (Sankei) specify 25 states confirmed; consider replacing \"dozens of states\" with \"25 states\" or \"more than two dozen states\" for precision.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

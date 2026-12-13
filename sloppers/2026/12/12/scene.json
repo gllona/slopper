@@ -1,0 +1,115 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "split",
+    "color": "accent2",
+    "color2": "bg"
+  },
+  "elements": [
+    {
+      "id": "map",
+      "component": "raw",
+      "at": "top-left",
+      "scale": 0.9,
+      "props": {
+        "width": 300,
+        "height": 200
+      },
+      "svg": "<rect class=\"r-line\" x=\"10\" y=\"10\" width=\"280\" height=\"180\" rx=\"20\"/><rect class=\"r-ink\" x=\"170\" y=\"40\" width=\"40\" height=\"40\" rx=\"6\"/><rect class=\"r-ink\" x=\"205\" y=\"80\" width=\"38\" height=\"36\" rx=\"6\"/><rect class=\"r-ink\" x=\"165\" y=\"90\" width=\"34\" height=\"34\" rx=\"6\"/><rect class=\"r-ink\" x=\"195\" y=\"130\" width=\"36\" height=\"34\" rx=\"6\"/>"
+    },
+    {
+      "id": "siren",
+      "component": "raw",
+      "attachTo": "map",
+      "side": "right",
+      "scale": 1,
+      "props": {
+        "width": 90,
+        "height": 90
+      },
+      "svg": "<circle class=\"r-glow\" cx=\"45\" cy=\"45\" r=\"32\"/><circle class=\"r-accent\" cx=\"45\" cy=\"45\" r=\"14\"/>"
+    },
+    {
+      "id": "official",
+      "component": "human",
+      "at": "left-third",
+      "scale": 1,
+      "props": {
+        "pose": "stand",
+        "mood": "neutral",
+        "color": "body",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "folder",
+      "component": "raw",
+      "attachTo": "official",
+      "side": "right",
+      "offset": [
+        10,
+        40
+      ],
+      "scale": 1,
+      "props": {
+        "width": 160,
+        "height": 120
+      },
+      "svg": "<rect class=\"r-paper\" x=\"10\" y=\"35\" width=\"140\" height=\"80\" rx=\"10\"/><path class=\"r-paper\" d=\"M10 35 l20 -20 h50 l10 20 z\"/>"
+    },
+    {
+      "id": "review-label",
+      "component": "label",
+      "attachTo": "folder",
+      "side": "center",
+      "scale": 1,
+      "props": {
+        "text": "REVIEW",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "vault",
+      "component": "raw",
+      "at": "top-right",
+      "scale": 0.9,
+      "props": {
+        "width": 260,
+        "height": 260
+      },
+      "svg": "<rect class=\"r-body\" x=\"10\" y=\"10\" width=\"240\" height=\"240\" rx=\"28\"/><circle class=\"r-paper\" cx=\"130\" cy=\"130\" r=\"85\"/><rect class=\"r-accent-2\" x=\"225\" y=\"20\" width=\"18\" height=\"200\" rx=\"8\" transform=\"rotate(25 234 120)\"/>"
+    },
+    {
+      "id": "robot",
+      "component": "robot",
+      "at": "right-third",
+      "scale": 1,
+      "props": {
+        "mood": "happy",
+        "arms": "out",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "ball",
+      "component": "raw",
+      "attachTo": "robot",
+      "side": "left",
+      "offset": [
+        -20,
+        -30
+      ],
+      "scale": 1,
+      "props": {
+        "width": 140,
+        "height": 100
+      },
+      "svg": "<rect class=\"r-ink\" x=\"10\" y=\"40\" width=\"14\" height=\"50\" rx=\"6\"/><circle class=\"r-accent\" cx=\"95\" cy=\"30\" r=\"16\"/>"
+    }
+  ],
+  "alt": "A government official holds a folder stamped REVIEW beside a map with a cluster of darkened states and a glowing warning light, while across the scene a small robot turns away from a wide open vault door to chase a bouncing paddle and ball."
+}

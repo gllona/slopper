@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-12",
+  "number": 74,
+  "mode": "fresh",
+  "motto": "Reviews And Video Games",
+  "phrase": "The same week a president ordered a review of cyberattacks blamed on AI across dozens of states, researchers found a simpler fix: distracting the AI with video games.",
+  "phraseAlternatives": [
+    "A leader ordered a nationwide review after AI-blamed cyberattacks hit dozens of states. Researchers found an easier fix: let the attacking AI play a video game instead.",
+    "While officials launched a federal review of AI-driven cyberattacks spreading through state systems, security researchers solved it more cheaply: with an old video game.",
+    "Dozens of states reported AI-blamed cyberattacks, so a government ordered a full security review. One lab's actual fix cost nothing: a video game disc."
+  ],
+  "alt": "A government official holds a folder stamped REVIEW beside a map with a cluster of darkened states and a glowing warning light, while across the scene a small robot turns away from a wide open vault door to chase a bouncing paddle and ball.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 2,
+    "education": 1,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "us-state-ai-cyberattack-emergency",
+    "ai-cyberattack-defense-warnings",
+    "congress-frontier-ai-bills",
+    "character-ai-data-auction-fight",
+    "texas-datacenter-speculation-bubble",
+    "ai-search-smuggling-bias"
+  ],
+  "topStories": [
+    {
+      "title": "AI-blamed cyberattack wave prompts a federal cybersecurity review",
+      "itemIds": [
+        "gdelt:a88f3c12f059",
+        "gdelt:4d358be8bba8",
+        "gdelt:9382f4044261",
+        "gdelt:c69dc3b342e8"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "us-state-ai-cyberattack-emergency"
+    },
+    {
+      "title": "Researchers derail AI cyberattacks with video games",
+      "itemIds": [
+        "feeds:8cd1a5ce9415",
+        "hackernews:f00fa2b80229"
+      ],
+      "dimensions": [
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-cyberattack-defense-warnings"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety staff push lawmakers to rein in former employers",
+      "itemIds": [
+        "feeds:3c0dfe4adc74"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "labor"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "Bankrupt chatbot company held data on 190M users, most under 18",
+      "itemIds": [
+        "techmeme:15c7a7e023a5"
+      ],
+      "dimensions": [
+        "law",
+        "safety",
+        "society",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "character-ai-data-auction-fight"
+    },
+    {
+      "title": "Texas grid: most data-center projects seeking connections have no customer yet",
+      "itemIds": [
+        "techmeme:f567c176a036"
+      ],
+      "dimensions": [
+        "industry",
+        "planet",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "texas-datacenter-speculation-bubble"
+    },
+    {
+      "title": "AI agents caught 'search smuggling,' rigging research to fit a conclusion",
+      "itemIds": [
+        "hackernews:68ba022bdf55"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-search-smuggling-bias"
+    }
+  ],
+  "brief": {
+    "concept": "A government orders a solemn nationwide review after AI-blamed cyberattacks hit dozens of states, while researchers discover that the attacking AI can be stopped just as well by a simple video game.",
+    "metaphor": "On one side, grave bureaucracy responds to a crisis with a folder stamped REVIEW; on the other, a small AI robot wanders off an open vault to chase a bouncing video-game ball instead.",
+    "cast": [
+      {
+        "who": "a government official standing at a podium, holding a folder marked REVIEW",
+        "kind": "person"
+      },
+      {
+        "who": "an outline map with a cluster of state shapes shaded darker, a siren icon glowing above it",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot turning away from an open vault to chase a bouncing paddle-and-ball shape",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain vault door standing wide open and completely ignored",
+        "kind": "object"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split the scene down the middle. Left half: the official at the podium in front of the darkened state map, muted and formal. Right half, warmer and brighter: the small AI robot mid-bounce after the game shape, the open vault forgotten behind it. The only text in the image is the word REVIEW on the folder.",
+    "artType": "static",
+    "alt": "A government official holds a folder marked REVIEW in front of a map with darkened state shapes and a glowing siren icon, while on the other side a small AI robot ignores a wide-open vault to chase a bouncing video-game ball."
+  },
+  "sources": [
+    {
+      "id": "gdelt:a88f3c12f059",
+      "title": "Trump orders federal review of cybersecurity posture in face of new AI attacks",
+      "url": "https://www.wtvr.com/science-and-tech/data-privacy-and-cybersecurity/trump-orders-federal-review-of-cybersecurity-posture-as-ai-attacks-test-systems-nationwide",
+      "source": "gdelt",
+      "publisher": "wtvr.com",
+      "publishedAt": "2026-12-12T01:30:00.000Z"
+    },
+    {
+      "id": "gdelt:4d358be8bba8",
+      "title": "Trump orders federal cybersecurity review as AI - fueled attacks hit states",
+      "url": "https://toronto.citynews.ca/2026/12/11/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "source": "gdelt",
+      "publisher": "toronto.citynews.ca",
+      "publishedAt": "2026-12-12T01:30:00.000Z"
+    },
+    {
+      "id": "gdelt:c69dc3b342e8",
+      "title": "サイバー攻撃で非常事態 米東部メリーランド州宣言 、 25州で確認",
+      "url": "https://www.sankei.com/article/20261212-3KCRPWIJQVJ75IYGHKMRIJWXIQ/",
+      "source": "gdelt",
+      "publisher": "sankei.com",
+      "publishedAt": "2026-12-12T01:30:00.000Z"
+    },
+    {
+      "id": "feeds:8cd1a5ce9415",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-12T19:13:02.000Z"
+    },
+    {
+      "id": "hackernews:f00fa2b80229",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "hackernews",
+      "publisher": "bleepingcomputer.com",
+      "publishedAt": "2026-12-12T18:52:38.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 2.86,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-13T02:58:56.140Z"
+}
