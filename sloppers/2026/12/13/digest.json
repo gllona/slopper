@@ -1,0 +1,774 @@
+{
+  "date": "2026-12-13",
+  "fetchedAt": "2026-12-14T02:23:32.791Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "gdelt",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:95167ca5e60b",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "snippet": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:19160af9e800",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "snippet": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:caef79540627",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "title": "Claude users’ biggest request is AI safety",
+      "snippet": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:be0d035cc46c",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:3651c963154d",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:0741d8d581c8",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p20",
+      "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+      "snippet": "Truman Dickerson / Business Insider : OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs — OpenAI released solutions to about a dozen long-standing math problems on Saturday, adding to a…",
+      "publishedAt": "2026-12-13T22:56:06.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:adac9c8e8e39",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p19",
+      "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)",
+      "snippet": "Kang Yoon-seung / Yonhap News Agency : Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B — Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9…",
+      "publishedAt": "2026-12-13T21:50:02.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:c0c6cba0e50a",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p18",
+      "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)",
+      "snippet": "Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment intermediaries — When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about…",
+      "publishedAt": "2026-12-13T20:26:04.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:272df5942095",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p17",
+      "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
+      "snippet": "Bloomberg : Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle — Through market selloffs, scandals and voter backlash toward data centers, Donald Trump's faith in AI hasn't wavered.",
+      "publishedAt": "2026-12-13T18:56:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:d22efd7d38f2",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p16",
+      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+      "snippet": "Financial Times : Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules — Rules from Washington on access to chips and Nvidia scandal are complicating talks — Talks between the US and China…",
+      "publishedAt": "2026-12-13T17:30:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:88e6abd01e7a",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p15",
+      "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
+      "snippet": "Mark Gurman / Bloomberg : A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more — Also: The company is working on a multitasking rethink for iOS 28. … Apple is planning its biggest-ever new…",
+      "publishedAt": "2026-12-13T16:20:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:2569d0e3f7b8",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p14",
+      "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
+      "snippet": "Bill Toulas / BleepingComputer : Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by video games …",
+      "publishedAt": "2026-12-13T15:35:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:62a0123a281e",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p12",
+      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+      "snippet": "Ben Cohen / Wall Street Journal : Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math — A notoriously difficult class at Harvard has never been more popular. Now its students are left…",
+      "publishedAt": "2026-12-13T11:35:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:9283a418cf42",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p11",
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+      "snippet": "Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% — Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "publishedAt": "2026-12-13T09:35:05.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:044e6bd57955",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p10",
+      "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
+      "snippet": "Rachel Brazil / Knowable Magazine : A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running — Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning…",
+      "publishedAt": "2026-12-13T07:00:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:3428bc2adee4",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261213/p9",
+      "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
+      "snippet": "TechNode : China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A — Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and Beijing…",
+      "publishedAt": "2026-12-13T06:55:02.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:978fdd44d265",
+      "source": "hackernews",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "snippet": "355 points and 239 comments on Hacker News (https://news.ycombinator.com/item?id=50879862).",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "score": 355,
+      "publisher": "sid.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:e41c93718b9f",
+      "source": "hackernews",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "title": "Why I Am Leaving Canonical",
+      "snippet": "154 points and 33 comments on Hacker News (https://news.ycombinator.com/item?id=50882876).",
+      "publishedAt": "2026-12-13T23:31:19.000Z",
+      "score": 154,
+      "publisher": "vurt.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:3cdcdfe6834c",
+      "source": "hackernews",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "snippet": "90 points and 57 comments on Hacker News (https://news.ycombinator.com/item?id=50879674).",
+      "publishedAt": "2026-12-13T18:47:49.000Z",
+      "score": 90,
+      "publisher": "air.security",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:d0a6308da2ee",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "snippet": "38 points and 70 comments on Hacker News (https://news.ycombinator.com/item?id=50876719).",
+      "publishedAt": "2026-12-13T14:22:07.000Z",
+      "score": 38,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:acc2cd0349a6",
+      "source": "hackernews",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "title": "Kaiser nurses set to strike over AI",
+      "snippet": "37 points and 17 comments on Hacker News (https://news.ycombinator.com/item?id=50882583).",
+      "publishedAt": "2026-12-13T22:58:35.000Z",
+      "score": 37,
+      "publisher": "fox40.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:01477a1a2bae",
+      "source": "hackernews",
+      "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+      "title": "What AI has taken from my students",
+      "snippet": "25 points and 3 comments on Hacker News (https://news.ycombinator.com/item?id=50873924).",
+      "publishedAt": "2026-12-13T08:22:40.000Z",
+      "score": 25,
+      "publisher": "stanforddaily.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:9c273603e006",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50879332",
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "snippet": "23 points and 3 comments on Hacker News (https://news.ycombinator.com/item?id=50879332).",
+      "publishedAt": "2026-12-13T18:11:13.000Z",
+      "score": 23,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f7460ec404eb",
+      "source": "hackernews",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb",
+      "title": "SciFi Book Awards Browser",
+      "snippet": "22 points and 14 comments on Hacker News (https://news.ycombinator.com/item?id=50872955).",
+      "publishedAt": "2026-12-13T04:48:48.000Z",
+      "score": 22,
+      "publisher": "claude.ai",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:39bba9324940",
+      "source": "gdelt",
+      "url": "https://www.correiobraziliense.com.br/euestudante/concursos/2026/12/7553274-confira-lista-com-81-concursos-abertos-e-34-848-vagas-em-todo-o-pais.html",
+      "title": "Confira lista com 81 concursos abertos e 34 . 848 vagas em todo o país",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "correiobraziliense.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:a928b0b24bf0",
+      "source": "gdelt",
+      "url": "https://istoe.com.br/funttel-143-bilhao-5g-inteligencia-artificial-telemedicina",
+      "title": "Brasil destinou R$ 1 , 43 bilhão a 5G , inteligência artificial e telemedicina",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "istoe.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:7a8ae76ea5b9",
+      "source": "gdelt",
+      "url": "https://www.donga.com/news/Opinion/article/all/20261213/135192685/2",
+      "title": "[ 사설 ] 한 곳 뚫리자 700만 명 정보 유출 … 연쇄 해킹 진원지 된 AIDC",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "donga.com",
+      "lang": "ko"
+    },
+    {
+      "id": "gdelt:6cdf8cf136ec",
+      "source": "gdelt",
+      "url": "https://www.cadena3.com/noticia/sociedad/seis-de-cada-diez-empresas-de-la-region-exploran-o-prueban-herramientas-de-ia_621670",
+      "title": "Seis de cada diez empresas de la región exploran o prueban herramientas de IA",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "cadena3.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:632fa318e420",
+      "source": "gdelt",
+      "url": "https://www.correiobraziliense.com.br/euestudante/trabalho-e-formacao/2026/12/7551913-plataforma-de-ia-da-unb-para-consultas-com-surdos-fica-em-2-lugar.html",
+      "title": "Plataforma de IA da UnB para consultas com surdos fica em 2º lugar",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "correiobraziliense.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:d84304c7d353",
+      "source": "gdelt",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-tenta-moldar-g20-a-sua-imagem-em-cupula-marcada-pelo-personalismo.shtml",
+      "title": "Trump tenta moldar G20 à sua imagem em cúpula personalista - 12 / 12 / 2026 - Mundo",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "folha.uol.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:8d27f27a5cfd",
+      "source": "gdelt",
+      "url": "https://www.martinoticias.com/a/cumbre-del-g20-qu%C3%A9-es-para-qu%C3%A9-sirve-y-de-qu%C3%A9-se-hablar%C3%A1/486333.html",
+      "title": "¿ Qué es el G20 , para qué sirve y cuáles son los temas clave de su agenda ?",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "martinoticias.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:45ad2cf9e794",
+      "source": "gdelt",
+      "url": "https://www.schwarzwaelder-bote.de/lokales/albstadt/am-gymnasium-ebingen-mehr-als-15000-euro-gesammelt-adventsbazar-ist-ein-erfolg-79851837.html",
+      "title": "Am Gymnasium Ebingen : Mehr als 15 . 000 Euro gesammelt – Adventsbazar ist ein Erfolg",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "schwarzwaelder-bote.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:121801b9c4ea",
+      "source": "gdelt",
+      "url": "https://www.canberratimes.com.au/story/9408289/britains-burnham-heads-to-g20-with-ambitious-ai-aims/",
+      "title": "Britain Burnham heads to G20 with ambitious AI aims",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "canberratimes.com.au",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:ace1f0e69339",
+      "source": "gdelt",
+      "url": "https://cunews.net/detail.php?number=174575&thread=22r10",
+      "title": "인천시교육청 , 교육정책자문위원회 정기회의 … 2027년 인천교육 정책 방향 논의 : 연합시민의소리",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "cunews.net",
+      "lang": "ko"
+    },
+    {
+      "id": "gdelt:5cc9e3dd45f7",
+      "source": "gdelt",
+      "url": "https://fakti.bg/world/1110824-zelenski-posochi-koa-darjava-shte-zashtitava-interesite-na-ukraina-na-g-20",
+      "title": "Норвегия ще представя Украйна на срещата на Г - 20",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "fakti.bg",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:4929cce9e081",
+      "source": "gdelt",
+      "url": "https://www.investor.bg/a/516-politika/440911-dzhey-di-vans-ne-mozhe-da-izleze-ot-kapana-na-tramp",
+      "title": "Джей Ди Ванс не може да излезе от капана на Тръмп",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "investor.bg",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:256f28a765b5",
+      "source": "gdelt",
+      "url": "https://www.erbol.com.bo/mundo/m%C3%A1s-de-dos-mil-millones-de-personas-en-el-mundo-no-tienen-agua-potable",
+      "title": "Más de dos mil millones de personas en el mundo no tienen agua potable",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "erbol.com.bo",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:d641ba196d6e",
+      "source": "gdelt",
+      "url": "https://www.breitbart.com/tech/2026/12/13/exposed-the-human-cost-of-artificial-education-and-the-limits-of-ai-safety-standards/",
+      "title": "EXPOSED : The Human Cost of Artificial Education and the Limits of AI Safety Standards",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "breitbart.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:e7f536b910b2",
+      "source": "gdelt",
+      "url": "https://biz.heraldcorp.com/article/10967766",
+      "title": "기업 3곳 중 2곳 내년 투자계획 미정 … 2021년 조사 이래 최고",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "biz.heraldcorp.com",
+      "lang": "ko"
+    },
+    {
+      "id": "gdelt:1f7713dfc282",
+      "source": "gdelt",
+      "url": "https://c-level.folha.uol.com.br/ia/2026/12/megaprojetos-de-data-center-enfrentam-resistencia-pelo-pais-diante-de-vacuo-sobre-licenciamento.shtml",
+      "title": "Data centers travam no país com vácuo sobre licenciamento - 12 / 12 / 2026 - IA",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "c-level.folha.uol.com.br",
+      "lang": "pt"
+    },
+    {
+      "id": "gdelt:3480a2abb56a",
+      "source": "gdelt",
+      "url": "https://www.blisty.cz/art/138103-svetovi-politikove-prijizdeji-do-miami-na-summit-g20-jehoz-hostitelem-je-trump-uprostred-problemu.html",
+      "title": "Světoví politikové přijíždějí do Miami na summit G20 , jehož hostitelem je Trump - uprostřed problémů | 13 . 12 . 2026",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "blisty.cz",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:5e66f5044ca5",
+      "source": "gdelt",
+      "url": "https://www.telemetro.com/nacionales/cefodea-gradua-62-jovenes-y-busca-ampliar-su-matricula-200-estudiantes-2027-n6101280",
+      "title": "CEFODEA gradúa a 62 jóvenes y busca ampliar su matrícula a 200 estudiantes en 2027",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "telemetro.com",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:2754b340215c",
+      "source": "gdelt",
+      "url": "https://www.rionegro.com.ar/politica/javier-milei-en-el-g20-apoyara-la-postura-de-donald-trump-sobre-libre-comercio-produccion-energetica-e-inteligencia-artificial-4835451/",
+      "title": "Javier Milei en el G20 : apoyará la postura de Donald Trump sobre libre comercio , producción energética e inteligencia artificial",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "rionegro.com.ar",
+      "lang": "es"
+    },
+    {
+      "id": "gdelt:d7eddc00f546",
+      "source": "gdelt",
+      "url": "https://www.radio.gov.pk/13-12-2026/pakistan-huawei-to-strengthen-cooperation-in-ai-connectivity",
+      "title": "Pakistan , Huawei discuss cooperation in AI , connectivity",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "radio.gov.pk",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:4cd586508f52",
+      "source": "gdelt",
+      "url": "https://www.birgun.net/makale/universitelerin-yeni-gercekligi-kar-performans-ve-itaat-751764",
+      "title": "Üniversitelerin yeni gerçekliği : Kâr , performans ve itaat",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "birgun.net",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:a776de7c897c",
+      "source": "gdelt",
+      "url": "https://taz.de/Militaerausgaben-in-Japan/!6238122/",
+      "title": "Militärausgaben in Japan : Binnen fünf Jahren den Rüstungsetat verdoppeln",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "taz.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:ee310ac8e93a",
+      "source": "gdelt",
+      "url": "https://www.epochtimes.de/politik/ausland/showtime-in-miami-die-welt-bei-trump-zu-hause-a5689165.html",
+      "title": "Showtime in Miami : Die Welt bei Trump zu Hause",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "epochtimes.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:15e993b92fda",
+      "source": "gdelt",
+      "url": "https://tribune.com.pk/story/2645374/uk-atomic-energy-authority-hit-by-cyber-incident",
+      "title": "UK Atomic Energy Authority hit by cyber incident",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "tribune.com.pk",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:eaf4d59635a4",
+      "source": "gdelt",
+      "url": "https://www.elwatannews.com/news/details/8416103",
+      "title": "بأمر الحكومة .. ضوابط جديدة لحماية أطفالك من مخاطر تطبيقات الذكاء الاصطناعي في مصر",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "elwatannews.com",
+      "lang": "ar"
+    },
+    {
+      "id": "gdelt:6f3bad1945b4",
+      "source": "gdelt",
+      "url": "https://www.birgun.net/makale/gelecegimize-bakamiyoruz-bu-rejim-genclere-dus-kapani-751762",
+      "title": "Geleceğimize bakamıyoruz : Bu rejim gençlere düş kapanı",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "birgun.net",
+      "lang": "tr"
+    },
+    {
+      "id": "gdelt:819eef6f7057",
+      "source": "gdelt",
+      "url": "https://www.schwarzwaelder-bote.de/lokales/weil-am-rhein-rebland/konzert-mit-bach-vivaldi-und-strauss-ins-neue-jahr-79851757.html",
+      "title": "Konzert in Ötlingen : Mit Bach , Vivaldi und Strauß ins neue Jahr",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "schwarzwaelder-bote.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:387b50b41023",
+      "source": "gdelt",
+      "url": "https://glavcom.ua/country/health/chatgpt-vrjatuvav-cholovika-vid-insultu-likari-vijavili-tromb-u-sertsi-1161907.html",
+      "title": "ChatGPT врятував чоловіка від інсульту : лікарі виявили тромб у серці",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "glavcom.ua",
+      "lang": "uk"
+    },
+    {
+      "id": "gdelt:02d1c365e374",
+      "source": "gdelt",
+      "url": "https://www.schwarzwaelder-bote.de/politik/trauer-in-serbien-13-tote-und-fast-2000-verletzte-warnung-vor-spekulationen-79851644.html",
+      "title": "Trauer in Serbien : 13 Tote und fast 2000 Verletzte – Warnung vor Spekulationen",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "schwarzwaelder-bote.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:45174071cc28",
+      "source": "gdelt",
+      "url": "https://24tv.ua/ru/civilizacija-gibnet-na-nashih-glazah-5-shagov-kotorye-mogut-ostanovit-samounichtozhenie-chelovechestva_n3225531",
+      "title": "Цивилизация гибнет на наших глазах : 5 шагов , которые могут остановить самоуничтожение человечества",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "24tv.ua",
+      "lang": "ru"
+    },
+    {
+      "id": "gdelt:31e37be22596",
+      "source": "gdelt",
+      "url": "https://www.instalki.pl/news/tv-audio/motorola-sluchawki-z-kamerami-ai-buds-loop-27/",
+      "title": "Motorola szykuje słuchawki z kamerami . AI dostanie oczy , wiemy po co",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "instalki.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "gdelt:060f2075113c",
+      "source": "gdelt",
+      "url": "https://www.bostonherald.com/2026/12/13/jigsaw-puzzles/",
+      "title": "How jigsaw puzzles can help you de - stress , focus and even socialize",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "bostonherald.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:9aa242912420",
+      "source": "gdelt",
+      "url": "https://www.thestar.com.my/lifestyle/culture/2026/12/13/the-disappearing-craft-of-india039s-hand-painted-film-posters",
+      "title": "The disappearing craft of India hand - painted film posters",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "thestar.com.my",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:256930d0bd4c",
+      "source": "gdelt",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101573896/cybertruck-als-dienstwagen-ulrich-siegmund-plant-gespraech-mit-elon-musk.html",
+      "title": "Cybertruck als Dienstwagen : Ulrich Siegmund plant Gespräch mit Elon Musk",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "t-online.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:5d139874996d",
+      "source": "gdelt",
+      "url": "https://www.eurasiareview.com/13122026-g20-summit-in-miami-offers-spotlight-for-south-caucasus-central-asia-analysis/",
+      "title": "G20 Summit In Miami Offers Spotlight For South Caucasus , Central Asia - Analysis",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "eurasiareview.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:c6703b377be3",
+      "source": "gdelt",
+      "url": "https://www.schwarzwaelder-bote.de/lokales/villingen-schwenningen/viele-familien-in-herzogenweiler-wo-der-christbaum-noch-persoenlich-gefaellt-wird-79852247.html",
+      "title": "Viele Familien in Herzogenweiler : Wo der Christbaum noch persönlich gefällt wird",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "schwarzwaelder-bote.de",
+      "lang": "de"
+    },
+    {
+      "id": "gdelt:c46d79af5c2b",
+      "source": "gdelt",
+      "url": "https://www.ta3.com/konflikt-na-ukrajine/clanok/1086799/rusko-ma-prevahu-v-pocte-vojakov-ukrajina-stavila-na-vynaliezavost-moskvu-zaskocila-medvedia-pasca",
+      "title": "Rusko má prevahu v počte vojakov , Ukrajina stavila na vynaliezavosť . Moskvu zaskočila „ Medvedia pasca",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "ta3.com",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:d557683afcff",
+      "source": "gdelt",
+      "url": "https://www.kcra.com/article/ssa-cuts-state-unemployment-connections-amid-cyberattacks/74685274",
+      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "kcra.com",
+      "lang": "en"
+    },
+    {
+      "id": "gdelt:9d4b6f1a5f24",
+      "source": "gdelt",
+      "url": "https://www.lidovky.cz/byznys/jeden-uspesny-podvod-za-pet-minut-jak-kybersmejdi-v-cesku-pritvrdili.A261213_000352_ln_ekonomika_lkar",
+      "title": "Jeden úspěšný podvod za pět minut . Jak kyberšmejdi v Česku přitvrdili | Ekonomika",
+      "snippet": "",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "publisher": "lidovky.cz",
+      "lang": "und"
+    },
+    {
+      "id": "gdelt:13751ed28137",
+      "source": "gdelt",
+      "url": "https://www.ilpost.it/2026/07/12/data-center-pregnana-lombardia-milano-problemi/?homepagePosition=9.2&referrerPost=3754680",
+      "title": "Come cambia un piccolo comune se ci metti tre data center",
+      "snippet": "",
+      "publishedAt": "2026-12-13T16:45:00.000Z",
+      "publisher": "ilpost.it",
+      "lang": "it"
+    },
+    {
+      "id": "huggingface:479aad624a0c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Trending open model: Qwen/Qwen4-35B-A3B",
+      "snippet": "Task: image-text-to-text. 9309 likes, 290818 downloads.",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "score": 2171,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1a0b3b89eb0d",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "title": "Trending open model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "snippet": "Task: image-text-to-text. 2093 likes, 4099129 downloads.",
+      "publishedAt": "2026-12-05T18:27:15.000Z",
+      "score": 1054,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1ceec18528e4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "title": "Trending open model: unsloth/Qwen4-35B-A3B-GGUF",
+      "snippet": "Task: image-text-to-text. 3769 likes, 28462711 downloads.",
+      "publishedAt": "2026-12-03T04:11:31.000Z",
+      "score": 1027,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:f3cbf77cada1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 3471 likes, 10046735 downloads.",
+      "publishedAt": "2026-12-04T06:23:33.000Z",
+      "score": 992.5999999999999,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:e8dd2d0261d0",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "title": "Trending open model: ideogram-ai/Ideogram-4.6-dev",
+      "snippet": "Task: image-to-image. 1013 likes, 6432 downloads.",
+      "publishedAt": "2026-12-01T19:10:20.000Z",
+      "score": 759,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:6db4baca7435",
+      "source": "huggingface",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "title": "Trending open model: CohereLabs/cohere-transcribe-2.0",
+      "snippet": "Task: automatic-speech-recognition. 974 likes, 26424 downloads.",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "score": 645,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:c780fca3156b",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "title": "Trending open model: Nanbeige/Nanbeige4.3-3B",
+      "snippet": "Task: text-generation. 1386 likes, 10420 downloads.",
+      "publishedAt": "2026-12-08T01:40:01.000Z",
+      "score": 577,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:225b05dda418",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "title": "Trending open model: ACE-Music/ACE-Music-V1-Flash",
+      "snippet": "Task: text-to-audio. 607 likes, 3428 downloads.",
+      "publishedAt": "2026-12-11T04:24:00.000Z",
+      "score": 512,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}
