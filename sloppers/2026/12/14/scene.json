@@ -1,0 +1,148 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {},
+  "elements": [
+    {
+      "id": "bgwash",
+      "component": "raw",
+      "at": {
+        "x": 0.75,
+        "y": 0.5
+      },
+      "scale": 1,
+      "opacity": 0.25,
+      "props": {
+        "width": 540,
+        "height": 1080
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"540\" height=\"1080\" class=\"r-paper\"/>"
+    },
+    {
+      "id": "doctor",
+      "component": "human",
+      "at": {
+        "x": 0.15,
+        "y": 0.74
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "proud",
+        "pose": "cheer",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "robot",
+      "component": "robot",
+      "at": {
+        "x": 0.38,
+        "y": 0.74
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "proud",
+        "arms": "up",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "sign",
+      "component": "label",
+      "at": {
+        "x": 0.26,
+        "y": 0.14
+      },
+      "scale": 0.9,
+      "props": {
+        "text": "$500 an hour",
+        "size": "md",
+        "kind": "sign",
+        "color": "text"
+      }
+    },
+    {
+      "id": "cash",
+      "component": "raw",
+      "attachTo": "sign",
+      "side": "bottom",
+      "offset": [
+        0,
+        -6
+      ],
+      "scale": 1,
+      "props": {
+        "width": 130,
+        "height": 80
+      },
+      "svg": "<rect x=\"5\" y=\"20\" width=\"115\" height=\"45\" rx=\"8\" class=\"r-accent\"/><rect x=\"15\" y=\"8\" width=\"115\" height=\"45\" rx=\"8\" class=\"r-paper\"/><line x1=\"25\" y1=\"20\" x2=\"120\" y2=\"20\" class=\"r-thin\"/><line x1=\"25\" y1=\"30\" x2=\"120\" y2=\"30\" class=\"r-thin\"/><line x1=\"25\" y1=\"40\" x2=\"120\" y2=\"40\" class=\"r-thin\"/>"
+    },
+    {
+      "id": "nurse",
+      "component": "human",
+      "at": {
+        "x": 0.78,
+        "y": 0.74
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "color": "accent",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "gauge",
+      "component": "raw",
+      "at": {
+        "x": 0.78,
+        "y": 0.27
+      },
+      "scale": 1,
+      "props": {
+        "width": 200,
+        "height": 220
+      },
+      "svg": "<circle cx=\"100\" cy=\"14\" r=\"12\" class=\"r-ink\"/><rect x=\"92\" y=\"14\" width=\"16\" height=\"26\" class=\"r-ink\"/><circle cx=\"100\" cy=\"140\" r=\"80\" class=\"r-paper\"/><circle cx=\"100\" cy=\"140\" r=\"80\" class=\"r-line\" fill=\"none\"/><path d=\"M100,140 L20,140 A80,80 0 0 1 100,60 Z\" class=\"r-accent\"/><path d=\"M100,140 L100,60 A80,80 0 0 1 180,140 Z\" class=\"r-body\"/><line x1=\"100\" y1=\"140\" x2=\"100\" y2=\"60\" class=\"r-line\"/><polygon points=\"39.4,105 97,145.2 103,134.8\" class=\"r-ink\"/><circle cx=\"100\" cy=\"140\" r=\"13\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "paylabel",
+      "component": "label",
+      "attachTo": "gauge",
+      "side": "top",
+      "offset": [
+        0,
+        -4
+      ],
+      "scale": 1,
+      "props": {
+        "text": "Pay",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    },
+    {
+      "id": "wire",
+      "component": "raw",
+      "attachTo": "gauge",
+      "side": "bottom",
+      "offset": [
+        0,
+        -4
+      ],
+      "scale": 1,
+      "props": {
+        "width": 24,
+        "height": 42
+      },
+      "svg": "<rect x=\"8\" y=\"0\" width=\"8\" height=\"42\" class=\"r-ink\"/><circle cx=\"12\" cy=\"42\" r=\"7\" class=\"r-ink\"/>"
+    }
+  ],
+  "alt": "Left: a human doctor and an identical robot double raise their arms together under a sign reading $500 an hour, with cash resting flush beneath it. Right: a worried nurse stands beneath a small wall-mounted pay gauge whose needle points into its low (red) zone, linked to her by a short conduit wire, with the background tinted a touch lighter on her side instead of a hard dividing line."
+}
