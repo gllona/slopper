@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase claims nursing algorithms 'decide what real nurses earn, shift by shift,' sourced to ainowinstitute.org, but the only snippet provided ('204 points and 202 comments on Hacker News...') contains no article text confirming the specific 'shift by shift' wage-setting mechanism.",
+          "suggestion": "Curate should pull an actual quoted passage from the ainowinstitute.org article body confirming per-shift algorithmic wage-setting, rather than relying on an HN comment-count snippet, to firmly ground this specific factual detail."
+        }
+      ]
+    }
+  ]
+}
