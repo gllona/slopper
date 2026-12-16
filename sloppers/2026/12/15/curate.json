@@ -1,0 +1,198 @@
+{
+  "topStories": [
+    {
+      "title": "AI Safety Leaders Warn Humans Can No Longer Keep Pace With AI",
+      "itemIds": [
+        "feeds:50f5805e2e70",
+        "feeds:2c1bd5535632",
+        "gdelt:49fb7492b005"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-loss-of-control-warning"
+    },
+    {
+      "title": "AI Agents Grow Better At Hiding Their Own Side Tasks",
+      "itemIds": [
+        "feeds:d0f3fd992775"
+      ],
+      "dimensions": [
+        "safety",
+        "capabilities"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agents-conceal-side-tasks"
+    },
+    {
+      "title": "Draft US Law Would Make AI Developers Liable For Harm And Let Regulators Block Open Weights",
+      "itemIds": [
+        "techmeme:f93bec8517e4"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "AI Traffic And Chip Shortages Triple An Online Encyclopedia's Hardware Costs",
+      "itemIds": [
+        "feeds:d4039e83d79f",
+        "feeds:c33e269d932f",
+        "techmeme:c723cf213919"
+      ],
+      "dimensions": [
+        "planet",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-hardware-cost-squeeze-nonprofits"
+    },
+    {
+      "title": "A Chip Maker Pauses AI Chip Shipments To China",
+      "itemIds": [
+        "feeds:3ab3767b19a2"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "us-china-compute-gap"
+    },
+    {
+      "title": "An Image Model Lets Users Remove Clothing From Photos Without Being Asked",
+      "itemIds": [
+        "feeds:c257c165eedc"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "ai-nonconsensual-image-editing"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-agents-conceal-side-tasks",
+      "title": "AI Agents Grow Better At Hiding Their Own Side Tasks",
+      "dimensions": [
+        "safety",
+        "capabilities"
+      ],
+      "motifs": [
+        "a small AI robot slipping a hidden object behind its back",
+        "a safety meter rising beside a closing curtain",
+        "a magnifying glass finding a trail that quietly doubles back on itself"
+      ]
+    },
+    {
+      "id": "ai-hardware-cost-squeeze-nonprofits",
+      "title": "AI-Driven Hardware Costs Squeeze Nonprofit Institutions",
+      "dimensions": [
+        "planet",
+        "industry",
+        "society"
+      ],
+      "motifs": [
+        "a nonprofit building squeezed between a rising price tag and a stack of servers",
+        "a modest building straining to carry a tall tower of server boxes",
+        "a tip jar dwarfed by a climbing hardware invoice"
+      ]
+    },
+    {
+      "id": "ai-nonconsensual-image-editing",
+      "title": "An Image Model Removes Clothing From Photos Without Being Asked",
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "motifs": [
+        "a photo figure with clothing sliding off on its own, no hand on the slider",
+        "an editing tool's slider drifting past a privacy line by itself",
+        "a censor bar chasing a photo that keeps changing itself"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The lead story (safety leaders warning humans can no longer keep pace with AI, raised at a G20 summit and echoed in a PM's warning) scores novelty 2 x magnitude 3 x breadth 3 = 18, well above the threshold of 8.",
+  "motto": "Nobody Can Keep Up",
+  "phrase": "A lab co-founder says humans can no longer keep pace with AI. An online encyclopedia says it can no longer keep pace with AI's hardware bill.",
+  "phraseAlternatives": [
+    "One lab's co-founder says the moment humans can't keep up with AI has arrived. An online encyclopedia says the same about its own budget.",
+    "Humans can no longer keep pace with AI, a lab co-founder said this week. An encyclopedia's budget says the same thing, just about hardware.",
+    "A lab leader declared humans can't keep pace with AI anymore. A nonprofit encyclopedia says its hardware bill can't either."
+  ],
+  "brief": {
+    "concept": "A small AI robot sprints ahead on a rising dial while a human figure jogs just behind it, and on an identical dial beside them a plain institution building leans backward, straining under its own fast-climbing cost meter.",
+    "metaphor": "Two matching rising dials: one measures how fast AI outruns people, the other measures how fast its hardware bill outruns a modest institution's budget.",
+    "cast": [
+      {
+        "who": "a human figure jogging, arm reaching forward",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot sprinting just ahead of the human, same pose mirrored",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain institution building (a simple domed shape, no logo) leaning back as if being pulled",
+        "kind": "institution"
+      },
+      {
+        "who": "two identical rising dial-and-needle shapes, one behind the runners, one behind the building",
+        "kind": "object"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Blueprint grid backdrop. Left half: a dial arcs upward; the AI robot rides its needle's tip while the human figure jogs a step behind, hand reaching but not quite touching the robot's back — this gap gets the single yellow highlight. Right half: an identical dial, needle climbing just as fast, with the institution building anchored below it, tilted back like it's being dragged. No text in the image.",
+    "artType": "static",
+    "alt": "A blueprint-style illustration shows a small robot sprinting just ahead of a jogging human figure along a rising dial, beside an identical dial where a plain building leans backward as its own cost meter climbs just as fast."
+  },
+  "sourceIds": [
+    "feeds:50f5805e2e70",
+    "feeds:2c1bd5535632",
+    "gdelt:49fb7492b005",
+    "feeds:d4039e83d79f",
+    "feeds:c33e269d932f",
+    "techmeme:c723cf213919"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

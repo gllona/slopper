@@ -1,0 +1,100 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bot\" extends outside the safe area in the final frame (x 13…297, y 172…562)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The cast and style are on-brief (human stays human, robot stays AI, no real people), but the central dial-racing metaphor falls apart: the robot floats disconnected from any track, its hand actually touches the human (undercutting \"can't keep up\"), the building overlaps the person's arm, and the robot clips the safe area — fails to publish.",
+        "revisionNotes": [
+          "Reconnect \"bot\" to a visible rising dial/needle — right now it floats in open air disconnected from any track, which kills the \"sprinting ahead on a rising dial\" metaphor the brief calls for.",
+          "Swap the two \"tank\" meter components for an actual dial-and-needle shape per the brief — static fuel-gauge tanks at the bottom corners read as decoration, not as the pace/cost meters the runners are supposed to be racing against.",
+          "Pull \"bot\" fully inside the safe margin (lint flags it exceeding x 13-297, y 172-562); scale to ~0.65-0.7 or shift anchor down/right so no part crosses the frame edge.",
+          "Open the gap between \"runner\"'s hand and \"bot\"'s foot — they currently touch, which reads as \"caught up\" and undercuts \"can no longer keep pace\"; move bot's anchor up and right ~0.05 and land the single yellow highlight in that gap.",
+          "Separate \"institution\" from \"runner\" — the tilted datacenter's corner overlaps the human's arm/torso; shift institution anchor right ~0.05-0.08 to clear the overlap.",
+          "This blueprint-grid + navy/yellow palette has run several times recently (see recent.png); vary the accent color or try a different style card to keep the set feeling fresh."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"runner\" extends outside the safe area in the final frame (x 43…318, y 478…840)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The human-vs-robot race and tilting, steaming server rack read on their own, but the piece's entire visual pun — two identical rising dials for pace and cost — fails to render (one dial is a tangle of thin lines at the runner's feet, the other is missing entirely), and the runner's arm clips the safe area; combined with strong overlap with recent blueprint pieces, this doesn't clear the bar.",
+        "revisionNotes": [
+          "The pacedial and costdial components barely render — the needle/arc linework is too thin and gets buried under the runner's legs; rebuild as a bold accent-colored sweep and raise it above the human/building in z-order so the 'rising dial' metaphor actually reads.",
+          "The right side shows only a tilted datacenter with steam — the costdial is completely invisible in the final frame, so the central joke (two identical dials, one for pace, one for cost) never lands; add a clearly visible climbing-needle dial at matching scale beside the institution.",
+          "Pull the runner's reaching arm back from x≈43 to inside the safe margin (shorten the 'point' pose or shift the anchor right ~40px) — lint flags it clipping the left edge.",
+          "The thin white arcs tangled around the runner's legs read as a rendering glitch, not a dial; either scale 'pacedial' up and move it fully behind the runner, or give it an accent stroke so it's recognizable as intentional.",
+          "This blueprint layout (human+robot left, server/building right, grid backdrop) is very close to several recent pieces (e.g. the 'NOT URGENT' and 'RULES' frames) — vary the accent palette or mirror the layout for more novelty.",
+          "Confirm the datacenter still reads as 'a modest institution' per the brief and not just generic server hardware — a small identifying prop (sign, simple dome silhouette) would anchor it as an organization rather than pure infrastructure."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The cast is correctly drawn (human human, robot AI, institution a building) and there's no text, but the brief's two-dial split-screen metaphor never materializes: robot, human, and the leaning institution are all clumped center-bottom while both dials sit stranded as tiny, disconnected corner icons, and the dome floats unattached above the building — the race-vs-cost joke doesn't read.",
+        "revisionNotes": [
+          "Rebuild the two-dial split from the brief: move runner+bot to the left third riding the pacedial's needle tip, and move the institution to the right third anchored at the costdial's base; right now all three are clumped dead-center and both dials sit stranded in the corners.",
+          "Reattach the dome flush to the institution roof; it currently floats ~150px above the rack with a visible gap through the steam puffs, reading as a broken, disconnected shape.",
+          "Repose runner and bot: brief wants a chase with a gap (hand reaching, not touching, marked by the spark); as rendered they look like they're standing side-by-side/high-fiving, which kills the 'outpacing' idea.",
+          "Scale the two dials up from ~150px to ~1.2x and bring them nearer their subjects so the needle-climbing is the actual joke mechanism, not a decorative corner icon.",
+          "Fix the silhouette overlap where the bot's raised arm interpenetrates the tilted institution rack; nudge the anchor to clear the collision.",
+          "Recompose vertically: the top two-thirds of the canvas is empty while everything is crammed near the bottom; let the needles or dome rise higher to use the square."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    }
+  ]
+}

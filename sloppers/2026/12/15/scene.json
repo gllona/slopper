@@ -1,0 +1,83 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {
+    "type": "grid",
+    "horizon": 0.78
+  },
+  "elements": [
+    {
+      "id": "pacemeter",
+      "component": "meter",
+      "at": {
+        "x": 0.1435,
+        "y": 0.78
+      },
+      "scale": 1,
+      "props": {
+        "kind": "tank",
+        "level": 0.88,
+        "color": "body"
+      }
+    },
+    {
+      "id": "costmeter",
+      "component": "meter",
+      "at": {
+        "x": 0.8564,
+        "y": 0.78
+      },
+      "scale": 1,
+      "props": {
+        "kind": "tank",
+        "level": 0.88,
+        "color": "body"
+      }
+    },
+    {
+      "id": "institution",
+      "component": "datacenter",
+      "at": {
+        "x": 0.6181,
+        "y": 0.78
+      },
+      "scale": 1,
+      "rotate": -12,
+      "props": {
+        "racks": 3,
+        "lights": "busy",
+        "steam": true
+      }
+    },
+    {
+      "id": "runner",
+      "component": "human",
+      "at": {
+        "x": 0.3382,
+        "y": 0.78
+      },
+      "scale": 1,
+      "flip": true,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": {
+        "x": 0.1435,
+        "y": 0.5204
+      },
+      "scale": 0.8,
+      "props": {
+        "mood": "proud",
+        "arms": "up",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A blueprint-style illustration shows a small robot sprinting just ahead of a jogging human figure along a rising dial, beside an identical dial where a plain building leans backward as its own cost meter climbs just as fast."
+}

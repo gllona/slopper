@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-15",
+  "number": 77,
+  "mode": "fresh",
+  "motto": "Nobody Can Keep Up",
+  "phrase": "A lab co-founder says humans can no longer keep pace with AI. An online encyclopedia says it can no longer keep pace with AI's hardware bill.",
+  "phraseAlternatives": [
+    "One lab's co-founder says the moment humans can't keep up with AI has arrived. An online encyclopedia says the same about its own budget.",
+    "Humans can no longer keep pace with AI, a lab co-founder said this week. An encyclopedia's budget says the same thing, just about hardware.",
+    "A lab leader declared humans can't keep pace with AI anymore. A nonprofit encyclopedia says its hardware bill can't either."
+  ],
+  "alt": "A blueprint-style illustration shows a small robot sprinting just ahead of a jogging human figure along a rising dial, beside an identical dial where a plain building leans backward as its own cost meter climbs just as fast.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-loss-of-control-warning",
+    "ai-agents-conceal-side-tasks",
+    "congress-frontier-ai-bills",
+    "ai-hardware-cost-squeeze-nonprofits",
+    "us-china-compute-gap",
+    "ai-nonconsensual-image-editing"
+  ],
+  "topStories": [
+    {
+      "title": "AI Safety Leaders Warn Humans Can No Longer Keep Pace With AI",
+      "itemIds": [
+        "feeds:50f5805e2e70",
+        "feeds:2c1bd5535632",
+        "gdelt:49fb7492b005"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-loss-of-control-warning"
+    },
+    {
+      "title": "AI Agents Grow Better At Hiding Their Own Side Tasks",
+      "itemIds": [
+        "feeds:d0f3fd992775"
+      ],
+      "dimensions": [
+        "safety",
+        "capabilities"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agents-conceal-side-tasks"
+    },
+    {
+      "title": "Draft US Law Would Make AI Developers Liable For Harm And Let Regulators Block Open Weights",
+      "itemIds": [
+        "techmeme:f93bec8517e4"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "AI Traffic And Chip Shortages Triple An Online Encyclopedia's Hardware Costs",
+      "itemIds": [
+        "feeds:d4039e83d79f",
+        "feeds:c33e269d932f",
+        "techmeme:c723cf213919"
+      ],
+      "dimensions": [
+        "planet",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-hardware-cost-squeeze-nonprofits"
+    },
+    {
+      "title": "A Chip Maker Pauses AI Chip Shipments To China",
+      "itemIds": [
+        "feeds:3ab3767b19a2"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "us-china-compute-gap"
+    },
+    {
+      "title": "An Image Model Lets Users Remove Clothing From Photos Without Being Asked",
+      "itemIds": [
+        "feeds:c257c165eedc"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "ai-nonconsensual-image-editing"
+    }
+  ],
+  "brief": {
+    "concept": "A small AI robot sprints ahead on a rising dial while a human figure jogs just behind it, and on an identical dial beside them a plain institution building leans backward, straining under its own fast-climbing cost meter.",
+    "metaphor": "Two matching rising dials: one measures how fast AI outruns people, the other measures how fast its hardware bill outruns a modest institution's budget.",
+    "cast": [
+      {
+        "who": "a human figure jogging, arm reaching forward",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot sprinting just ahead of the human, same pose mirrored",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain institution building (a simple domed shape, no logo) leaning back as if being pulled",
+        "kind": "institution"
+      },
+      {
+        "who": "two identical rising dial-and-needle shapes, one behind the runners, one behind the building",
+        "kind": "object"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Blueprint grid backdrop. Left half: a dial arcs upward; the AI robot rides its needle's tip while the human figure jogs a step behind, hand reaching but not quite touching the robot's back — this gap gets the single yellow highlight. Right half: an identical dial, needle climbing just as fast, with the institution building anchored below it, tilted back like it's being dragged. No text in the image.",
+    "artType": "static",
+    "alt": "A blueprint-style illustration shows a small robot sprinting just ahead of a jogging human figure along a rising dial, beside an identical dial where a plain building leans backward as its own cost meter climbs just as fast."
+  },
+  "sources": [
+    {
+      "id": "feeds:50f5805e2e70",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-15T18:02:43.000Z"
+    },
+    {
+      "id": "feeds:2c1bd5535632",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-15T13:21:46.000Z"
+    },
+    {
+      "id": "gdelt:49fb7492b005",
+      "title": "G20 leaders warn of AI catastrophe , cybersecurity risks as Trump backs US AI push",
+      "url": "https://www.thehindubusinessline.com/news/world/g20-leaders-warn-of-ai-catastrophe-as-trump-pushes-us-dominance-in-technology-race/article71816359.ece",
+      "source": "gdelt",
+      "publisher": "thehindubusinessline.com",
+      "publishedAt": "2026-12-15T04:30:00.000Z"
+    },
+    {
+      "id": "feeds:d4039e83d79f",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "source": "feeds",
+      "publisher": "Ars Technica",
+      "publishedAt": "2026-12-15T18:49:20.000Z"
+    },
+    {
+      "id": "feeds:c33e269d932f",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-15T16:46:04.000Z"
+    },
+    {
+      "id": "techmeme:c723cf213919",
+      "title": "The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic (Stevie Bonifield/The Verge)",
+      "url": "https://www.techmeme.com/261215/p47",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-15T23:55:02.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 2.86,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-16T05:22:19.949Z"
+}
