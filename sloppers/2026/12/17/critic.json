@@ -1,0 +1,98 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"listener\" extends outside the safe area in the final frame (x 766…1080, y 510…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 4
+        },
+        "verdict": "Clever two-panel setup with correct human/robot casting and a fresh riso-duotone look, but it fails on execution: the \"AI\" switch label is clipped to \"A\", the listener's arm bleeds off the safe area, the left-side check/handoff doesn't read, and the two vignettes visually collide at the divider — not ready to publish as is.",
+        "revisionNotes": [
+          "Fix the switch-label svg: it renders as just \"A\" not \"AI\" — check kerning/clipping and bump label scale from 1 to 1.3 for legibility.",
+          "The \"listener\" human (x 0.855, scale 0.78) bleeds past the right safe edge per the lint warning; move anchor to x~0.78 and scale down to ~0.65 so the raised arm stays inside frame.",
+          "Switch-plate/label/teacher cluster (x~0.45-0.49) collides with the robot's arm (x 0.635) right at the divider — pull the teacher/switch group left to x~0.38 and the robot group right to x~0.7 so the two vignettes don't visually merge.",
+          "The \"check\" raw shape (lines + dot) doesn't read as a giant check with no $ mark or hand passing it between company and school; add a bold $ glyph and a simple arm/arrow bridging company-to-school so the handoff beat is legible.",
+          "Left half of the frame is nearly empty (company + school icons crammed at the very bottom, big dead space above) while the right half is crowded at the divider — scale company 0.35→0.45 and school 0.42→0.5, and raise both to balance against the right-side group.",
+          "Give the left vignette a ground plane like the implicit stance on the right so the floating check/datacenter/school don't look unanchored."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The split-scene idea is legible as a layout but the two key joke beats — a \"giant\" check and the AI switch actually being flipped off — read as small, disconnected props, and the lip-reading gag isn't staged (robot doesn't look at the mouth, listener has no \"too late\" gesture), so it needs a second look to land; it also leans on a divider/split-panel layout very close to recent sloppers.",
+        "revisionNotes": [
+          "Scale the check component up (try scale 0.9-1.0) and route it clearly from company to school hands, not floating alone with a stray arrow, so 'giant check' reads instantly.",
+          "Give the switch-plate a visible toggle state (knob in down/off position, or a small motion arc) — right now the AI label and plate just sit there with no 'off' cue.",
+          "Rotate the robot's head/antenna toward the listener's face (not facing forward) and tighten the gap between them so it visibly stares at the mouth rather than standing apart with arms up.",
+          "Add the brief's 'hand half-raised to mouth, too late' prop to the listener human — currently arms hang at the sides, losing the punchline beat.",
+          "Swap the vertical-divider split-panel layout or the server-rack building for a different silhouette/arrangement — this composition and component repeat the recent 'Pay Cut | Safeguards Added' panel closely.",
+          "Introduce a second riso accent color block (e.g. behind one half) to match the richer duotone palettes used in recent pieces; this one is mostly cream/blue/red and reads flat by comparison."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The right cast and palette are here, but the key \"off switch\" prop is too small and ambiguously placed to register, the brief's dividing line is missing so the two vignettes blur together, and the robot's arm overlaps the listener awkwardly — it doesn't clear the bar today.",
+        "revisionNotes": [
+          "Add the vertical divider line from the brief at x=0.5 so the 'switch off AI' vignette and the 'lip-reading' vignette read as two separate panels instead of blurring into one continuous lineup.",
+          "The switch-plate prop is rendered too small (scale 0.42) to read as a wall switch; scale it to ~0.7 and keep the 'AI' label anchored directly on its face so viewers can tell a switch is being flipped, not just a floating 'AI' tag near the robot's head.",
+          "Fix the robot/listener overlap: the robot's 'arms out' pose at rotate 14 crosses into the listener's torso/arm in a tangled way; reanchor the reaching arm toward the listener's jaw (mouth height) so the stare-at-the-mouth beat reads clearly.",
+          "The listener's hand-mouth prop (scale 0.4) is effectively invisible in the final frame; scale it to ~0.6 and nudge the offset so the 'hand rising too late' beat is legible.",
+          "The floating check has two stray shadow ellipses that read as disconnected blobs; tuck them directly under the check or drop them.",
+          "Composition is bottom-heavy with a large empty sky; raise the horizon or add a small secondary anchor (e.g., raise bubble/tag height) to balance the square format."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    }
+  ]
+}
