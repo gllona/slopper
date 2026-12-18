@@ -1,0 +1,21 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: 'people are using a different chatbot to guess passwords by reading lips' — but the source (The Verge) states the model is viral for 'guessing PINs and reading lips' as related but distinct feats, not reading lips to guess 'passwords.' The art itself shows a 3-digit code ('4 7 9'), i.e. a PIN, not a password.",
+          "suggestion": "Change 'guess passwords' to 'guess PINs' in the phrase (and keep the alt text as is) so the claim matches the source wording and the art's 3-digit code.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}
