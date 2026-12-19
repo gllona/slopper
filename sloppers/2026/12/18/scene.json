@@ -1,0 +1,150 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "solid",
+    "color": "bg"
+  },
+  "elements": [
+    {
+      "id": "rightpanel",
+      "component": "raw",
+      "at": {
+        "x": 0.722,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 480,
+        "height": 960
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"480\" height=\"960\" class=\"r-accent-2\"/>"
+    },
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 8,
+        "height": 900
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"8\" height=\"900\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "doorway",
+      "component": "raw",
+      "at": {
+        "x": 0.17,
+        "y": 0.5
+      },
+      "scale": 1.6,
+      "props": {
+        "width": 140,
+        "height": 220
+      },
+      "svg": "<path d=\"M15 220 L15 90 A55 55 0 0 1 125 90 L125 220 Z\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "parent",
+      "component": "human",
+      "at": {
+        "x": 0.43,
+        "y": 0.88
+      },
+      "scale": 0.7,
+      "flip": true,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "girl",
+      "component": "human",
+      "at": {
+        "x": 0.4,
+        "y": 0.85
+      },
+      "scale": 1,
+      "flip": true,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "kind": "child",
+        "holds": "phone"
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "girl",
+      "side": "top",
+      "offset": [
+        0,
+        -16
+      ],
+      "scale": 1,
+      "props": {
+        "text": "RUN AWAY",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "clerk",
+      "component": "human",
+      "at": {
+        "x": 0.68,
+        "y": 0.88
+      },
+      "scale": 0.95,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "toybox",
+      "component": "raw",
+      "at": {
+        "x": 0.84,
+        "y": 0.8
+      },
+      "scale": 0.8,
+      "rotate": -8,
+      "props": {
+        "width": 240,
+        "height": 240
+      },
+      "svg": "<rect x=\"15\" y=\"60\" width=\"210\" height=\"160\" rx=\"16\" class=\"r-paper\"/><rect x=\"15\" y=\"60\" width=\"210\" height=\"32\" class=\"r-accent-2\"/><line x1=\"120\" y1=\"60\" x2=\"120\" y2=\"220\" class=\"r-line\"/><circle cx=\"120\" cy=\"40\" r=\"22\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "failedtag",
+      "component": "label",
+      "attachTo": "toybox",
+      "side": "top",
+      "offset": [
+        0,
+        -10
+      ],
+      "scale": 0.85,
+      "rotate": -10,
+      "props": {
+        "text": "FAILED",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "Split scene: on the left, a worried parent reaches from behind toward a teenage girl walking toward a sunlit doorway while holding up a glowing phone with a speech bubble reading RUN AWAY; on the right, a store clerk lifts a boxed toy stamped FAILED off a shelf."
+}
