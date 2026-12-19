@@ -1,0 +1,103 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"parent\" (human) was moved 52 px, 0 px to stay inside the artboard",
+          "\"toybox\" (raw) was moved -176 px, 0 px to stay inside the artboard",
+          "\"failedtag\" (label) was moved -37 px, 0 px to stay inside the safe area",
+          "\"toybox\" extends outside the safe area in the final frame (x 851…1061, y 549…773)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 4
+        },
+        "verdict": "Correct, kind casting (no robots standing in for people) and a fresh riso palette, but the left half loses its own plot — no visible glowing phone, no doorway, and an ambiguous speaker for RUN AWAY — while the toybox is still clipped at the safe-area edge per lint; average falls below the pass bar.",
+        "revisionNotes": [
+          "Enlarge and reposition the phone prop into the girl's raised hand (scale ~1.3, add a glow/accent fill) so the RUN AWAY bubble reads as coming from the phone screen, not from a person's mouth.",
+          "Add a simple doorway/light anchor (raw shape, warm accent fill) on the left half background — the brief calls for a sunlit open doorway and the current flat background loses that escape beat entirely.",
+          "Push the parent back and smaller behind the girl with pose 'point' toward her, not standing taller/forward of her — right now it reads like the parent is the one shouting, confusing who is speaking.",
+          "Scale the toybox down to ~0.8 and shift it left; lint still flags it extending outside the safe area at x 851-1061, cutting it off at the right edge.",
+          "Reposition the FAILED tag so it isn't crowding the clipped box edge — give it clear margin once the box is moved inside the safe area.",
+          "Change clerk's pose from 'shrug' to a pulling/grasping gesture toward the box so the action of lifting the toy off the shelf is unambiguous."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"parent\" (human) was moved 2 px, 0 px to stay inside the artboard"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "The retail-clerk half reads cleanly, but the teen/phone half is confused: the smaller parent figure overlaps the phone while the larger girl's cheering pose doesn't show her holding it, the doorway is a near-invisible afterthought, and the divider literally cuts through the clerk; average falls below the pass bar.",
+        "revisionNotes": [
+          "Girl's pose (\"cheer\", arms flung wide) doesn't read as holding the phone; give her a hold-up/point pose with one arm raised directly under the phone so the attach reads as her grip, not a floating object.",
+          "Small parent (scale 0.65) sits above and overlaps the phone, while the larger girl (scale 1.05) sits below with raised arms, reversing the expected depth cue. Move the parent lower and behind the girl, reaching toward her back, not toward the phone.",
+          "The sunlit doorway is only 140px at the far top-left corner and is overpowered by the phone graphic; scale it to ~1.6 and place it mid-left (around x 0.2, y 0.5) so the girl is visibly walking toward it.",
+          "The vertical divider line clips directly through the clerk's shoulder/torso; shift the clerk's anchor right (e.g. x 0.6) or nudge the divider so no human figure is bisected.",
+          "Background shows one uniform cream band over a blue wavy band across the full width rather than two distinct colored halves; make the split background type actually differ paper vs accent2 left-to-right so the two settings read as separate.",
+          "Left half now carries 5 shapes (parent, girl, phone, bubble, doorway) against the briefed 2-3 per half; fold the doorway glow into the background wash to cut clutter."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "Fails: the concept is coherent and the cast/kindness are fine, but the parent and girl merge into an unreadable tangle of limbs and the right panel sits mostly empty while the toybox reads as a book, not a toy — polish and composition pull the average below the bar.",
+        "revisionNotes": [
+          "Separate parent and girl: offset parent to roughly (0.43, 0.92) at scale 0.65 behind the girl with a visible gap, so two distinct silhouettes read instead of one fused blob of arms.",
+          "Move the RUN AWAY bubble so its tail clearly points at the girl's head and the bubble itself sits left of the divider; right now it overlaps the vertical divider line into the right panel.",
+          "Right panel is top-heavy empty; raise and enlarge the clerk+toybox group (clerk scale ~1.05, toybox scale ~0.9) and bring them up to roughly y=0.65-0.8 so the right half isn't dead space above the waist.",
+          "Toybox shape currently reads as a book or tablet; make the r-accent-2 top band and the top circle (bear-ear/toy cue) larger and more distinct so it reads as a boxed toy on a shelf.",
+          "Reattach the FAILED tag directly onto the toybox's top edge (overlapping the box, rotated -10 as scened) rather than floating off the clerk's extended arm like a sign he's holding.",
+          "Add a short shelf line or ledge under the toybox so the right panel reads as a store aisle, not a blank color field."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    }
+  ]
+}
