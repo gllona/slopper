@@ -1,0 +1,29 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "The right-hand figure representing the human air traffic controller is drawn with a round camera-lens-style robot head, a boxy mechanical torso, and is shown standing on a wheeled/mechanical platform rather than as a human slumped at a desk console (as the alt text describes).",
+          "suggestion": "Redraw the air traffic controller as a human figure (per LESSONS.md: 'People are humans, AI is a robot') seated or standing at a simple console, matching the alt text. Drawing the controller as a robot risks implying AI has replaced air traffic controllers, which is not supported by the source (the FAA whistleblower says the AI tool is confusing human controllers, not that it replaced them).",
+          "stage": "art"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase states 'air traffic controllers say a different AI tool mostly adds confusion' but the only supporting source quotes a single, unnamed FAA whistleblower describing colleagues as 'confused and frustrated.'",
+          "suggestion": "Attribute to 'an air traffic controller' or 'an FAA whistleblower' rather than the plural 'air traffic controllers' to stay tight to the single-source attribution.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
