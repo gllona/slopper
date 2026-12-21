@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-20",
+  "number": 82,
+  "mode": "fresh",
+  "motto": "Two Clubs, One Technology",
+  "phrase": "The US Senate tightened chip export rules. Around the same time, a rival bloc of 38 countries launched its own AI alliance.",
+  "phraseAlternatives": [
+    "Chips got harder to export. Alliances got easier to find. The AI world just split into two clubs.",
+    "A lab says it solved another impossible math problem, unverified. Meanwhile, 38 countries signed up for a brand new AI club.",
+    "Thirty-eight countries just joined a new AI alliance. Most Americans, meanwhile, say they expect an AI crisis within a year.",
+    "One chamber tightened chip exports. Around the same time, thirty-eight countries opened a new AI club, no invitation needed."
+  ],
+  "alt": "A blueprint drawing split by a vertical line. On the left, a round table ringed with small flags holds one tall yellow flag as an official reaches toward it. On the right, a border gate presses a yellow stamp onto a crate of chips while a worried figure looks on from the side.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "policy": 3,
+    "industry": 2,
+    "society": 3,
+    "capabilities": 1,
+    "science": 1,
+    "safety": 2,
+    "law": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "china-waico-ai-alliance",
+    "us-chip-export-controls-bill",
+    "ai-math-millennium-series",
+    "public-fears-ai-crisis-2027",
+    "entertainment-figures-oppose-ai",
+    "ai-chatbot-self-harm-deaths"
+  ],
+  "topStories": [
+    {
+      "title": "China Launches A 38-Nation AI Alliance To Counter The US",
+      "itemIds": [
+        "gdelt:250551bbbad8",
+        "gdelt:02fafdbeae74",
+        "gdelt:cd1674fdfbb7"
+      ],
+      "dimensions": [
+        "policy",
+        "industry",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "china-waico-ai-alliance"
+    },
+    {
+      "title": "US Senate Passes New AI Chip Export Controls",
+      "itemIds": [
+        "feeds:998e9911033b",
+        "gdelt:cfc8f5b88061"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "us-chip-export-controls-bill"
+    },
+    {
+      "title": "OpenAI Claims To Solve Another Millennium Prize Math Problem",
+      "itemIds": [
+        "feeds:d6e8e5b2376a",
+        "gdelt:5ad0ddfbdd7b"
+      ],
+      "dimensions": [
+        "capabilities",
+        "science"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-math-millennium-series"
+    },
+    {
+      "title": "Poll Finds Most Americans Expect An AI Crisis In 2027",
+      "itemIds": [
+        "gdelt:ed1d1d61f641",
+        "gdelt:9fb8f5dfb9f4",
+        "gdelt:8ffb56a35cf8"
+      ],
+      "dimensions": [
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "public-fears-ai-crisis-2027"
+    },
+    {
+      "title": "Entertainment Figures Push Back Against AI",
+      "itemIds": [
+        "feeds:0862516e6ecb",
+        "gdelt:97567d345ff1",
+        "feeds:030052648d12",
+        "gdelt:cd57db2506bc",
+        "gdelt:bf1b5ec05054",
+        "gdelt:0c7c1c22538b"
+      ],
+      "dimensions": [
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "entertainment-figures-oppose-ai"
+    },
+    {
+      "title": "A Chatbot Faces A Lawsuit Over Inciting A Teenager",
+      "itemIds": [
+        "gdelt:2bc34d4b1c77"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-chatbot-self-harm-deaths"
+    }
+  ],
+  "brief": {
+    "concept": "Around the same time the US Senate tightens the gate on chip exports, a rival bloc of 38 nations opens its own new AI clubhouse on the other side of the world.",
+    "metaphor": "A border gate stamping a crate of chips mirrors a round table of flags signing a new pact: the planet's AI future splits into two competing clubs.",
+    "cast": [
+      {
+        "who": "a government building stamping a CONTROL seal onto a crate of computer chips at a border gate",
+        "kind": "institution"
+      },
+      {
+        "who": "a round table ringed with small flags from many nations",
+        "kind": "object"
+      },
+      {
+        "who": "a human official setting a new flag down at the round table",
+        "kind": "person"
+      },
+      {
+        "who": "a single human figure looking on from the government building's doorway",
+        "kind": "person"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split-panel blueprint drawing on a grid. Left panel: a government building and border gate stamping a crate of chips, one yellow highlight on the stamp. Right panel: a round table ringed with small flags, a human official placing a fresh flag, same yellow highlight on that new flag. A thin dividing line runs down the middle of the frame.",
+    "artType": "static",
+    "alt": "A blueprint-style drawing split into two panels: on the left, a government building stamps a crate of computer chips with a control seal at a border gate; on the right, a human official places a new flag among many others around a round table."
+  },
+  "sources": [
+    {
+      "id": "feeds:998e9911033b",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-20T21:05:06.000Z"
+    },
+    {
+      "id": "gdelt:cfc8f5b88061",
+      "title": "Senado norte - americano aprova restries à exportao de chips após caso Nvidia",
+      "url": "https://sapo.pt/artigo/senado-norte-americano-aprova-restricoes-a-exportacao-de-chips-apos-caso-nvidia-6b280bc63decd983fb9bffe7",
+      "source": "gdelt",
+      "publisher": "sapo.pt",
+      "publishedAt": "2026-12-20T17:45:00.000Z"
+    },
+    {
+      "id": "gdelt:250551bbbad8",
+      "title": "Gegengewicht zu den united states : China startet KI - Weltorganisation WAICO mit 38 Staaten",
+      "url": "https://www.berliner-zeitung.de/article/china-ki-allianz-waico-usa-pax-silica-10720949",
+      "source": "gdelt",
+      "publisher": "berliner-zeitung.de",
+      "publishedAt": "2026-12-20T12:15:00.000Z"
+    },
+    {
+      "id": "gdelt:02fafdbeae74",
+      "title": "WAICO , iç tüzük ve ilk genel sekreter atamasıyla yeni faaliyet aşamasına geçti",
+      "url": "https://www.haberler.com/guncel/waico-ic-tuzuk-ve-ilk-genel-sekreter-atamasiyla-20544033-haberi/",
+      "source": "gdelt",
+      "publisher": "haberler.com",
+      "publishedAt": "2026-12-20T12:15:00.000Z"
+    },
+    {
+      "id": "gdelt:cd1674fdfbb7",
+      "title": "LOrganisation mondiale de coopération en matière dIA lance ses activités",
+      "url": "https://sana.sy/fr/international/2349604/",
+      "source": "gdelt",
+      "publisher": "sana.sy",
+      "publishedAt": "2026-12-20T12:15:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.29,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-21T11:44:05.360Z"
+}

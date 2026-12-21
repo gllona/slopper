@@ -1,0 +1,104 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": "center",
+      "scale": 1,
+      "props": {
+        "width": 40,
+        "height": 900
+      },
+      "svg": "<line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"900\" class=\"r-line\"/>"
+    },
+    {
+      "id": "table",
+      "component": "raw",
+      "at": {
+        "x": 0.2407,
+        "y": 0.6389
+      },
+      "scale": 1.1,
+      "props": {
+        "width": 200,
+        "height": 220
+      },
+      "svg": "<ellipse cx=\"100\" cy=\"150\" rx=\"85\" ry=\"28\" class=\"r-body\"/><line x1=\"100\" y1=\"178\" x2=\"100\" y2=\"210\" class=\"r-line\"/><rect x=\"85\" y=\"208\" width=\"30\" height=\"10\" class=\"r-body-alt\"/><line x1=\"30\" y1=\"134\" x2=\"30\" y2=\"108\" class=\"r-line\"/><polygon points=\"30,108 39,113 30,118\" class=\"r-accent-2\"/><line x1=\"52\" y1=\"127\" x2=\"52\" y2=\"101\" class=\"r-line\"/><polygon points=\"52,101 61,106 52,111\" class=\"r-accent-2\"/><line x1=\"74\" y1=\"123\" x2=\"74\" y2=\"97\" class=\"r-line\"/><polygon points=\"74,97 83,102 74,107\" class=\"r-accent-2\"/><line x1=\"96\" y1=\"122\" x2=\"96\" y2=\"96\" class=\"r-line\"/><polygon points=\"96,96 105,101 96,106\" class=\"r-accent-2\"/><line x1=\"118\" y1=\"123\" x2=\"118\" y2=\"97\" class=\"r-line\"/><polygon points=\"118,97 127,102 118,107\" class=\"r-accent-2\"/><line x1=\"140\" y1=\"125\" x2=\"140\" y2=\"99\" class=\"r-line\"/><polygon points=\"140,99 149,104 140,109\" class=\"r-accent-2\"/><line x1=\"162\" y1=\"131\" x2=\"162\" y2=\"92\" class=\"r-line\"/><polygon points=\"162,92 176,100 162,108\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "official",
+      "component": "human",
+      "at": {
+        "x": 0.4352,
+        "y": 0.8611
+      },
+      "scale": 0.85,
+      "flip": true,
+      "props": {
+        "pose": "point",
+        "mood": "proud",
+        "color": "body",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "alliance-label",
+      "component": "label",
+      "attachTo": "table",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "NEW ALLIANCE",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    },
+    {
+      "id": "gate",
+      "component": "raw",
+      "at": {
+        "x": 0.6852,
+        "y": 0.4815
+      },
+      "scale": 0.85,
+      "props": {
+        "width": 320,
+        "height": 260
+      },
+      "svg": "<rect x=\"10\" y=\"70\" width=\"80\" height=\"150\" class=\"r-body\"/><polygon points=\"0,70 90,70 45,32\" class=\"r-line\"/><rect x=\"35\" y=\"150\" width=\"28\" height=\"70\" class=\"r-body-alt\"/><rect x=\"20\" y=\"92\" width=\"16\" height=\"22\" class=\"r-thin\"/><rect x=\"54\" y=\"92\" width=\"16\" height=\"22\" class=\"r-thin\"/><rect x=\"96\" y=\"90\" width=\"12\" height=\"130\" class=\"r-body\"/><rect x=\"108\" y=\"104\" width=\"200\" height=\"14\" class=\"r-body-alt\"/><line x1=\"130\" y1=\"104\" x2=\"144\" y2=\"118\" class=\"r-line\"/><line x1=\"160\" y1=\"104\" x2=\"174\" y2=\"118\" class=\"r-line\"/><line x1=\"190\" y1=\"104\" x2=\"204\" y2=\"118\" class=\"r-line\"/><line x1=\"220\" y1=\"104\" x2=\"234\" y2=\"118\" class=\"r-line\"/><line x1=\"250\" y1=\"104\" x2=\"264\" y2=\"118\" class=\"r-line\"/><line x1=\"280\" y1=\"104\" x2=\"294\" y2=\"118\" class=\"r-line\"/><rect x=\"230\" y=\"168\" width=\"78\" height=\"66\" class=\"r-body\"/><rect x=\"230\" y=\"158\" width=\"78\" height=\"14\" class=\"r-body-alt\"/><line x1=\"255\" y1=\"168\" x2=\"255\" y2=\"234\" class=\"r-thin\"/><line x1=\"280\" y1=\"168\" x2=\"280\" y2=\"234\" class=\"r-thin\"/><rect x=\"255\" y=\"70\" width=\"30\" height=\"14\" class=\"r-body-alt\"/><rect x=\"264\" y=\"84\" width=\"12\" height=\"46\" class=\"r-body-alt\"/><circle cx=\"270\" cy=\"150\" r=\"26\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "control-label",
+      "component": "label",
+      "attachTo": "gate",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "CONTROL",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    },
+    {
+      "id": "onlooker",
+      "component": "human",
+      "at": {
+        "x": 0.8796,
+        "y": 0.8
+      },
+      "scale": 0.65,
+      "props": {
+        "pose": "stand",
+        "mood": "worried",
+        "color": "body",
+        "holds": "none"
+      }
+    }
+  ],
+  "alt": "A blueprint drawing split by a vertical line. On the left, a round table ringed with small flags holds one tall yellow flag as an official reaches toward it. On the right, a border gate presses a yellow stamp onto a crate of chips while a worried figure looks on from the side."
+}
