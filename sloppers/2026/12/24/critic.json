@@ -1,0 +1,107 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"groom\" (robot) was moved 56 px, 0 px to stay inside the artboard",
+          "\"hacker\" (robot) was moved -32 px, 0 px to stay inside the artboard",
+          "\"groom\" extends outside the safe area in the final frame (x 2…390, y 607…972)",
+          "\"hacker\" extends outside the safe area in the final frame (x 716…1078, y 631…972)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "Fails: the briefed split-panel with dotted divider was flattened into one row, the government building became a server rack, the flower floats disconnected, and both outer robots are clipped at the canvas edges per the lint warnings — the joke doesn't read cleanly even on a close look.",
+        "revisionNotes": [
+          "Rebuild as the briefed split-panel: add the dotted vertical divider at x=0.5, group altar+groom+bride in the left third and datacenter+lock+hacker in the right third, with the researcher centered on the line — right now all five elements sit in one undivided row.",
+          "Groom and hacker are both clipped at the canvas edges (lint: moved to stay inside, still out of safe area). Scale groom to ~0.6 and move to x=0.18; scale hacker to ~0.6 and move to x=0.82 so their outstretched arms clear the frame.",
+          "Swap the 'datacenter' component for a plain flat-roofed building with a door/window (per brief's 'plain government building'); a server rack reads as AI infrastructure, not the agency being hacked, which hurts the joke.",
+          "Reattach the flower to sit between groom's and bride's hands (lower the offset from -180 to roughly arm height) — it currently floats above the group disconnected from either robot.",
+          "Scale up the cracked-padlock accent (from 0.85 to ~1.2) and move it clear of the hacker's head so the yellow crack, the stated visual punchline, is legible at thumbnail size.",
+          "Make the altar arch bigger and bolder (it's nearly invisible behind the robots) so the wedding half of the joke reads in the first glance."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Casting and voice are on-model (robots for AI, human researcher, neutral institution), but the scene is squeezed into a thin strip at the bottom of an otherwise empty square, the hacker robot never visibly pries the lock, and the wedding arch/flower nearly disappear — average score lands below the pass bar.",
+        "revisionNotes": [
+          "Composition: all action sits in a cramped band from y~0.7-0.9, leaving the top 60% of the square empty grid. Rescale the whole group to ~1.3-1.4 and recenter around y~0.55-0.85 so it fills the frame.",
+          "Hacker robot (x=0.87) stands with arms down beside the building instead of prying the lock; give it a reach/interact pose and attach it directly to the lock so the breach action is visible.",
+          "Researcher's extended 'point' arm overlaps the building's doorknob circle, making it look like the human is opening the door — adjust the researcher's offset or the building anchor to clear the overlap.",
+          "Altar arch and flower are nearly invisible at this scale, which undercuts the wedding half of the joke — scale the altar to ~1.3, thicken the arch stroke, and move the flower so it reads clearly between the two robots.",
+          "Cracked padlock is the stated visual punchline but is tiny and easy to miss — scale it to ~1.6-1.8 and place it mid-height on the door, not tucked at the base.",
+          "The deep-navy blueprint grid and white-line palette closely echoes a recent slopper ('HALT' piece); vary the grid density, add a secondary accent, or shift panel layout to differentiate it."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"groom\" (robot) was moved 80 px, 0 px to stay inside the artboard",
+          "\"lock\" (raw) was moved -52 px, 0 px to stay inside the artboard",
+          "\"groom\" extends outside the safe area in the final frame (x 2…493, y 401…864)",
+          "\"lock\" extends outside the safe area in the final frame (x 903…1045, y 652…861)",
+          "\"hacker\" extends outside the safe area in the final frame (x 409…914, y 628…1112)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "The cracked-padlock side reads clearly, but the wedding side is a confusing overlap of robot parts with no visible altar and a bouquet that's floated onto the human's head instead of between the couple, and three elements clip the safe area — it needs a layout pass before publishing.",
+        "revisionNotes": [
+          "Add the altar arch (currently invisible) and widen the gap between groom and bride — their heads/arms fully overlap into a blob; try groom at x≈0.12, bride at x≈0.38, each scale 0.85.",
+          "Re-anchor the flower bouquet: it currently floats over the researcher's head instead of between the robots' hands. Attach it to the bride's left side instead, offset to meet the groom's outstretched arm.",
+          "Shift groom right ~90px (it's clipped off the left edge per lint) and shrink the hacker/lock group or nudge them left so both stay inside the safe area — three elements currently bleed past the frame.",
+          "Give the hacker a clear prying pose (hand on the padlock, torso leaning in) instead of arms-out — right now it reads as just standing near the lock, not breaking it.",
+          "Pull the hacker and building group back from the dotted divider so it doesn't crowd the researcher figure in the center.",
+          "Shift the palette slightly (e.g., warmer accent or different paper tone) — the blue blueprint look is close to a recent slopper's scheme."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}
