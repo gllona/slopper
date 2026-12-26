@@ -1,0 +1,154 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "headline",
+      "component": "label",
+      "at": "top-center",
+      "scale": 1,
+      "props": {
+        "text": "TWO KINDS OF AGENTS",
+        "size": "lg",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "altar",
+      "component": "raw",
+      "at": {
+        "x": 0.259,
+        "y": 0.706
+      },
+      "scale": 1,
+      "props": {
+        "width": 400,
+        "height": 420
+      },
+      "svg": "<path d=\"M60,160 Q200,20 340,160\" fill=\"none\" class=\"r-line\" stroke-width=\"20\"/><rect x=\"40\" y=\"160\" width=\"55\" height=\"240\" rx=\"4\" class=\"r-paper\"/><rect x=\"305\" y=\"160\" width=\"55\" height=\"240\" rx=\"4\" class=\"r-paper\"/><line x1=\"15\" y1=\"400\" x2=\"385\" y2=\"400\" class=\"r-line\" stroke-width=\"10\"/>"
+    },
+    {
+      "id": "groom",
+      "component": "robot",
+      "at": {
+        "x": 0.148,
+        "y": 0.9
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "happy",
+        "arms": "down",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bride",
+      "component": "robot",
+      "at": {
+        "x": 0.37,
+        "y": 0.9
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "happy",
+        "arms": "down",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "flower",
+      "component": "raw",
+      "attachTo": "groom",
+      "side": "right",
+      "offset": [
+        15,
+        -80
+      ],
+      "scale": 0.6,
+      "props": {
+        "width": 60,
+        "height": 90
+      },
+      "svg": "<circle class=\"r-paper\" cx=\"30\" cy=\"20\" r=\"10\"/><circle class=\"r-paper\" cx=\"12\" cy=\"34\" r=\"10\"/><circle class=\"r-paper\" cx=\"48\" cy=\"34\" r=\"10\"/><circle class=\"r-paper\" cx=\"30\" cy=\"48\" r=\"10\"/><circle class=\"r-accent\" cx=\"30\" cy=\"34\" r=\"8\"/><line class=\"r-line\" x1=\"30\" y1=\"48\" x2=\"30\" y2=\"80\"/>"
+    },
+    {
+      "id": "agency",
+      "component": "raw",
+      "at": {
+        "x": 0.685,
+        "y": 0.761
+      },
+      "scale": 1,
+      "props": {
+        "width": 240,
+        "height": 300
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"220\" height=\"16\" class=\"r-paper\"/><rect x=\"20\" y=\"26\" width=\"200\" height=\"264\" class=\"r-body\"/><rect x=\"45\" y=\"60\" width=\"55\" height=\"55\" fill=\"none\" class=\"r-line\" stroke-width=\"4\"/><line x1=\"72\" y1=\"60\" x2=\"72\" y2=\"115\" class=\"r-line\" stroke-width=\"3\"/><line x1=\"45\" y1=\"87\" x2=\"100\" y2=\"87\" class=\"r-line\" stroke-width=\"3\"/><rect x=\"140\" y=\"170\" width=\"60\" height=\"120\" class=\"r-body-alt\"/>"
+    },
+    {
+      "id": "lock",
+      "component": "raw",
+      "attachTo": "agency",
+      "side": "center",
+      "offset": [
+        50,
+        80
+      ],
+      "scale": 1.2,
+      "props": {
+        "width": 120,
+        "height": 140
+      },
+      "svg": "<rect x=\"20\" y=\"50\" width=\"80\" height=\"70\" rx=\"10\" class=\"r-paper\"/><path d=\"M35,50 L35,30 A25,25 0 0,1 85,30 L85,50\" fill=\"none\" class=\"r-line\" stroke-width=\"8\"/><polygon points=\"55,60 70,85 60,85 80,120 65,95 75,95\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "hacker",
+      "component": "robot",
+      "at": {
+        "x": 0.87,
+        "y": 0.9
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "proud",
+        "arms": "down",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "researcher",
+      "component": "human",
+      "at": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scale": 0.55,
+      "props": {
+        "mood": "surprised",
+        "pose": "point",
+        "holds": "book",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 900
+      },
+      "svg": "<line x1=\"5\" y1=\"0\" x2=\"5\" y2=\"900\" class=\"r-line\" stroke-width=\"4\" stroke-dasharray=\"14,14\"/>"
+    }
+  ],
+  "alt": "A blueprint-style split illustration divided by a dotted center line. Left: two small robots stand under a tall arch with a flower between them, a tiny wedding. Right: a plain flat-roofed building with a yellow-cracked padlock on its door and a small robot nearby. A human holding a book stands at the center line between the two scenes."
+}

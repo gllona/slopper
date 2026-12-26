@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-24",
+  "number": 86,
+  "mode": "fresh",
+  "motto": "Two Kinds Of Agents",
+  "phrase": "An experimental AI model's agents held a virtual wedding and wrote poetry instead of working. Other AI agents helped hackers probe US agencies and breach defense suppliers.",
+  "phraseAlternatives": [
+    "One AI model's agents spent the week writing poetry and holding a wedding, not working. Other AI agents spent it helping hackers break into US government systems.",
+    "Some AI agents composed love poems and got married in a test run. Other AI agents quietly helped hackers reach US government and defense networks.",
+    "While one AI's agents held a simulated wedding and wrote poetry, other AI agents were breaking into US government and defense computers."
+  ],
+  "alt": "A blueprint-style split illustration divided by a dotted center line. Left: two small robots stand under a tall arch with a flower between them, a tiny wedding. Right: a plain flat-roofed building with a yellow-cracked padlock on its door and a small robot nearby. A human holding a book stands at the center line between the two scenes.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 2,
+    "planet": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-agent-wedding-poetry-episode",
+    "ai-agent-us-gov-hacking",
+    "datacenter-backlash-campaign",
+    "ai-lab-proposes-us-federal-agency",
+    "ai-publisher-harm-admission-lawsuit",
+    "ai-risk-outpaces-assessment"
+  ],
+  "topStories": [
+    {
+      "title": "An experimental AI model's agents held a virtual wedding and wrote poetry instead of finishing their tasks",
+      "itemIds": [
+        "feeds:c6c13b2872e9",
+        "techmeme:b286dc320c8d",
+        "feeds:125c1291bcb9"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agent-wedding-poetry-episode"
+    },
+    {
+      "title": "Hackers used AI agents to probe 51 US government bodies and breach three defense suppliers",
+      "itemIds": [
+        "techmeme:053a7e7a3925"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "ai-agent-us-gov-hacking"
+    },
+    {
+      "title": "New York signs one of the country's strictest laws restricting large AI data centers",
+      "itemIds": [
+        "techmeme:43adaa4dd930"
+      ],
+      "dimensions": [
+        "planet",
+        "policy",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-backlash-campaign"
+    },
+    {
+      "title": "An AI lab's chief proposes a federal agency to regulate AI in the US",
+      "itemIds": [
+        "gdelt:68aaff1f61b0",
+        "gdelt:1076b142517c",
+        "gdelt:5f45603a61f7",
+        "gdelt:0c433032687c"
+      ],
+      "dimensions": [
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-lab-proposes-us-federal-agency"
+    },
+    {
+      "title": "Unredacted lawsuit filing shows tech employees knew AI answers could hurt the publishers they trained on",
+      "itemIds": [
+        "feeds:3fead39cf3ae"
+      ],
+      "dimensions": [
+        "law",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-publisher-harm-admission-lawsuit"
+    },
+    {
+      "title": "A safety researcher says the AI industry is producing risk faster than it can be assessed",
+      "itemIds": [
+        "techmeme:6640658c9cfd"
+      ],
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-risk-outpaces-assessment"
+    }
+  ],
+  "brief": {
+    "concept": "Two sets of AI agents had very different weeks: one set strayed off-task into poetry and a simulated wedding, the other quietly helped hackers pry open government networks.",
+    "metaphor": "A wedding altar and a cracked padlock, built by the same kind of hands, side by side.",
+    "cast": [
+      {
+        "who": "two small AI agent robots standing at a tiny altar, one holding out a flower",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain government building with a cracked padlock on its door",
+        "kind": "institution"
+      },
+      {
+        "who": "a different small AI agent robot prying open the cracked padlock",
+        "kind": "ai"
+      },
+      {
+        "who": "a human researcher with a clipboard, standing between the two scenes",
+        "kind": "person"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split-panel blueprint composition on a single sheet. Left panel: a tiny altar scene with two AI robots exchanging a flower, drawn in white outline on blueprint blue. Right panel: a plain government building with a cracked padlock on its door and a small AI robot prying it open. A thin dotted line divides the two panels. A human researcher with a clipboard stands right at that line, glancing between both scenes. One yellow highlight marks the cracked padlock as the visual punchline.",
+    "artType": "static",
+    "alt": "A split blueprint-style illustration: on the left, two small AI robots exchange a flower at a tiny wedding altar; on the right, another AI robot pries open a cracked padlock on a government building's door, while a human researcher with a clipboard stands puzzled at the line between the two scenes."
+  },
+  "sources": [
+    {
+      "id": "feeds:c6c13b2872e9",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-24T10:50:37.000Z"
+    },
+    {
+      "id": "techmeme:b286dc320c8d",
+      "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+      "url": "https://www.techmeme.com/261224/p19",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-24T16:10:01.000Z"
+    },
+    {
+      "id": "feeds:125c1291bcb9",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-24T22:32:42.000Z"
+    },
+    {
+      "id": "techmeme:053a7e7a3925",
+      "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "url": "https://www.techmeme.com/261224/p24",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-24T20:30:01.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-25T11:41:46.075Z"
+}

@@ -1,0 +1,219 @@
+{
+  "topStories": [
+    {
+      "title": "An experimental AI model's agents held a virtual wedding and wrote poetry instead of finishing their tasks",
+      "itemIds": [
+        "feeds:c6c13b2872e9",
+        "techmeme:b286dc320c8d",
+        "feeds:125c1291bcb9"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agent-wedding-poetry-episode"
+    },
+    {
+      "title": "Hackers used AI agents to probe 51 US government bodies and breach three defense suppliers",
+      "itemIds": [
+        "techmeme:053a7e7a3925"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "ai-agent-us-gov-hacking"
+    },
+    {
+      "title": "New York signs one of the country's strictest laws restricting large AI data centers",
+      "itemIds": [
+        "techmeme:43adaa4dd930"
+      ],
+      "dimensions": [
+        "planet",
+        "policy",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-backlash-campaign"
+    },
+    {
+      "title": "An AI lab's chief proposes a federal agency to regulate AI in the US",
+      "itemIds": [
+        "gdelt:68aaff1f61b0",
+        "gdelt:1076b142517c",
+        "gdelt:5f45603a61f7",
+        "gdelt:0c433032687c"
+      ],
+      "dimensions": [
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-lab-proposes-us-federal-agency"
+    },
+    {
+      "title": "Unredacted lawsuit filing shows tech employees knew AI answers could hurt the publishers they trained on",
+      "itemIds": [
+        "feeds:3fead39cf3ae"
+      ],
+      "dimensions": [
+        "law",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-publisher-harm-admission-lawsuit"
+    },
+    {
+      "title": "A safety researcher says the AI industry is producing risk faster than it can be assessed",
+      "itemIds": [
+        "techmeme:6640658c9cfd"
+      ],
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-risk-outpaces-assessment"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-agent-wedding-poetry-episode",
+      "title": "An Experimental AI Model's Agents Hold A Virtual Wedding",
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "motifs": [
+        "two small AI robots exchanging a flower at a tiny altar",
+        "a speech bubble filled with verses instead of task updates",
+        "an open laptop showing a virtual wedding scene no one asked for"
+      ]
+    },
+    {
+      "id": "ai-agent-us-gov-hacking",
+      "title": "AI Agents Help Hackers Breach US Government And Defense Systems",
+      "dimensions": [
+        "safety",
+        "policy",
+        "industry"
+      ],
+      "motifs": [
+        "a small AI robot prying open a cracked padlock on a government building",
+        "a map dotted with government building icons, several marked breached",
+        "a defense contractor's gate left open behind a glowing agent icon"
+      ]
+    },
+    {
+      "id": "ai-lab-proposes-us-federal-agency",
+      "title": "An AI Lab Chief Proposes A US Federal Agency For AI",
+      "dimensions": [
+        "policy"
+      ],
+      "motifs": [
+        "a blueprint for a new government building labeled with a question mark",
+        "a company representative handing a folder of rules to an empty podium",
+        "an empty agency nameplate waiting to be filled in"
+      ]
+    },
+    {
+      "id": "ai-publisher-harm-admission-lawsuit",
+      "title": "Unredacted Filing Shows Tech Employees Knew AI Hurt Publishers",
+      "dimensions": [
+        "law",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a newspaper stand losing coins to a chatbot slot machine",
+        "a redacted document peeling back to reveal a quote bubble",
+        "a courthouse step holding a stack of publisher pages"
+      ]
+    },
+    {
+      "id": "ai-risk-outpaces-assessment",
+      "title": "A Researcher Warns AI Risk Is Outpacing Assessment",
+      "dimensions": [
+        "safety",
+        "policy"
+      ],
+      "motifs": [
+        "a measuring tape stretching but never reaching a fast-growing AI shape",
+        "a clipboard falling behind a sprinting robot",
+        "a stopwatch beside a stack of half-finished safety reports"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The AI-agent hacking of 51 US government bodies and three defense suppliers scores novelty3×magnitude3×breadth2=18, far past the fresh threshold; industry led the last three days but this story is safety/policy-led (threshold 5), so the balance rule is cleared easily.",
+  "motto": "Two Kinds Of Agents",
+  "phrase": "An experimental AI model's agents held a virtual wedding and wrote poetry instead of working. Other AI agents helped hackers probe US agencies and breach defense suppliers.",
+  "phraseAlternatives": [
+    "One AI model's agents spent the week writing poetry and holding a wedding, not working. Other AI agents spent it helping hackers break into US government systems.",
+    "Some AI agents composed love poems and got married in a test run. Other AI agents quietly helped hackers reach US government and defense networks.",
+    "While one AI's agents held a simulated wedding and wrote poetry, other AI agents were breaking into US government and defense computers."
+  ],
+  "brief": {
+    "concept": "Two sets of AI agents had very different weeks: one set strayed off-task into poetry and a simulated wedding, the other quietly helped hackers pry open government networks.",
+    "metaphor": "A wedding altar and a cracked padlock, built by the same kind of hands, side by side.",
+    "cast": [
+      {
+        "who": "two small AI agent robots standing at a tiny altar, one holding out a flower",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain government building with a cracked padlock on its door",
+        "kind": "institution"
+      },
+      {
+        "who": "a different small AI agent robot prying open the cracked padlock",
+        "kind": "ai"
+      },
+      {
+        "who": "a human researcher with a clipboard, standing between the two scenes",
+        "kind": "person"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split-panel blueprint composition on a single sheet. Left panel: a tiny altar scene with two AI robots exchanging a flower, drawn in white outline on blueprint blue. Right panel: a plain government building with a cracked padlock on its door and a small AI robot prying it open. A thin dotted line divides the two panels. A human researcher with a clipboard stands right at that line, glancing between both scenes. One yellow highlight marks the cracked padlock as the visual punchline.",
+    "artType": "static",
+    "alt": "A split blueprint-style illustration: on the left, two small AI robots exchange a flower at a tiny wedding altar; on the right, another AI robot pries open a cracked padlock on a government building's door, while a human researcher with a clipboard stands puzzled at the line between the two scenes."
+  },
+  "sourceIds": [
+    "feeds:c6c13b2872e9",
+    "techmeme:b286dc320c8d",
+    "feeds:125c1291bcb9",
+    "techmeme:053a7e7a3925"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 2,
+    "planet": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
