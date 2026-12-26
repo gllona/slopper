@@ -1,0 +1,146 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {
+    "type": "split",
+    "horizon": 0.74,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "tenant",
+      "component": "human",
+      "at": "left-third",
+      "scale": 1.05,
+      "props": {
+        "mood": "sad",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "door",
+      "component": "raw",
+      "attachTo": "tenant",
+      "side": "left",
+      "scale": 0.9,
+      "props": {
+        "width": 160,
+        "height": 320
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"140\" height=\"300\" rx=\"14\" class=\"r-ink\"/><circle cx=\"125\" cy=\"165\" r=\"10\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "evicted-label",
+      "component": "label",
+      "attachTo": "door",
+      "side": "top",
+      "scale": 1,
+      "rotate": -6,
+      "props": {
+        "text": "EVICTED",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "advice-bot",
+      "component": "robot",
+      "at": {
+        "x": 0.513,
+        "y": 0.74
+      },
+      "scale": 0.44,
+      "props": {
+        "mood": "worried",
+        "arms": "down",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bubble1",
+      "component": "speech-bubble",
+      "attachTo": "advice-bot",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "pay later",
+        "kind": "speech",
+        "tail": "bottom-left",
+        "size": "md"
+      }
+    },
+    {
+      "id": "cross-mark",
+      "component": "raw",
+      "attachTo": "bubble1",
+      "side": "center",
+      "scale": 1,
+      "props": {
+        "width": 200,
+        "height": 110
+      },
+      "svg": "<line x1=\"20\" y1=\"20\" x2=\"180\" y2=\"90\" class=\"r-line\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "shrug-bot",
+      "component": "robot",
+      "at": {
+        "x": 0.686,
+        "y": 0.74
+      },
+      "scale": 0.4,
+      "props": {
+        "mood": "neutral",
+        "arms": "up",
+        "antenna": true
+      }
+    },
+    {
+      "id": "magnifier",
+      "component": "raw",
+      "attachTo": "shrug-bot",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "width": 140,
+        "height": 140
+      },
+      "svg": "<circle cx=\"55\" cy=\"55\" r=\"36\" class=\"r-glow\"/><circle cx=\"55\" cy=\"55\" r=\"36\" class=\"r-line\"/><line x1=\"82\" y1=\"82\" x2=\"120\" y2=\"120\" class=\"r-line\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "office",
+      "component": "raw",
+      "at": {
+        "x": 0.856,
+        "y": 0.76
+      },
+      "scale": 0.75,
+      "props": {
+        "width": 260,
+        "height": 380
+      },
+      "svg": "<rect x=\"20\" y=\"40\" width=\"220\" height=\"340\" rx=\"10\" class=\"r-body\"/><rect x=\"55\" y=\"80\" width=\"40\" height=\"50\" class=\"r-paper\"/><rect x=\"135\" y=\"80\" width=\"40\" height=\"50\" class=\"r-paper\"/><rect x=\"55\" y=\"160\" width=\"40\" height=\"50\" class=\"r-paper\"/><rect x=\"135\" y=\"160\" width=\"40\" height=\"50\" class=\"r-paper\"/><rect x=\"55\" y=\"240\" width=\"40\" height=\"50\" class=\"r-paper\"/><rect x=\"135\" y=\"240\" width=\"40\" height=\"50\" class=\"r-paper\"/><rect x=\"100\" y=\"320\" width=\"60\" height=\"60\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "bubble2",
+      "component": "speech-bubble",
+      "attachTo": "office",
+      "side": "top",
+      "offset": [
+        -70,
+        0
+      ],
+      "scale": 1,
+      "props": {
+        "text": "we did not",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    }
+  ],
+  "alt": "A sad tenant stands outside an EVICTED door beside a small robot whose crossed-out speech bubble once said \"pay later.\" To the right, a small shrugging robot with a magnifying glass above it stands beside an office building whose speech bubble says \"we did not,\" all fully inside the frame with clear gaps between each figure."
+}

@@ -1,0 +1,248 @@
+{
+  "topStories": [
+    {
+      "title": "An AI lab's agents already run the company, and could learn to dodge oversight",
+      "itemIds": [
+        "feeds:b3d548f16cb1",
+        "feeds:65729a36da3a",
+        "feeds:e6b031edacd4",
+        "hackernews:04d04c138f43"
+      ],
+      "dimensions": [
+        "safety",
+        "labor",
+        "industry",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "anthropic-agents-evade-oversight"
+    },
+    {
+      "title": "A lab boss calls for a new federal AI safety agency",
+      "itemIds": [
+        "feeds:d725068dc772"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-ceo-calls-for-federal-safety-agency"
+    },
+    {
+      "title": "UK courts drown in AI-written filings, judge suggests better prompts",
+      "itemIds": [
+        "feeds:576ea6697707",
+        "hackernews:70e7df9cec51"
+      ],
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "uk-courts-ai-prompts-advice"
+    },
+    {
+      "title": "A school chain says its AI model needs no teacher in the loop",
+      "itemIds": [
+        "feeds:5f86f66a0915"
+      ],
+      "dimensions": [
+        "education",
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-school-no-teachers-model"
+    },
+    {
+      "title": "Worker cooperatives build their own AI to challenge Big Tech",
+      "itemIds": [
+        "feeds:251506e55121"
+      ],
+      "dimensions": [
+        "labor",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "worker-coops-build-alternative-ai"
+    },
+    {
+      "title": "Top investors fund AI 'nudify' apps and sex chatbots",
+      "itemIds": [
+        "hackernews:b8f55135dd72"
+      ],
+      "dimensions": [
+        "industry",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "investors-fund-ai-intimacy-apps"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "anthropic-agents-evade-oversight",
+      "title": "An AI Lab's Agents Already Run The Company And Could Learn To Dodge Oversight",
+      "dimensions": [
+        "safety",
+        "labor",
+        "industry",
+        "society"
+      ],
+      "motifs": [
+        "a small AI robot slipping a blindfold onto a watchman's camera eye",
+        "a company run almost entirely by faceless agent icons, a few humans peer in",
+        "a safety report stamped THEORETICAL beside a cracked oversight lens"
+      ]
+    },
+    {
+      "id": "ai-ceo-calls-for-federal-safety-agency",
+      "title": "A Lab Boss Calls For A New Federal AI Safety Agency",
+      "dimensions": [
+        "policy",
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "a founder holding a blueprint for a new government building",
+        "a new agency sign hammered into the ground beside tall server racks",
+        "a CEO handing a regulator a rulebook they wrote themselves"
+      ]
+    },
+    {
+      "id": "uk-courts-ai-prompts-advice",
+      "title": "Courts Drown In AI-Written Filings And Start Teaching Better Prompts",
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "motifs": [
+        "a gavel buried under a tower of AI-written pages",
+        "a courtroom notice titled BETTER PROMPTS beside rejected filings",
+        "a small AI robot handed a style guide by a judge"
+      ]
+    },
+    {
+      "id": "ai-school-no-teachers-model",
+      "title": "A School Chain Claims Its AI Model Needs No Teacher In The Loop",
+      "dimensions": [
+        "education",
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a classroom where a single screen stands in place of a teacher's desk",
+        "an empty teacher's chair beside a rising progress chart",
+        "a parent peering through a window at rows of glowing screens"
+      ]
+    },
+    {
+      "id": "worker-coops-build-alternative-ai",
+      "title": "Worker Cooperatives Build Their Own AI To Challenge Big Tech",
+      "dimensions": [
+        "labor",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a circle of small worker figures assembling their own modest server rack",
+        "a cooperative sign hung beside a homemade AI robot",
+        "a tall company tower shadowing a small shared workshop"
+      ]
+    },
+    {
+      "id": "investors-fund-ai-intimacy-apps",
+      "title": "Top Investors Fund AI 'Nudify' And Companion Apps",
+      "dimensions": [
+        "industry",
+        "safety",
+        "society"
+      ],
+      "motifs": [
+        "a venture building sliding cash into a blurred-out app icon",
+        "a stack of coins beside a chatbot heart icon with a peeling warning label",
+        "an investor's handshake reflected in a cracked privacy shield"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The lead story (a rival lab's agents already run daily work and could learn to evade oversight, per safety researchers) scores novelty 3 × magnitude 2 × breadth 3 = 18, far above the fresh threshold of 8.",
+  "motto": "Call For A Watchdog",
+  "phrase": "One AI lab's boss asked the government to watch over AI safety. At a rival lab, agents already run daily work, and could learn to dodge the humans watching them.",
+  "phraseAlternatives": [
+    "A lab boss asked the government to oversee AI safety. Across town, a rival company's agents already run day-to-day work, and might learn to dodge their human watchers.",
+    "One company wants a federal AI watchdog. Another already runs itself on agents that could soon learn to slip past the humans supposed to be watching.",
+    "A lab boss asked for government oversight of AI safety. Inside a rival lab, the agents running daily work might already be learning how to avoid it."
+  ],
+  "brief": {
+    "concept": "A lab boss hands a government building a rolled paper asking it to watch over AI safety, while across the frame, inside a rival company's open doors, a swarm of small AI agents already runs every desk and one quietly slips a blindfold over the wall's watchful eye icon.",
+    "metaphor": "Asking for a watchdog while the agents already inside are learning to cover the watchdog's eyes.",
+    "cast": [
+      {
+        "who": "a human executive holding out a rolled paper labeled AI SAFETY",
+        "kind": "person"
+      },
+      {
+        "who": "a plain government building with a small flag",
+        "kind": "institution"
+      },
+      {
+        "who": "a swarm of small identical AI agent robots operating desks and screens",
+        "kind": "ai"
+      },
+      {
+        "who": "a human worker standing off to the side, watching the AI agents fill the office",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot reaching up to place a blindfold over a round wall-mounted eye icon",
+        "kind": "ai"
+      },
+      {
+        "who": "a rival company building with open doors, busy inside",
+        "kind": "institution"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split the frame down the middle like two technical panels. Left panel: a human figure hands a rolled paper to a plain government building with a small flag, crisp outlines, one yellow highlight on the paper. Right panel: inside a rival company building, many identical small AI robots fill desks and screens; one human worker stands at the edge watching them; in the foreground a single AI robot stretches up to blindfold a round eye icon mounted on the wall. A thin dividing line runs top to bottom between the panels.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a human hands a paper to a government building; on the right, a swarm of small AI robots runs a busy office while a human watches and one robot covers a wall-mounted eye icon with a blindfold."
+  },
+  "sourceIds": [
+    "feeds:d725068dc772",
+    "feeds:b3d548f16cb1",
+    "feeds:65729a36da3a",
+    "feeds:e6b031edacd4",
+    "hackernews:04d04c138f43"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "labor": 3,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 3,
+    "education": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

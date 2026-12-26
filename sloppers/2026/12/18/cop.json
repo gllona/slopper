@@ -1,0 +1,36 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Single robot in the art both speaks the \"RUN AWAY\" bubble (from the Gemini lawsuit story) and wears the pink \"FAILED\" recall tag (from the unrelated AI-toy-recall story), visually merging two distinct real incidents into one device.",
+          "suggestion": "Separate the two claims visually so the art does not imply the sued chatbot and the recalled toy are the same product — e.g. show the speech bubble coming from a phone/screen for the lawsuit story and put the FAILED tag on a distinct boxed toy shape for the recall story, or drop one of the two claims from this piece.",
+          "stage": "art"
+        },
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase states \"tests found them unsafe for kids,\" while the only listed source snippet says retailers pulled the toys after \"troubling consumer tests\" without using the word \"unsafe.\"",
+          "suggestion": "Tighten the wording to track the source more closely, e.g. \"after tests found troubling problems with them,\" unless a source snippet explicitly supports \"unsafe.\"",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: \"Retailers just pulled AI toys from shelves after tests found them unsafe for kids.\" The only source (AP: \"Major US retailers pull AI chatbot toys after troubling consumer tests\") says tests were \"troubling,\" not that they \"found them unsafe for kids.\" The phrase asserts a specific safety conclusion the source snippet does not confirm.",
+          "suggestion": "Change to match the source's wording, e.g. \"Retailers just pulled AI toys from shelves after troubling tests\" instead of asserting the toys were definitively found 'unsafe for kids.'",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

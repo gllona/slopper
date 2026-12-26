@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Fails: the floating, unattached controller and front-facing 'arms up' pose undercut the core 'distracted gamer' gag, and the layout closely repeats a recent slopper (arms-up robot, OFFLINE building, three-column staging).",
+        "revisionNotes": [
+          "Robot's hands are empty and raised (mood: surprised, arms: up); reattach the controller prop so it sits inside the robot's hands, and switch pose to a seated/leaning 'holding' stance so it reads as actively playing, not cheering.",
+          "Turn the robot's body to face the game-screen/away from the building, per brief's 'back turned to the building it was supposed to be attacking' — right now it faces front like a mascot, losing the distraction beat.",
+          "Redesign the game-screen raw shape so the squares read as stacked falling blocks (offset column of rects) instead of scattered abstract squares, which are illegible at small size.",
+          "The faint map grid sits directly behind the robot's head, overlapping the floating controller and game-screen — drop its opacity further or shift its offset so it doesn't compete with the game-screen focal prop.",
+          "Give the official a visible stamp prop and a pressing-down arm pose onto the REVIEW document on the podium; currently REVIEW reads as a speech bubble by the head and the stamping action isn't legible.",
+          "This three-zone layout (center robot with arms up, OFFLINE tag on a left building) closely echoes the top-left image in the recent set — change the robot's pose/scale or stagger the zone heights for more separation."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"official\" (human) was moved -16 px, 0 px to stay inside the artboard",
+          "\"official\" extends outside the safe area in the final frame (x 793…1068, y 480…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The concept (AI distracted by a video game instead of attacking) is coherent but under-executed: the official's arm clips the safe area, the REVIEW label garbles over the podium, the controller/game are too small or merged into the robot's body, and the composition closely echoes a recent slopper's OFFLINE-building layout — average falls below the pass bar.",
+        "revisionNotes": [
+          "Official's \"point\" pose sends the arm off the right edge of the canvas (lint-flagged x793–1068) — switch to a stamping pose so the arm comes down onto the podium's paper instead of reaching past the safe area.",
+          "REVIEW label collides with the podium and the official's torso, rendering as garbled/doubled text — move it onto the podium's paper insert and keep it clear of the body outline.",
+          "Controller is nested at scale 0.45 right against the robot's chest, reading as a built-in display rather than a held controller — push the offset out to ~65px and bump scale to ~0.55 so hands and controller read separately.",
+          "Game-screen (falling blocks) is too small and low-contrast to register at a glance — scale up from 0.5 to ~0.7 and nudge it clear of the antenna so the block pattern is legible.",
+          "This building+OFFLINE+robot-in-front layout is nearly a repeat of a recent slopper (top-left thumbnail) — vary the building silhouette or siren placement, and raise the horizon from 0.78 to fill the empty upper sky.",
+          "Background map sits at opacity 0.08, essentially invisible — raise to ~0.18–0.2 so the shaded-states detail actually reads as part of the joke."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"official\" (human) was moved -14 px, 0 px to stay inside the artboard"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The cast is correctly chosen (robot for the AI, human for the official) and the palette is clean, but the central gag doesn't land: the robot faces the viewer instead of being absorbed in the floating, disconnected game screen, the map overlaps the roofline at the top, the official's arm looks like a rendering glitch, and the bottom half of the frame sits empty — this doesn't clear the bar yet.",
+        "revisionNotes": [
+          "Turn the robot's head/body toward the game-screen prop (currently it faces forward, smiling at the viewer) so the 'distracted from the attack' beat reads instantly; move the screen to eye-line, touching its hands, not floating above and to the side.",
+          "The map at the top overlaps the building roof and robot antenna and reads as a picture frame, not a background map; drop its scale further, push it to y~0.05-0.08 clear of other silhouettes, and lower opacity so it stays a faint backdrop per the brief.",
+          "Raise the horizon (currently 0.62) or add a ground prop in the lower half; nearly half the square is flat empty color with all four cast members crowded into the top third.",
+          "Official's arm reads as a stray long tube stretching into empty space; shorten the reach or switch the pose so the hand lands on the REVIEW podium (a stamping gesture), matching the brief's 'stamping a document'.",
+          "Reposition the controller prop so it sits cleanly in the robot's hand rather than overlapping its hip/leg.",
+          "Robot should have its back toward the building per the brief (it was supposed to be attacking it); right now it faces the viewer head-on, losing that part of the joke."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    }
+  ]
+}

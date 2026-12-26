@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 4,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The outnumbered-crowd beat on the right reads clearly, but a half-empty top, an unconnected 'held' HALT tag, a nearly invisible scaffold, and a blueprint split-composition very close to recent pieces pull the average just under passing.",
+        "revisionNotes": [
+          "Fill the empty top ~40% of the frame: raise the courthouse and scaffold group and the crowd grid toward y=0.5, or add a skyline/roofline detail so the canvas doesn't read as half-empty.",
+          "Give the official's HALT tag a visible stem or have the hands actually grip it — right now the arms are raised in a 'cheer' pose with the tag floating unconnected above the head, which reads as celebrating, not halting.",
+          "Make the scaffold more visible around the AI robot (currently just two thin lines nearly hidden behind the body) so it clearly reads as 'half-built under construction', not a finished standing robot.",
+          "Scale up or add a small cupola/sign to the courthouse shape (currently a tiny house-like icon at 0.55 scale, far-left) so it reads unmistakably as a courthouse rather than a shed.",
+          "This split-screen-with-vertical-divider + blueprint palette is very close to the recent 'RULES' and 'Awards Season' pieces; vary the divider treatment or palette accent to stand apart from recent output.",
+          "The robot-crowd-vs-lone-human grid on the right is the strongest beat — keep it, but consider breaking the rigid 3x3 grid slightly so it doesn't look like a repeated stamp."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"skyline\" extends outside the safe area in the final frame (x 0…1080, y 141…306)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The split-screen idea and correct human/robot casting work, but the courthouse renders as an unrecognizable striped silo with a crane hook, and the \"crowd\" is too sparsely scattered to sell \"outnumbered\" — combined with a well-worn blueprint palette, this isn't ready to publish.",
+        "revisionNotes": [
+          "Rebuild the \"courthouse\" raw-shape: as rendered it reads as a striped silo with a crane hook on top, not a building with a pediment and columns — the phrase's \"courts\" needs this to be unmistakable at a glance.",
+          "Tighten the crowd (crowd1–crowd8): they're scattered with large gaps, which reads as a sparse scatter rather than a street \"filled almost entirely\" with robots — pull them closer together and let a couple overlap slightly for density.",
+          "Scale \"lone-human\" down relative to the crowd robots (currently similar size/pose) or add a distinct color/pose so the one human reads instantly as dwarfed, not just another figure in the row.",
+          "Fix the skyline overflow flagged by lint (extends outside safe area y 141–306) by trimming building heights or nudging the group down a few px.",
+          "Blueprint style with navy/yellow accents has appeared repeatedly in recent sloppers (frames 4, 6, 9) — vary the accent color or add a distinguishing texture so this one doesn't read as a repeat."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 4,
+          "composition": 3,
+          "style": 5,
+          "polish": 3,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "A clean, correctly-cast blueprint diptych that reads the joke in a few seconds, but a hand/robot overlap, an undersized divider stub, and a device/palette that closely echoes a very recent slopper keep it from being a strong pass.",
+        "revisionNotes": [
+          "The official's hand circle overlaps/pokes the robot's antenna ball on the scaffold - pull the arm back or angle it down so the point gesture doesn't collide with the robot's face.",
+          "The vertical divider ('seam-mark') is only a short tick near the bottom (x=0.55, y=0.8, height 140px) instead of a full-height line as the brief called for; extend it from the skyline to the bottom edge so the two-scene split reads instantly.",
+          "The scaffold's top two-thirds are empty cross-braced frame above the small robot; add a partial second tier or girder fill so 'half-built AI system' reads without relying on the alt text.",
+          "The blueprint palette, single yellow accent sign, and 'crowd of identical robots dwarfing one human' device closely echo a recent slopper (Awards Season); vary the crowd arrangement or accent placement for more novelty.",
+          "The HALT sign floats on its own post behind the official rather than in a raised hand, reading as a freestanding yard sign - route the pole into his raised hand so he's clearly holding it."
+        ]
+      },
+      "average": 3.86,
+      "passed": true
+    }
+  ]
+}

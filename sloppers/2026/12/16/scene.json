@@ -1,0 +1,334 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {
+    "type": "sky-ground",
+    "horizon": 0.42,
+    "color": "bg",
+    "color2": "paper"
+  },
+  "elements": [
+    {
+      "id": "skyline",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.16
+      },
+      "scale": 1,
+      "props": {
+        "width": 960,
+        "height": 160
+      },
+      "svg": "<line class=\"r-thin\" x1=\"10\" y1=\"150\" x2=\"950\" y2=\"150\"/><rect class=\"r-thin\" x=\"30\" y=\"70\" width=\"70\" height=\"80\"/><rect class=\"r-thin\" x=\"130\" y=\"40\" width=\"55\" height=\"110\"/><rect class=\"r-thin\" x=\"210\" y=\"85\" width=\"85\" height=\"65\"/><rect class=\"r-thin\" x=\"330\" y=\"55\" width=\"60\" height=\"95\"/><rect class=\"r-thin\" x=\"420\" y=\"90\" width=\"100\" height=\"60\"/><rect class=\"r-thin\" x=\"560\" y=\"45\" width=\"58\" height=\"105\"/><rect class=\"r-thin\" x=\"650\" y=\"80\" width=\"78\" height=\"70\"/><rect class=\"r-thin\" x=\"760\" y=\"60\" width=\"55\" height=\"90\"/><line class=\"r-thin\" x1=\"65\" y1=\"70\" x2=\"65\" y2=\"45\"/><line class=\"r-thin\" x1=\"157\" y1=\"40\" x2=\"157\" y2=\"15\"/>"
+    },
+    {
+      "id": "courthouse",
+      "component": "raw",
+      "at": {
+        "x": 0.14,
+        "y": 0.74
+      },
+      "scale": 1,
+      "props": {
+        "width": 180,
+        "height": 320
+      },
+      "svg": "<line class=\"r-line\" x1=\"90\" y1=\"15\" x2=\"90\" y2=\"55\"/><polygon class=\"r-line\" points=\"90,15 90,28 106,21\"/><polygon class=\"r-body\" points=\"90,55 18,112 162,112\"/><rect class=\"r-body\" x=\"18\" y=\"112\" width=\"144\" height=\"14\"/><rect class=\"r-body\" x=\"34\" y=\"126\" width=\"16\" height=\"144\"/><rect class=\"r-body\" x=\"66\" y=\"126\" width=\"16\" height=\"144\"/><rect class=\"r-body\" x=\"98\" y=\"126\" width=\"16\" height=\"144\"/><rect class=\"r-body\" x=\"130\" y=\"126\" width=\"16\" height=\"144\"/><rect class=\"r-body\" x=\"18\" y=\"270\" width=\"144\" height=\"14\"/><rect class=\"r-body\" x=\"8\" y=\"284\" width=\"164\" height=\"14\"/>"
+    },
+    {
+      "id": "scaffold",
+      "component": "raw",
+      "at": {
+        "x": 0.44,
+        "y": 0.647
+      },
+      "scale": 1,
+      "props": {
+        "width": 190,
+        "height": 460
+      },
+      "svg": "<line class=\"r-line\" x1=\"25\" y1=\"20\" x2=\"25\" y2=\"460\"/><line class=\"r-line\" x1=\"165\" y1=\"20\" x2=\"165\" y2=\"460\"/><line class=\"r-line\" x1=\"25\" y1=\"20\" x2=\"165\" y2=\"20\"/><line class=\"r-line\" x1=\"25\" y1=\"130\" x2=\"165\" y2=\"130\"/><line class=\"r-line\" x1=\"25\" y1=\"240\" x2=\"165\" y2=\"240\"/><line class=\"r-line\" x1=\"25\" y1=\"350\" x2=\"165\" y2=\"350\"/><line class=\"r-line\" x1=\"25\" y1=\"460\" x2=\"165\" y2=\"460\"/><line class=\"r-thin\" x1=\"25\" y1=\"20\" x2=\"165\" y2=\"130\"/><line class=\"r-thin\" x1=\"165\" y1=\"20\" x2=\"25\" y2=\"130\"/><line class=\"r-thin\" x1=\"25\" y1=\"240\" x2=\"165\" y2=\"350\"/><line class=\"r-thin\" x1=\"165\" y1=\"240\" x2=\"25\" y2=\"350\"/>"
+    },
+    {
+      "id": "ai-robot",
+      "component": "robot",
+      "at": {
+        "x": 0.44,
+        "y": 0.86
+      },
+      "scale": 0.5,
+      "props": {
+        "mood": "worried",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "official",
+      "component": "human",
+      "at": {
+        "x": 0.265,
+        "y": 0.86
+      },
+      "scale": 0.75,
+      "props": {
+        "mood": "neutral",
+        "pose": "point",
+        "holds": "none",
+        "color": "body"
+      }
+    },
+    {
+      "id": "halt-label",
+      "component": "label",
+      "attachTo": "official",
+      "side": "top",
+      "offset": [
+        0,
+        -15
+      ],
+      "scale": 1,
+      "props": {
+        "text": "HALT",
+        "size": "lg",
+        "kind": "sign",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "seam-mark",
+      "component": "raw",
+      "at": {
+        "x": 0.55,
+        "y": 0.8
+      },
+      "scale": 1,
+      "props": {
+        "width": 40,
+        "height": 140
+      },
+      "svg": "<line class=\"r-thin\" x1=\"20\" y1=\"0\" x2=\"20\" y2=\"140\"/><line class=\"r-thin\" x1=\"5\" y1=\"0\" x2=\"35\" y2=\"0\"/><line class=\"r-thin\" x1=\"5\" y1=\"140\" x2=\"35\" y2=\"140\"/><circle class=\"r-ink\" cx=\"20\" cy=\"70\" r=\"4\"/>"
+    },
+    {
+      "id": "crowd1",
+      "component": "robot",
+      "at": {
+        "x": 0.615,
+        "y": 0.595
+      },
+      "scale": 0.22,
+      "rotate": -3,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd2",
+      "component": "robot",
+      "at": {
+        "x": 0.675,
+        "y": 0.595
+      },
+      "scale": 0.22,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd3",
+      "component": "robot",
+      "at": {
+        "x": 0.735,
+        "y": 0.6
+      },
+      "scale": 0.23,
+      "rotate": 2,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd4",
+      "component": "robot",
+      "at": {
+        "x": 0.795,
+        "y": 0.595
+      },
+      "scale": 0.22,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd5",
+      "component": "robot",
+      "at": {
+        "x": 0.855,
+        "y": 0.6
+      },
+      "scale": 0.23,
+      "rotate": -2,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd6",
+      "component": "robot",
+      "at": {
+        "x": 0.645,
+        "y": 0.705
+      },
+      "scale": 0.26,
+      "rotate": 3,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd7",
+      "component": "robot",
+      "at": {
+        "x": 0.705,
+        "y": 0.7
+      },
+      "scale": 0.25,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd8",
+      "component": "robot",
+      "at": {
+        "x": 0.765,
+        "y": 0.705
+      },
+      "scale": 0.26,
+      "rotate": -3,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd9",
+      "component": "robot",
+      "at": {
+        "x": 0.825,
+        "y": 0.7
+      },
+      "scale": 0.25,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd10",
+      "component": "robot",
+      "at": {
+        "x": 0.675,
+        "y": 0.82
+      },
+      "scale": 0.31,
+      "rotate": -2,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd11",
+      "component": "robot",
+      "at": {
+        "x": 0.735,
+        "y": 0.815
+      },
+      "scale": 0.3,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd12",
+      "component": "robot",
+      "at": {
+        "x": 0.795,
+        "y": 0.82
+      },
+      "scale": 0.31,
+      "rotate": 3,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "crowd13",
+      "component": "robot",
+      "at": {
+        "x": 0.855,
+        "y": 0.815
+      },
+      "scale": 0.3,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "lone-human",
+      "component": "human",
+      "at": {
+        "x": 0.765,
+        "y": 0.77
+      },
+      "scale": 0.15,
+      "props": {
+        "mood": "worried",
+        "pose": "shrug",
+        "holds": "none",
+        "color": "body",
+        "kind": "adult"
+      }
+    }
+  ],
+  "alt": "A government official holds up a HALT sign toward a small worried robot on a construction scaffold beside a courthouse with a pediment, columns, and steps. Across a dividing mark, a tightly packed street of small identical robots fills the frame, with one tiny human squeezed among them, clearly dwarfed."
+}

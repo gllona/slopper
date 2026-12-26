@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-02",
+  "number": 64,
+  "mode": "fresh",
+  "motto": "Confessions And Complaints",
+  "phrase": "A chip maker's chief admitted to a security lapse during a marathon Capitol Hill hearing. The same week, parents sued a search giant over AI in their children's schools.",
+  "phraseAlternatives": [
+    "A chip maker's chief admitted to mistakes during a twelve-hour hearing. The same week, parents sued a search giant over AI in their children's classrooms.",
+    "Lawmakers grilled a chip maker's chief for hours over a security lapse. Elsewhere, a search giant was sued over AI in schools.",
+    "One chief confessed to mistakes under a hearing-room spotlight. Another company got sued for putting AI in children's schools."
+  ],
+  "alt": "Split scene: on the left a worried person stands behind a podium under a speech bubble reading mistakes were made, fully inside the frame. On the right a small robot peeks from a school doorway while a parent stands outside holding up a sign tagged lawsuit.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 3,
+    "safety": 3,
+    "society": 3,
+    "education": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 2
+  },
+  "storylines": [
+    "nvidia-spy-case",
+    "google-school-ai-overviews-backlash",
+    "ai-national-emergency-call",
+    "instagram-ai-label-crackdown",
+    "canada-ai-cyberattack-website-outage",
+    "ai-claims-riemann-proof"
+  ],
+  "topStories": [
+    {
+      "title": "Chip maker's CEO faces marathon Capitol Hill hearing over a security lapse",
+      "itemIds": [
+        "feeds:53967b6ffc13",
+        "feeds:95572030daea",
+        "feeds:2d772be5ea22",
+        "feeds:b7c0f8ac0036"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "Parents sue a search giant over AI in schools, lawmakers demand federal probe",
+      "itemIds": [
+        "gdelt:0be34dbdc877",
+        "gdelt:7c21f8eb774b",
+        "gdelt:06b5fd879e00",
+        "gdelt:7793c630e8c4"
+      ],
+      "dimensions": [
+        "education",
+        "law",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "google-school-ai-overviews-backlash"
+    },
+    {
+      "title": "A senator declares AI a 'national emergency' amid Capitol Hill hearings",
+      "itemIds": [
+        "feeds:200523ad9b33",
+        "gdelt:7d5fda47cbe5"
+      ],
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-national-emergency-call"
+    },
+    {
+      "title": "A social platform expands its crackdown on unlabeled realistic AI content",
+      "itemIds": [
+        "feeds:5a6bfd94e44a",
+        "feeds:2a708e0db308"
+      ],
+      "dimensions": [
+        "society",
+        "policy",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "instagram-ai-label-crackdown"
+    },
+    {
+      "title": "A government warns public sites may go offline after a large AI-linked breach",
+      "itemIds": [
+        "feeds:1ce354652e4f"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "canada-ai-cyberattack-website-outage"
+    },
+    {
+      "title": "Institute unsure an AI-assisted mathematician can claim a math prize",
+      "itemIds": [
+        "feeds:74a5e566b046"
+      ],
+      "dimensions": [
+        "science",
+        "society",
+        "capabilities"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-claims-riemann-proof"
+    }
+  ],
+  "brief": {
+    "concept": "The same week a chip-company chief admits to mistakes behind a hearing-room podium, a search giant is sued by parents for putting AI in their children's schools.",
+    "metaphor": "Two kinds of accountability theater: one plays out behind a hearing-room podium, the other outside a school gate.",
+    "cast": [
+      {
+        "who": "a chip company's chief standing at a hearing-room podium, hands raised",
+        "kind": "person"
+      },
+      {
+        "who": "a row of human lawmakers seated at a long table across from the podium",
+        "kind": "person"
+      },
+      {
+        "who": "a speech bubble above the chief reading 'mistakes were made'",
+        "kind": "object"
+      },
+      {
+        "who": "a school building with its gate open",
+        "kind": "institution"
+      },
+      {
+        "who": "a small round AI robot peeking out of the school doorway",
+        "kind": "ai"
+      },
+      {
+        "who": "a human parent standing outside the school gate holding a paper stamped 'LAWSUIT'",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split scene. Left half: a hearing room with the chief at a podium, hands raised, a speech bubble reading 'mistakes were made' above him, and a row of lawmakers at a table watching. Right half: a school gate with a small AI robot peeking from the doorway and a parent outside holding a paper stamped 'LAWSUIT'. Flat riso shapes in blue and fluorescent pink, thick outlines, warm cream paper grain.",
+    "artType": "static",
+    "alt": "On one side, a company chief raises his hands at a hearing-room podium under a speech bubble reading mistakes were made, while lawmakers watch from a table. On the other side, a small AI robot peeks from a school doorway while a parent stands outside holding a paper stamped lawsuit."
+  },
+  "sources": [
+    {
+      "id": "feeds:53967b6ffc13",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-02T16:55:23.000Z"
+    },
+    {
+      "id": "feeds:95572030daea",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-02T16:12:07.000Z"
+    },
+    {
+      "id": "feeds:2d772be5ea22",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-02T04:40:45.000Z"
+    },
+    {
+      "id": "gdelt:0be34dbdc877",
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "url": "https://www.wral.com/news/ap/a3b8f-google-faces-lawsuit-from-parents-over-ai-in-schools/",
+      "source": "gdelt",
+      "publisher": "wral.com",
+      "publishedAt": "2026-12-02T03:30:00.000Z"
+    },
+    {
+      "id": "gdelt:7793c630e8c4",
+      "title": "America youth are nothing more than a business opportunity : US parents sue Google over its AI push in explosive lawsuit",
+      "url": "https://economictimes.indiatimes.com/world/us/americas-youth-are-nothing-more-than-a-business-opportunity-us-parents-sue-google-over-its-ai-push-in-explosive-lawsuit/articleshow/136359123.cms",
+      "source": "gdelt",
+      "publisher": "economictimes.indiatimes.com",
+      "publishedAt": "2026-12-02T06:30:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 2.57,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "revise"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-03T14:21:53.479Z"
+}

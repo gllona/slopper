@@ -1,0 +1,206 @@
+{
+  "topStories": [
+    {
+      "title": "Drug Companies Pay Doctors $500 An Hour For AI Clones Of Themselves",
+      "itemIds": [
+        "feeds:c3d57bb15614",
+        "feeds:7c59c352fde8"
+      ],
+      "dimensions": [
+        "labor",
+        "society",
+        "law"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-doctor-clone-economy"
+    },
+    {
+      "title": "Pay Algorithms Destabilize Nursing Wages",
+      "itemIds": [
+        "hackernews:f808e3f16b8d"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "algorithmic-wage-nursing"
+    },
+    {
+      "title": "AI Labs Prop Up Risky Datacenter Financing Deals",
+      "itemIds": [
+        "techmeme:8b090dd1f85d",
+        "techmeme:c2e3482d6e5e",
+        "techmeme:8802561fb3e6",
+        "hackernews:8f6ced94dcc2"
+      ],
+      "dimensions": [
+        "industry",
+        "policy",
+        "planet"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-datacenter-financial-engineering"
+    },
+    {
+      "title": "Google, OpenAI, And Apple All Push New AI Agents The Same Day",
+      "itemIds": [
+        "feeds:2c8bc5157456",
+        "feeds:aa149d83f937",
+        "feeds:3a679e817f10",
+        "feeds:2ee69351b67c",
+        "feeds:c924ad84290f",
+        "feeds:70d8d7603377"
+      ],
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-agents-for-daily-life"
+    },
+    {
+      "title": "Florida Attorney General Investigates Meta's AI Agent Over Private Message Access",
+      "itemIds": [
+        "techmeme:db2c2fe71fbb"
+      ],
+      "dimensions": [
+        "law",
+        "safety",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "meta-muse-uk-regulator-standoff"
+    },
+    {
+      "title": "AI-Blamed Cyberattack Wave Reaches Federal Agencies Including NASA",
+      "itemIds": [
+        "gdelt:cc08f17db128",
+        "gdelt:f558c1abd95f",
+        "gdelt:718d3b9d8083",
+        "gdelt:02f1110808d1"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "us-state-ai-cyberattack-emergency"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-doctor-clone-economy",
+      "title": "Drug Companies Pay Doctors To Build AI Clones Of Themselves",
+      "dimensions": [
+        "labor",
+        "society",
+        "law"
+      ],
+      "motifs": [
+        "a human doctor standing beside an identical robot double",
+        "a stack of cash sliding toward a cloned speech bubble",
+        "a company building listening to a chatbot wearing a stethoscope"
+      ]
+    },
+    {
+      "id": "algorithmic-wage-nursing",
+      "title": "Pay Algorithms Destabilize Nursing Wages",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a nurse holding a shift schedule whose numbers keep changing",
+        "a wage meter flickering between high and low on a hospital wall",
+        "a scheduling app assigning a nurse's pay like a spinning wheel"
+      ]
+    },
+    {
+      "id": "ai-datacenter-financial-engineering",
+      "title": "AI Labs Prop Up Risky Datacenter Debt",
+      "dimensions": [
+        "industry",
+        "policy",
+        "planet"
+      ],
+      "motifs": [
+        "an AI lab's hand propping up a wobbling stack of bond papers",
+        "a datacenter building roped together with company IOUs",
+        "a vault door with a junk-bond label swinging loose"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "placeholder",
+  "motto": "Two Rates For Health Care",
+  "phrase": "Drug companies pay doctors $500 an hour to build AI clones of themselves. Nursing algorithms, meanwhile, decide what real nurses earn, shift by shift.",
+  "phraseAlternatives": [
+    "AI clones of doctors now earn $500 an hour in consulting fees. The algorithms that set nurses' pay are not nearly so generous.",
+    "One kind of health worker gets paid well to be copied by AI. Another kind gets paid differently every shift, by an algorithm.",
+    "Doctors can rent out an AI copy of themselves for market research. Nurses, meanwhile, are finding out what an algorithm thinks they're worth."
+  ],
+  "brief": {
+    "concept": "A doctor stands beside an identical AI robot double being paid handsomely for shared opinions, while across the frame a nurse watches her own pay flicker unpredictably on a wall meter controlled by an algorithm.",
+    "metaphor": "AI pays generously to copy the privileged and unevenly to schedule the essential.",
+    "cast": [
+      {
+        "who": "a human doctor",
+        "kind": "person"
+      },
+      {
+        "who": "an identical robot double of the doctor, same pose",
+        "kind": "ai"
+      },
+      {
+        "who": "a company building holding out a stack of cash",
+        "kind": "institution"
+      },
+      {
+        "who": "a human nurse standing beneath a wall meter",
+        "kind": "person"
+      },
+      {
+        "who": "a wall-mounted pay meter with a wavering needle",
+        "kind": "object"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Split frame. Left half: a human doctor and an identical robot double stand side by side making the same gesture, while a company building beside them holds out a stack of cash labeled '$500/HR'. Right half: a human nurse stands under a wall-mounted meter whose needle swings between a high and a low mark. A thin vertical line divides the two halves. Keep it to about four shapes per side, flat paper-cutout layers, soft shadows, no more than six words of on-image text.",
+    "artType": "static",
+    "alt": "On the left, a doctor stands beside an identical robot double as a building hands them cash marked $500 an hour. On the right, a nurse watches a wall meter's needle swing up and down on its own."
+  },
+  "sourceIds": [
+    "feeds:c3d57bb15614",
+    "feeds:7c59c352fde8",
+    "hackernews:f808e3f16b8d"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 3,
+    "policy": 2,
+    "law": 2,
+    "safety": 2,
+    "society": 3,
+    "planet": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

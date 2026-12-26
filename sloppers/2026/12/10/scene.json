@@ -1,0 +1,129 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "labelseason",
+      "component": "label",
+      "at": {
+        "x": 0.5,
+        "y": 0.09
+      },
+      "scale": 1,
+      "props": {
+        "text": "Awards Season",
+        "size": "md",
+        "kind": "tag",
+        "color": "paper"
+      }
+    },
+    {
+      "id": "exec",
+      "component": "human",
+      "at": {
+        "x": 0.1713,
+        "y": 0.78
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "proud",
+        "pose": "cheer"
+      }
+    },
+    {
+      "id": "trophy",
+      "component": "raw",
+      "attachTo": "exec",
+      "side": "top",
+      "scale": 0.55,
+      "props": {
+        "width": 90,
+        "height": 95
+      },
+      "svg": "<path class=\"r-accent\" d=\"M10,10 H80 L65,55 H25 Z\"/><rect class=\"r-accent\" x=\"40\" y=\"55\" width=\"10\" height=\"18\"/><rect class=\"r-accent\" x=\"23\" y=\"73\" width=\"44\" height=\"12\"/>"
+    },
+    {
+      "id": "bigshot",
+      "component": "label",
+      "attachTo": "trophy",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "Big Shot",
+        "size": "sm",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "robota",
+      "component": "robot",
+      "at": {
+        "x": 0.3843,
+        "y": 0.78
+      },
+      "scale": 0.65,
+      "props": {
+        "mood": "neutral"
+      }
+    },
+    {
+      "id": "robotb",
+      "component": "robot",
+      "at": {
+        "x": 0.5833,
+        "y": 0.78
+      },
+      "scale": 0.65,
+      "props": {
+        "mood": "neutral"
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "raw",
+      "at": {
+        "x": 0.4838,
+        "y": 0.25
+      },
+      "scale": 1,
+      "props": {
+        "width": 340,
+        "height": 220
+      },
+      "svg": "<rect class=\"r-body\" x=\"20\" y=\"10\" width=\"300\" height=\"150\" rx=\"28\"/><path class=\"r-body\" d=\"M70,158 L50,200 L95,158 Z\"/><path class=\"r-body\" d=\"M270,158 L290,200 L245,158 Z\"/><path class=\"r-line\" d=\"M55,55 L85,75\"/><path class=\"r-line\" d=\"M105,50 L100,85\"/><circle class=\"r-ink\" cx=\"135\" cy=\"65\" r=\"6\"/><path class=\"r-line\" d=\"M165,45 L195,85 M195,45 L165,85\"/><circle class=\"r-ink\" cx=\"225\" cy=\"68\" r=\"6\"/><path class=\"r-line\" d=\"M250,50 Q265,75 285,50\"/><path class=\"r-line\" d=\"M95,105 L125,105\"/><circle class=\"r-ink\" cx=\"155\" cy=\"110\" r=\"5\"/><path class=\"r-line\" d=\"M180,95 L210,120\"/><path class=\"r-line\" d=\"M225,100 Q240,120 255,100\"/>"
+    },
+    {
+      "id": "researcher",
+      "component": "human",
+      "at": {
+        "x": 0.8056,
+        "y": 0.78
+      },
+      "scale": 0.5,
+      "flip": true,
+      "props": {
+        "mood": "surprised",
+        "pose": "shrug"
+      }
+    },
+    {
+      "id": "magnifier",
+      "component": "raw",
+      "attachTo": "researcher",
+      "side": "left",
+      "offset": [
+        -10,
+        -90
+      ],
+      "scale": 0.6,
+      "props": {
+        "width": 70,
+        "height": 110
+      },
+      "svg": "<circle class=\"r-line\" cx=\"35\" cy=\"30\" r=\"22\"/><line class=\"r-line\" x1=\"52\" y1=\"48\" x2=\"66\" y2=\"92\"/>"
+    }
+  ],
+  "alt": "A generic human figure, standing in for tech bosses honored this awards season, raises a glowing trophy tagged Big Shot under a spotlight. Nearby, two small robots share a speech bubble filled with scrambled, unreadable symbols, and a human researcher shrugs with a magnifying glass, unable to decode it."
+}
