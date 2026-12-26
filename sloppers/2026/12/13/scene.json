@@ -1,0 +1,176 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {
+    "type": "grid"
+  },
+  "elements": [
+    {
+      "id": "robot",
+      "component": "robot",
+      "at": {
+        "x": 0.15,
+        "y": 0.8
+      },
+      "scale": 0.68,
+      "props": {
+        "mood": "proud",
+        "arms": "up",
+        "color": "body"
+      }
+    },
+    {
+      "id": "manuscripts",
+      "component": "raw",
+      "attachTo": "robot",
+      "side": "right",
+      "offset": [
+        14,
+        -60
+      ],
+      "scale": 0.55,
+      "props": {
+        "width": 120,
+        "height": 90
+      },
+      "svg": "<rect class=\"r-paper\" x=\"10\" y=\"46\" width=\"90\" height=\"32\" rx=\"4\"/><rect class=\"r-paper\" x=\"16\" y=\"32\" width=\"90\" height=\"32\" rx=\"4\"/><rect class=\"r-body\" x=\"22\" y=\"18\" width=\"90\" height=\"32\" rx=\"4\"/><path class=\"r-line\" d=\"M40 34 L52 44 L78 16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+    },
+    {
+      "id": "verified-label",
+      "component": "label",
+      "attachTo": "manuscripts",
+      "side": "top",
+      "offset": [
+        0,
+        28
+      ],
+      "scale": 0.75,
+      "rotate": -8,
+      "props": {
+        "text": "VERIFIED",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "mathematician",
+      "component": "human",
+      "at": {
+        "x": 0.42,
+        "y": 0.8
+      },
+      "scale": 0.78,
+      "props": {
+        "mood": "neutral",
+        "pose": "point",
+        "color": "body"
+      }
+    },
+    {
+      "id": "chalkboard",
+      "component": "raw",
+      "attachTo": "mathematician",
+      "side": "top",
+      "offset": [
+        0,
+        -16
+      ],
+      "scale": 0.5,
+      "props": {
+        "width": 300,
+        "height": 200
+      },
+      "svg": "<rect class=\"r-body-alt\" x=\"8\" y=\"8\" width=\"284\" height=\"184\" rx=\"8\"/><rect class=\"r-paper\" x=\"22\" y=\"22\" width=\"256\" height=\"156\" rx=\"6\" opacity=\"0.15\"/><path class=\"r-line\" d=\"M40 120 Q80 70 120 120 T200 120\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"r-line\" d=\"M170 50 L205 100\" fill=\"none\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 20,
+        "height": 820
+      },
+      "svg": "<line class=\"r-thin\" x1=\"10\" y1=\"10\" x2=\"10\" y2=\"810\" stroke-dasharray=\"26 14\"/><line class=\"r-line\" x1=\"0\" y1=\"10\" x2=\"20\" y2=\"10\"/><line class=\"r-line\" x1=\"0\" y1=\"810\" x2=\"20\" y2=\"810\"/>"
+    },
+    {
+      "id": "student1",
+      "component": "human",
+      "at": {
+        "x": 0.61,
+        "y": 0.8
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "happy",
+        "pose": "sit",
+        "holds": "book",
+        "color": "body"
+      }
+    },
+    {
+      "id": "desk",
+      "component": "raw",
+      "at": {
+        "x": 0.6,
+        "y": 0.86
+      },
+      "scale": 1,
+      "props": {
+        "width": 140,
+        "height": 60
+      },
+      "svg": "<rect class=\"r-paper\" x=\"10\" y=\"14\" width=\"120\" height=\"16\" rx=\"4\"/><line class=\"r-line\" x1=\"24\" y1=\"30\" x2=\"24\" y2=\"54\"/><line class=\"r-line\" x1=\"116\" y1=\"30\" x2=\"116\" y2=\"54\"/>"
+    },
+    {
+      "id": "student2",
+      "component": "human",
+      "at": {
+        "x": 0.73,
+        "y": 0.8
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "worried",
+        "pose": "shrug",
+        "color": "body"
+      }
+    },
+    {
+      "id": "door",
+      "component": "raw",
+      "at": {
+        "x": 0.84,
+        "y": 0.78
+      },
+      "scale": 0.65,
+      "props": {
+        "width": 90,
+        "height": 260
+      },
+      "svg": "<rect class=\"r-body-alt\" x=\"5\" y=\"5\" width=\"80\" height=\"250\" rx=\"6\"/><rect class=\"r-paper\" x=\"15\" y=\"15\" width=\"55\" height=\"230\" rx=\"4\" transform=\"rotate(-30 15 245)\"/><path class=\"r-line\" d=\"M70 230 L90 240 L70 250 Z\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+    },
+    {
+      "id": "record-label",
+      "component": "label",
+      "attachTo": "door",
+      "side": "top",
+      "offset": [
+        0,
+        -16
+      ],
+      "scale": 0.85,
+      "props": {
+        "text": "RECORD",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A blueprint-style split scene: on the left a small robot raises its arms beside a VERIFIED stamped stack of papers next to a mathematician pointing at a chalkboard equation; a thin dashed centerline divides the frame; on the right a seated student works at a lone desk while a second student stands with no desk of their own, next to a propped-open door tagged RECORD."
+}
