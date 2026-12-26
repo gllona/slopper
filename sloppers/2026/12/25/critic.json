@@ -1,0 +1,98 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"lab\" extends outside the safe area in the final frame (x 45…387, y 486…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The style is polished but the actual joke never arrives: the molecule ribbon, the plucked/highlighted molecule, and the box the researcher should carry are all missing, so the frame shows little more than a person and a robot standing next to a trash can with no visible deletion happening.",
+        "revisionNotes": [
+          "Restore the molecule ribbon and falling-molecule beat: scene calls for a ribbon of molecule icons above the bot (x0.7,y0.32) with one molecule (x0.8,y0.574) highlighted yellow and dropping into the bin (x0.86,y0.71) — none of this is in the frame, so the punchline is missing.",
+          "Give the researcher the box prop (attachTo researcher, right side) — hands are empty now, losing the 'quitting, carrying belongings' read.",
+          "Pose the researcher mid-walk with one glance back toward the lab, not standing still facing the robot; currently reads as two figures just standing in a row.",
+          "Pull the lab building fully inside the safe area and anchor it to the left third (x0.2) per the split composition; it currently clips at the left/bottom edges per the lint warning.",
+          "Swap the yellow dots on the robot's antenna/joints for the actual molecule ribbon + bin business; as drawn the yellow circles read as decorative lights, not data being deleted.",
+          "Differentiate from the recent navy-blueprint frame (HALT panel) with a lighter background tint or more grid detail so this doesn't read as a near-repeat of the last blueprint slopper."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Correct cast and a clean blueprint style, but the two mirrored actions never actually happen: the researcher stands still instead of walking away, the robot's arms are down instead of plucking, and the molecule just floats near the bin instead of visibly dropping, so the dual metaphor doesn't read; it's also too close to a recent blueprint-styled piece. Fails.",
+        "revisionNotes": [
+          "Give the researcher an actual walking stride (one foot forward, slight lean) instead of a front-facing stand; right now nothing shows motion away from the lab.",
+          "Anchor the box directly into the researcher's hand at chest height; it currently floats as a disconnected icon between researcher and robot.",
+          "Pose the robot with one arm raised into the ribbon ('arms: one-up') to show it plucking the molecule; arms-down reads as passive, not mid-action.",
+          "Add a short dotted trajectory/arc from the floating molecule down into the bin opening so the drop is legible as the punchline, not just a floating shape.",
+          "Close the large empty gap between the ribbon (top) and the robot/bin (bottom); pull the ribbon down to ~y=0.45 so the right two-thirds reads as one grouped beat instead of three scattered props.",
+          "Drop the extra yellow accents on the robot's hands, feet, and antenna so the single highlighted molecule is the only yellow element, per the brief's 'one yellow highlight' instruction."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 4,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The robot-deletes-data half of the joke reads cleanly, but the quitting-researchers half doesn't land because the researcher just stands still with no visible box or departure motion, and the navy blueprint-grid treatment closely echoes a recent slopper, pulling the average below the pass bar.",
+        "revisionNotes": [
+          "Give the researcher a walking stride pose (bent legs, forward lean) with a glance-back head tilt instead of standing still — right now it reads as 'worried bystander by a server rack', not 'quitting and walking away'.",
+          "The box prop (attachTo researcher, offset [-5,-45]) isn't legible in the render — scale it up to ~1.3 and nudge its offset so the outline clears the body silhouette.",
+          "Move the researcher anchor left, closer to the lab (x~0.25-0.3 instead of 0.4), to open a visible gap between person and building that sells 'walking away' per the split composition.",
+          "The small device in the robot's raised left hand (yellow-button shape) reads ambiguous, almost like it's handing something to the researcher — restyle or drop it so both robot arms clearly focus on the molecule ribbon only.",
+          "Robot's left hand and researcher's right hand are nearly touching — add ~40-50px of gap so it doesn't read as the two holding hands or interacting directly.",
+          "Swap out the navy blueprint-grid treatment for a different value/background combo next time; a recent slopper already used the same blueprint-grid-plus-robot-plus-building look."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    }
+  ]
+}

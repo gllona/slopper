@@ -1,0 +1,128 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "lab",
+      "component": "datacenter",
+      "at": {
+        "x": 0.162,
+        "y": 0.78
+      },
+      "scale": 0.78,
+      "props": {
+        "racks": 2,
+        "lights": "on",
+        "steam": false,
+        "fans": false
+      }
+    },
+    {
+      "id": "researcher",
+      "component": "human",
+      "at": {
+        "x": 0.4,
+        "y": 0.78
+      },
+      "scale": 1,
+      "rotate": 6,
+      "flip": false,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "holds": "none",
+        "kind": "adult",
+        "color": "body"
+      }
+    },
+    {
+      "id": "box",
+      "component": "raw",
+      "attachTo": "researcher",
+      "side": "right",
+      "offset": [
+        -5,
+        -45
+      ],
+      "scale": 1,
+      "props": {
+        "width": 64,
+        "height": 50
+      },
+      "svg": "<rect x=\"6\" y=\"14\" width=\"52\" height=\"34\" class=\"r-body\"/><line x1=\"6\" y1=\"26\" x2=\"58\" y2=\"26\" class=\"r-line\"/><line x1=\"18\" y1=\"4\" x2=\"18\" y2=\"14\" class=\"r-line\"/><line x1=\"46\" y1=\"4\" x2=\"46\" y2=\"14\" class=\"r-line\"/>"
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": {
+        "x": 0.66,
+        "y": 0.78
+      },
+      "scale": 0.72,
+      "props": {
+        "mood": "neutral",
+        "arms": "up",
+        "antenna": false,
+        "color": "body"
+      }
+    },
+    {
+      "id": "ribbon",
+      "component": "raw",
+      "at": {
+        "x": 0.7,
+        "y": 0.45
+      },
+      "scale": 1,
+      "props": {
+        "width": 340,
+        "height": 70
+      },
+      "svg": "<line x1=\"10\" y1=\"35\" x2=\"330\" y2=\"35\" class=\"r-line\"/><circle cx=\"30\" cy=\"35\" r=\"16\" class=\"r-paper\"/><circle cx=\"100\" cy=\"35\" r=\"16\" class=\"r-paper\"/><circle cx=\"170\" cy=\"35\" r=\"16\" class=\"r-paper\"/><circle cx=\"240\" cy=\"35\" r=\"16\" class=\"r-paper\"/><circle cx=\"310\" cy=\"35\" r=\"16\" class=\"r-thin\"/>"
+    },
+    {
+      "id": "molecule",
+      "component": "raw",
+      "at": {
+        "x": 0.745,
+        "y": 0.565
+      },
+      "scale": 1,
+      "props": {
+        "width": 70,
+        "height": 70
+      },
+      "svg": "<line x1=\"35\" y1=\"35\" x2=\"15\" y2=\"18\" class=\"r-line\"/><line x1=\"35\" y1=\"35\" x2=\"55\" y2=\"18\" class=\"r-line\"/><line x1=\"35\" y1=\"35\" x2=\"35\" y2=\"58\" class=\"r-line\"/><circle cx=\"35\" cy=\"35\" r=\"17\" class=\"r-accent\"/><circle cx=\"15\" cy=\"18\" r=\"9\" class=\"r-accent\"/><circle cx=\"55\" cy=\"18\" r=\"9\" class=\"r-accent\"/><circle cx=\"35\" cy=\"58\" r=\"9\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "trajectory",
+      "component": "raw",
+      "at": {
+        "x": 0.802,
+        "y": 0.587
+      },
+      "scale": 1,
+      "props": {
+        "width": 160,
+        "height": 60
+      },
+      "svg": "<path d=\"M18,42 Q80,75 142,19\" class=\"r-line\" fill=\"none\" stroke-dasharray=\"8 8\"/>"
+    },
+    {
+      "id": "bin",
+      "component": "raw",
+      "at": {
+        "x": 0.86,
+        "y": 0.715
+      },
+      "scale": 1,
+      "props": {
+        "width": 130,
+        "height": 150
+      },
+      "svg": "<path d=\"M18 28 L112 28 L98 132 L32 132 Z\" class=\"r-body\"/><line x1=\"16\" y1=\"28\" x2=\"114\" y2=\"28\" class=\"r-line\"/><line x1=\"46\" y1=\"40\" x2=\"43\" y2=\"120\" class=\"r-thin\"/><line x1=\"84\" y1=\"40\" x2=\"87\" y2=\"120\" class=\"r-thin\"/>"
+    }
+  ],
+  "alt": "A researcher mid-stride leans forward walking away from a lab, a small box held right at chest height. Nearby, a robot reaches one arm up into a row of molecule icons with one slot empty; the plucked molecule, highlighted yellow, follows a dotted arc down into a waste bin below."
+}
