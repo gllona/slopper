@@ -1,0 +1,191 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": "center",
+      "scale": 1,
+      "props": {
+        "width": 6,
+        "height": 900
+      },
+      "svg": "<rect class=\"r-ink\" x=\"0\" y=\"0\" width=\"6\" height=\"900\" rx=\"2\" />"
+    },
+    {
+      "id": "lab",
+      "component": "datacenter",
+      "at": {
+        "x": 0.16,
+        "y": 0.78
+      },
+      "scale": 0.75,
+      "props": {
+        "racks": 2,
+        "lights": "off",
+        "steam": false,
+        "fans": false
+      }
+    },
+    {
+      "id": "lock",
+      "component": "raw",
+      "attachTo": "lab",
+      "side": "top",
+      "scale": 0.75,
+      "rotate": -6,
+      "props": {
+        "width": 220,
+        "height": 200
+      },
+      "svg": "<rect class=\"r-shade\" x=\"120\" y=\"95\" width=\"90\" height=\"85\" rx=\"4\" /><line class=\"r-thin\" x1=\"135\" y1=\"115\" x2=\"195\" y2=\"115\" /><line class=\"r-thin\" x1=\"135\" y1=\"135\" x2=\"185\" y2=\"135\" /><line class=\"r-thin\" x1=\"135\" y1=\"155\" x2=\"195\" y2=\"155\" /><path class=\"r-line\" d=\"M85,95 L85,55 A25,25 0 0 1 135,55 L135,95\" /><rect class=\"r-accent\" x=\"55\" y=\"95\" width=\"110\" height=\"85\" rx=\"6\" /><circle class=\"r-ink\" cx=\"110\" cy=\"130\" r=\"9\" /><rect class=\"r-ink\" x=\"105\" y=\"137\" width=\"10\" height=\"20\" />"
+    },
+    {
+      "id": "tag",
+      "component": "label",
+      "attachTo": "lock",
+      "side": "bottom",
+      "scale": 0.75,
+      "props": {
+        "text": "SAFETY",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "outsider",
+      "component": "human",
+      "at": {
+        "x": 0.32,
+        "y": 0.78
+      },
+      "scale": 0.8,
+      "props": {
+        "mood": "worried",
+        "pose": "shrug",
+        "holds": "sign",
+        "color": "body"
+      }
+    },
+    {
+      "id": "controller",
+      "component": "human",
+      "at": {
+        "x": 0.74,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "exhausted",
+        "pose": "sit",
+        "holds": "none",
+        "color": "body"
+      }
+    },
+    {
+      "id": "console",
+      "component": "raw",
+      "attachTo": "controller",
+      "side": "left",
+      "offset": [
+        30,
+        50
+      ],
+      "scale": 0.8,
+      "props": {
+        "width": 140,
+        "height": 120
+      },
+      "svg": "<rect class=\"r-body\" x=\"5\" y=\"80\" width=\"130\" height=\"35\" rx=\"5\" /><circle class=\"r-line\" cx=\"25\" cy=\"97\" r=\"6\" /><circle class=\"r-line\" cx=\"115\" cy=\"97\" r=\"6\" /><rect class=\"r-body-alt\" x=\"35\" y=\"15\" width=\"70\" height=\"55\" rx=\"5\" /><line class=\"r-thin\" x1=\"45\" y1=\"32\" x2=\"95\" y2=\"32\" /><line class=\"r-thin\" x1=\"45\" y1=\"45\" x2=\"80\" y2=\"45\" />"
+    },
+    {
+      "id": "alert1",
+      "component": "speech-bubble",
+      "attachTo": "controller",
+      "side": "top",
+      "offset": [
+        -65,
+        15
+      ],
+      "scale": 1.1,
+      "props": {
+        "text": "!",
+        "kind": "shout",
+        "tail": "bottom",
+        "size": "sm"
+      }
+    },
+    {
+      "id": "alert2",
+      "component": "speech-bubble",
+      "attachTo": "controller",
+      "side": "top",
+      "offset": [
+        -20,
+        -25
+      ],
+      "scale": 1.1,
+      "props": {
+        "text": "!",
+        "kind": "shout",
+        "tail": "bottom",
+        "size": "sm"
+      }
+    },
+    {
+      "id": "alert3",
+      "component": "speech-bubble",
+      "attachTo": "controller",
+      "side": "top",
+      "offset": [
+        25,
+        15
+      ],
+      "scale": 1.1,
+      "props": {
+        "text": "!",
+        "kind": "shout",
+        "tail": "bottom",
+        "size": "sm"
+      }
+    },
+    {
+      "id": "alert4",
+      "component": "speech-bubble",
+      "attachTo": "controller",
+      "side": "top",
+      "offset": [
+        65,
+        -25
+      ],
+      "scale": 1.1,
+      "props": {
+        "text": "!",
+        "kind": "shout",
+        "tail": "bottom",
+        "size": "sm"
+      }
+    },
+    {
+      "id": "alert5",
+      "component": "speech-bubble",
+      "attachTo": "controller",
+      "side": "top",
+      "offset": [
+        0,
+        45
+      ],
+      "scale": 1.1,
+      "props": {
+        "text": "!",
+        "kind": "shout",
+        "tail": "bottom",
+        "size": "sm"
+      }
+    }
+  ],
+  "alt": "Blueprint-style split scene. Left: a plain building with a bolted yellow padlock over its door and a stack of papers peeking out beside it, while a worried person stands outside holding a blank sign. Right: a human air traffic controller sits at a plain desk console, head surrounded by a tight cluster of overlapping exclamation-mark alert bubbles."
+}

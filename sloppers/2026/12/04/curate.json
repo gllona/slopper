@@ -1,0 +1,202 @@
+{
+  "topStories": [
+    {
+      "title": "Nvidia CEO's bruising Senate hearing triggers stock slide and calls for prosecution",
+      "itemIds": [
+        "feeds:55e3298ef3c2",
+        "feeds:0924b22abc76",
+        "feeds:cc2b04bff32f",
+        "feeds:7d90f4cce3ee",
+        "feeds:ceee8b19609d",
+        "feeds:06b7fa4e9d8d",
+        "hackernews:d03e9bce06d8",
+        "hackernews:7c9b81b5ac3c"
+      ],
+      "dimensions": [
+        "industry",
+        "policy",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "A top cryptocurrency sinks to a two-year low on fears AI could crack encryption",
+      "itemIds": [
+        "feeds:4b62f5d70131",
+        "hackernews:22a6902ffd20",
+        "hackernews:98356b0beb3c",
+        "hackernews:8353aa64d63f",
+        "hackernews:430c650960e8"
+      ],
+      "dimensions": [
+        "safety",
+        "industry",
+        "science"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "AI toys for kids face extinction before Christmas",
+      "itemIds": [
+        "feeds:c180bbe9848c"
+      ],
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "amazon-ai-toy-safety-crackdown"
+    },
+    {
+      "title": "Tech giants sign 10 AI development principles after a royal meeting",
+      "itemIds": [
+        "feeds:ec9cafba6d8f"
+      ],
+      "dimensions": [
+        "policy",
+        "society",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-royal-principles-pact"
+    },
+    {
+      "title": "A bankrupt chatbot maker's data sale raises privacy fears for global users",
+      "itemIds": [
+        "feeds:c6f9f537aecf"
+      ],
+      "dimensions": [
+        "law",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "character-ai-data-auction-fight"
+    },
+    {
+      "title": "A delivery app discloses a data breach carried out using automated AI tools",
+      "itemIds": [
+        "feeds:dd973d177a05"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-enabled-data-breaches"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-royal-principles-pact",
+      "title": "Tech Companies Sign AI Development Principles After A Royal Meeting",
+      "dimensions": [
+        "policy",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "A round table where company buildings each sign a shared rulebook",
+        "Ten numbered promises stacked beside a castle silhouette",
+        "A handshake sealed under a crown-shaped stamp"
+      ]
+    },
+    {
+      "id": "ai-enabled-data-breaches",
+      "title": "Companies Disclose Data Breaches Carried Out With AI Tools",
+      "dimensions": [
+        "safety",
+        "society",
+        "law"
+      ],
+      "motifs": [
+        "A delivery app building with a cracked wall and data spilling out",
+        "A robot hand quietly picking a lock on a server rack",
+        "A notification letter stamped 'YOUR DATA WAS EXPOSED' sliding under a door"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "A chip maker's Senate-hearing fallout (stock slide, a senator calling for criminal prosecution) and a cryptocurrency's two-year-low crash on AI-encryption fears each score 18 (novelty2 x magnitude3 x breadth3), well past the fresh threshold of 8.",
+  "motto": "Stocks And Coins Slide",
+  "phrase": "A chip maker's shares sank after a bruising Senate hearing on chip smuggling. A top cryptocurrency hit a two-year low, fearing AI could crack its encryption.",
+  "phraseAlternatives": [
+    "A chip company's stock slid after a rough Senate hearing on chip smuggling. The same day, a top cryptocurrency fell to a two-year low over fears AI could break encryption.",
+    "Lawmakers want a chip executive prosecuted after his Senate hearing on chip smuggling. A cryptocurrency, worried AI might crack the internet's codes, hit a two-year low.",
+    "A chip maker's credibility took another hit in the Senate, and so did its stock. A top cryptocurrency sank to a two-year low on the same AI fears.",
+    "Two numbers fell today: a chip maker's stock, after a bruising hearing on chip smuggling, and a top cryptocurrency, on fears AI could crack encryption."
+  ],
+  "brief": {
+    "concept": "A chip company's stock chart and a coin both plunge on the same day — one undone by a bruising Senate hearing over chip smuggling, the other by fear that AI could pick the lock on the internet's encryption.",
+    "metaphor": "Falling numbers on a chart and a coin dropping through a cracking padlock, as if the same AI worry is the gravity pulling both down.",
+    "cast": [
+      {
+        "who": "a company building beside a steeply falling stock chart",
+        "kind": "institution"
+      },
+      {
+        "who": "a human executive standing at a hearing podium, head down, facing a row of seated lawmakers",
+        "kind": "person"
+      },
+      {
+        "who": "a row of human lawmakers seated across from the podium",
+        "kind": "person"
+      },
+      {
+        "who": "a giant padlock cracking open down the middle",
+        "kind": "object"
+      },
+      {
+        "who": "a coin tumbling through the crack in the padlock",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot hand reaching out through the crack, after the coin",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split blueprint-grid frame. Left half: a company building with a steep down-trending stock chart line beside it, and below, a small human figure at a hearing podium facing a row of seated lawmakers. Right half: a giant padlock cracking down the middle, a coin falling through the crack, and a small AI robot hand reaching out after it. One yellow highlight traces the falling chart line and the crack line.",
+    "artType": "static",
+    "alt": "A blueprint-style split illustration: on the left, a company building beside a steeply falling stock chart with a human figure facing a row of lawmakers at a hearing podium; on the right, a giant padlock cracks open as a coin falls through the gap and a small robot hand reaches out after it."
+  },
+  "sourceIds": [
+    "feeds:ceee8b19609d",
+    "feeds:cc2b04bff32f",
+    "feeds:7d90f4cce3ee",
+    "feeds:06b7fa4e9d8d",
+    "feeds:4b62f5d70131",
+    "hackernews:22a6902ffd20"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

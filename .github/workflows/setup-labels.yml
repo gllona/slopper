@@ -30,6 +30,7 @@ jobs:
           regenerate|fbca04|Close this PR and generate the same date again
           cop-hold|b60205|The Cop blocked it (never auto-published)
           critic-fail|e99695|Slop-art quality did not pass (never auto-published)
+          merge-conflict|d93f0b|Cannot be merged into main: the publisher skips it until the conflict is resolved
           dry-run|bfdadc|Pre-launch PR, never published
           feedback|1d76db|Input for the weekly lessons job
           great|0e8a16|Feedback: a great slopper

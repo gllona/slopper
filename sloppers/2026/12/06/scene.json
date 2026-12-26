@@ -1,0 +1,163 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {
+    "type": "solid",
+    "color": "paper"
+  },
+  "elements": [
+    {
+      "id": "left-panel",
+      "component": "raw",
+      "at": {
+        "x": 0.25,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 540,
+        "height": 1080
+      },
+      "svg": "<rect class=\"r-body\" x=\"0\" y=\"0\" width=\"540\" height=\"1080\"/>"
+    },
+    {
+      "id": "right-panel",
+      "component": "raw",
+      "at": {
+        "x": 0.75,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 540,
+        "height": 1080
+      },
+      "svg": "<rect class=\"r-accent\" x=\"0\" y=\"0\" width=\"540\" height=\"1080\"/>"
+    },
+    {
+      "id": "leash",
+      "component": "raw",
+      "at": {
+        "x": 0.33,
+        "y": 0.52
+      },
+      "scale": 1.1,
+      "props": {
+        "width": 180,
+        "height": 90
+      },
+      "svg": "<path class=\"r-line\" d=\"M10,75 C55,60 110,30 170,10\" fill=\"none\" stroke-width=\"10\"/><circle class=\"r-ink\" cx=\"10\" cy=\"75\" r=\"9\"/><circle class=\"r-ink\" cx=\"170\" cy=\"10\" r=\"9\"/>"
+    },
+    {
+      "id": "datacenter",
+      "component": "datacenter",
+      "at": {
+        "x": 0.14,
+        "y": 0.78
+      },
+      "scale": 0.9,
+      "props": {
+        "racks": 3,
+        "lights": "on",
+        "steam": false,
+        "fans": false
+      }
+    },
+    {
+      "id": "robot1",
+      "component": "robot",
+      "at": {
+        "x": 0.44,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "neutral",
+        "arms": "up",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "padlock",
+      "component": "raw",
+      "attachTo": "robot1",
+      "side": "top",
+      "offset": [
+        0,
+        -55
+      ],
+      "scale": 1.1,
+      "props": {
+        "width": 140,
+        "height": 190
+      },
+      "svg": "<path class=\"r-line\" d=\"M45,70 v-22 a25,25 0 0,1 50,0 v22\" fill=\"none\" stroke-width=\"10\"/><rect class=\"r-accent\" x=\"25\" y=\"65\" width=\"90\" height=\"100\" rx=\"14\"/><path class=\"r-ink\" d=\"M55,80 L78,110 L60,128 L82,155\" fill=\"none\" stroke-width=\"7\"/><rect class=\"r-paper\" x=\"50\" y=\"100\" width=\"40\" height=\"45\" rx=\"8\" transform=\"rotate(8 70 122)\"/>"
+    },
+    {
+      "id": "robot2",
+      "component": "robot",
+      "at": {
+        "x": 0.7,
+        "y": 0.78
+      },
+      "scale": 0.8,
+      "props": {
+        "mood": "neutral",
+        "arms": "up",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "document",
+      "component": "raw",
+      "attachTo": "robot2",
+      "side": "top",
+      "offset": [
+        15,
+        -35
+      ],
+      "scale": 1,
+      "props": {
+        "width": 200,
+        "height": 150
+      },
+      "svg": "<rect class=\"r-paper\" x=\"25\" y=\"12\" width=\"150\" height=\"115\" rx=\"10\" transform=\"rotate(-4 100 70)\"/><rect class=\"r-ink\" x=\"45\" y=\"40\" width=\"95\" height=\"7\"/><rect class=\"r-ink\" x=\"45\" y=\"62\" width=\"70\" height=\"7\"/><path class=\"r-ink\" d=\"M115,65 L175,15\" stroke-width=\"7\" fill=\"none\"/><circle class=\"r-ink\" cx=\"175\" cy=\"15\" r=\"7\"/>"
+    },
+    {
+      "id": "label-rules",
+      "component": "label",
+      "attachTo": "document",
+      "side": "top",
+      "offset": [
+        0,
+        -4
+      ],
+      "scale": 1,
+      "props": {
+        "text": "RULES",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "human",
+      "component": "human",
+      "at": {
+        "x": 0.855,
+        "y": 0.78
+      },
+      "scale": 0.6,
+      "flip": true,
+      "props": {
+        "mood": "neutral",
+        "pose": "sit",
+        "holds": "coffee",
+        "kind": "adult"
+      }
+    }
+  ],
+  "alt": "A government agency building holds a leash to a small robot calmly pressing a patch onto a giant cracked padlock at the seam between a cool left side and a warm right side. On the warm side, an identical robot reaches up editing a document labeled RULES with a pen touching its text, while a person sits turned away at a desk, unaware."
+}

@@ -1,0 +1,120 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {},
+  "elements": [
+    {
+      "id": "lock",
+      "component": "raw",
+      "at": {
+        "x": 0.12,
+        "y": 0.5
+      },
+      "scale": 0.8,
+      "props": {
+        "width": 240,
+        "height": 420
+      },
+      "svg": "<path class=\"r-line\" d=\"M75 170 L75 95 A45 45 0 0 1 165 95 L165 170\"/><rect class=\"r-body\" x=\"35\" y=\"165\" width=\"170\" height=\"225\" rx=\"22\"/><path class=\"r-line\" d=\"M112 165 L130 205 L100 235 L132 265 L108 300 L120 350\"/><rect class=\"r-body-alt\" x=\"80\" y=\"228\" width=\"78\" height=\"24\" rx=\"12\" transform=\"rotate(6 119 240)\"/><circle class=\"r-ink\" cx=\"92\" cy=\"236\" r=\"9\"/><circle class=\"r-ink\" cx=\"146\" cy=\"244\" r=\"9\"/>"
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": {
+        "x": 0.26,
+        "y": 0.78
+      },
+      "scale": 0.72,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bot-bubble",
+      "component": "speech-bubble",
+      "attachTo": "bot",
+      "side": "top",
+      "scale": 0.7,
+      "props": {
+        "text": "NOT URGENT",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "officer",
+      "component": "human",
+      "at": {
+        "x": 0.52,
+        "y": 0.81
+      },
+      "scale": 0.72,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "color": "accent",
+        "kind": "adult",
+        "holds": "phone"
+      }
+    },
+    {
+      "id": "officer-bubble",
+      "component": "speech-bubble",
+      "attachTo": "officer",
+      "side": "top",
+      "scale": 0.5,
+      "props": {
+        "text": "CYBER ALERT",
+        "kind": "shout",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "investor",
+      "component": "human",
+      "at": {
+        "x": 0.79,
+        "y": 0.78
+      },
+      "scale": 0.72,
+      "props": {
+        "mood": "surprised",
+        "pose": "point",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "investor-bubble",
+      "component": "speech-bubble",
+      "attachTo": "investor",
+      "side": "top",
+      "scale": 0.65,
+      "props": {
+        "text": "EXTINCTION?",
+        "kind": "speech",
+        "tail": "bottom-left",
+        "size": "md"
+      }
+    },
+    {
+      "id": "gauge",
+      "component": "meter",
+      "attachTo": "investor",
+      "side": "right",
+      "scale": 0.75,
+      "props": {
+        "level": 0.85,
+        "kind": "thermometer",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A giant padlock with a jagged crack clamped shut by a metal brace stands calmly beside a small neutral robot labeled 'not urgent.' Well to the right, a worried officer shouts 'cyber alert' into a phone, and farther right still, separated by clear space, an investor points at a red thermometer gauge beside a bubble reading 'extinction?'"
+}

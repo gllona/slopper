@@ -1,0 +1,99 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The split-screen concept is sound and the cast (human parent, AI robots) is correct, but the execution breaks down: the padlock reads as a torn bag, the robot and coin drift away from it, the shelf overlaps the parent's arm, and the cross-out bar slices through the word 'knives' — too muddled to publish as-is.",
+        "revisionNotes": [
+          "Redesign the 'padlock' raw shape so it actually reads as a lock: a closed shackle arc sitting on a solid body with a keyhole, with the jagged crack splitting only that body — right now it reads as a torn tote bag/suitcase, not a padlock.",
+          "Attach 'lock-robot' directly to the padlock crack (attachTo padlock, side right) so its hand visibly pokes through the gap; currently it stands loose on the center divider, disconnected from the lock.",
+          "Pull the 'coin' back up against the padlock's bottom edge (reduce the offset) so it reads as falling from the crack; right now it's an isolated dot on the grass far from the lock.",
+          "Rebuild 'shelf' as a recognizable shelf with a visible back/wall at the parent's eye level, and move it so it doesn't overlap the parent's raised arm.",
+          "Reposition the 'x-bar' so it crosses the whole bubble shape without slicing through the letters of 'knives' — it currently cuts the word into 'kniv/es', hurting readability.",
+          "Keep the left-half elements (padlock, lock-robot, coin) and right-half elements (shelf, toy-robot, parent) fully on their own sides of the divider instead of straddling the centerline, to restore the intended split composition."
+        ]
+      },
+      "average": 2.43,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bubble\" (speech-bubble) was moved 0 px, 108 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Casting and palette are on-brand, but the safe-area push left the toy/bubble floating disconnected above the shelf and the parent's cheer pose doesn't read as reaching for it, so the right-side joke doesn't visually connect — falls short of publish quality.",
+        "revisionNotes": [
+          "Reattach toy-robot and its bubble directly onto the shelf top; the safe-area push left them floating with a big gap above the shelf, breaking the 'toy on the shelf' read.",
+          "Swap parent's pose from 'cheer' (both arms thrown up) to a reaching pose toward the shelf; right now the parent looks like they're celebrating in open air, not lifting the toy down.",
+          "Make the coin read as falling: give it a slight motion arc/rotation trail or place it mid-air under the crack instead of resting flat on the ground plane.",
+          "Tighten vertical spacing on both halves (close the gap above the padlock and between toy/shelf/parent) to kill the large dead space top and bottom.",
+          "The strict center-divider split composition repeats a layout used in recent sloppers (e.g. 'separate matters', 'RESIGNED/YOUR PROBLEM'); vary the divider treatment or ground line for more novelty.",
+          "Trim the red x-bar so its tip stays inside the bubble shape and doesn't nearly touch the toy-robot's antenna underneath."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"parent\" (human) was moved -43 px, 0 px to stay inside the artboard"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "The toy-recall half (parent, shelf, crossed-out 'knives' bubble) reads clearly and kindly, but the encryption/crypto half is muddled by a robot that floats disconnected from the padlock's crack and a coin/trail too faint to read as falling, pulling the piece below passing average.",
+        "revisionNotes": [
+          "Attach the lock-robot so it visibly overlaps/pokes through the padlock's zigzag crack; right now it floats free-standing in open air to the right of the lock with its own ground shadow, reading as a stray extra character rather than 'a hand reaching through the crack.'",
+          "The coin-trail strokes are nearly invisible (thin, low-opacity line on a light coin); darken and thicken them, and scale the coin up from 0.5 to ~0.7, so the 'tumbling coin / crypto price sank' beat actually registers.",
+          "Add the brief's thin vertical divider between the padlock+robot+coin group and the shelf+toy+parent group (or tighten/organize the gap); currently the two halves read as one loose cluster with a vague empty gap rather than an intentional diptych.",
+          "The top third of the frame is empty cream sky while all action crowds the lower two-thirds; raise the padlock/robot group or add a small prop to balance the square.",
+          "Close the small gap between the parent's pointing hand and the toy robot so the 'lifting it off the shelf' beat is unambiguous."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    }
+  ]
+}

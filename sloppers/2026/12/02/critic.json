@@ -1,0 +1,94 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"exec\" is cut off by the artboard edge in the final frame (x -7…395, y 416…842)"
+        ],
+        "warnings": [
+          "\"exec\" (human) was moved 32 px, 0 px to stay inside the artboard",
+          "\"bubble\" (speech-bubble) was moved 65 px, 0 px to stay inside the safe area",
+          "\"parent\" (human) was moved -72 px, 0 px to stay inside the artboard",
+          "\"lawsuitlabel\" (label) was moved -314 px, 0 px to stay inside the safe area",
+          "\"podium\" extends outside the safe area in the final frame (x 124…264, y 856…1056)",
+          "\"parent\" extends outside the safe area in the final frame (x 743…1066, y 372…842)"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bubble\" (speech-bubble) was moved 53 px, 0 px to stay inside the safe area",
+          "\"lawsuitlabel\" (label) was moved -310 px, 0 px to stay inside the safe area",
+          "\"exec\" extends outside the safe area in the final frame (x 54…356, y 523…842)",
+          "\"podium\" extends outside the safe area in the final frame (x 135…275, y 856…1056)",
+          "\"parent\" extends outside the safe area in the final frame (x 739…1062, y 372…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The cast is correctly human-for-people/robot-for-AI and the joke is kind, but the podium reads as a pedestal, the hearing-room lawmakers are missing, the lawsuit sign is blank while its label overlaps the parent's face like speech, and three elements clip the safe area — this doesn't clear a 3-second read and needs rework before publishing.",
+        "revisionNotes": [
+          "Podium shape attached to exec reads as a trophy pedestal, not a lectern — rework the raw shape into a flat-fronted podium silhouette and keep it fully inside the safe area (lint flags it clipped at y 856-1056).",
+          "The row of lawmakers at a table from the brief is missing entirely; without them there's no visual cue this is a hearing, and the exec just looks like he's posing next to a pillar.",
+          "The 'Lawsuit' tag sits right at the parent's chin so it reads as the parent speaking the word, not a sign; move the tag onto the blank placard the parent holds and put the stamped 'LAWSUIT' text on that panel instead of leaving it empty.",
+          "Exec and parent both extend past the safe area per lint (exec clipped at bottom, parent clipped near the right edge) — scale both to ~0.85 and nudge exec rightward, parent leftward.",
+          "Robot's lower body merges into the dark school-door rectangle, making it look like it's sinking into a hole; offset the door shape or raise the robot so its silhouette stays clean.",
+          "Layout (figure – building – figure with floating label pills) closely matches several recent sloppers (EVICTED, RESIGNED/YOUR PROBLEM); use the brief's actual left/right split background to separate the hearing room from the school for more visual distinction."
+        ]
+      },
+      "average": 2.57,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bubble\" (speech-bubble) was moved 45 px, 0 px to stay inside the safe area",
+          "\"parent\" (human) was moved -20 px, 0 px to stay inside the artboard",
+          "\"parent\" extends outside the safe area in the final frame (x 849…1069, y 553…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 1,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Fails: the podium merges into the executive's legs, the lawmakers are unreadable blobs, the \"Lawsuit\" label floats near the robot instead of the parent's placard, and the parent is clipped at the right edge — too many rendering bugs for the two-story joke to land, and the layout repeats a very familiar Slopper formula.",
+        "revisionNotes": [
+          "Re-anchor \"placard\"+\"lawsuitlabel\" to the parent: in the render the \"Lawsuit\" bubble reads as coming from the robot/school, not from a sign the parent is holding — fix the attach point so the paper placard visibly sits next to the parent's hand.",
+          "Separate \"podium\" from \"exec\": the podium's accent stripe and paper rect currently overlap the executive's legs, producing a broken plaid/box pattern instead of a lectern — increase the y-offset or drop podium scale to ~0.6 so it reads as a distinct prop in front of the human.",
+          "Rebuild \"lawtable\": three bare circle-and-cylinder pairs don't read as seated lawmakers — swap in 3 small-scale human components (scale ~0.4) so the row is legibly people, not abstract blobs.",
+          "Pull \"parent\" in from x=0.87 to ~0.8 and drop scale to ~0.6; the raised arm is still clipped at the right edge (lint: x849-1069) even after the auto-nudge.",
+          "Make the two-story split visible: right now hearing-room and school-gate sit on one continuous flat ground with no seam — add a vertical divider or a tonal break at the horizon so the \"same week, two unrelated incidents\" concept reads in 3 seconds.",
+          "This is another row-of-figures-with-floating-capsule-labels composition, matching several recent sloppers — try a genuine two-panel layout with a hard seam for more novelty."
+        ]
+      },
+      "average": 2.43,
+      "passed": false
+    }
+  ]
+}

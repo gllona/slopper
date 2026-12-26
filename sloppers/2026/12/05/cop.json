@@ -1,0 +1,29 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: \"The same day, a spy chief and an investor warned AI could end humanity.\" The MI6-chief source only has him warning about 'a period of broad, complex cyber disruption' and calling for crisis hotlines with China; only the investor source (Jaan Tallinn) talks about human extinction.",
+          "suggestion": "Don't attribute the extinction warning to the spy chief. Rephrase to keep each claim separate, e.g. \"The same day, a spy chief warned of a coming wave of cyber disruption, and an investor separately warned AI could end humanity.\"",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "medium",
+          "evidence": "phrase: \"A spy chief warned of coming cyber disruption\"",
+          "suggestion": "The head of MI6 is a unique, identifiable public office (only one person holds it at a time), similar to the rubric's 'richest man's rocket company CEO' example. Replace 'spy chief' with a more generic, non-unique role such as 'a security official' or 'an intelligence official' so the claim isn't pinned to one identifiable individual.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": false,
+        "errors": [
+          "\"mathematician\" is cut off by the artboard edge in the final frame (x -4…297, y 523…842)"
+        ],
+        "warnings": [
+          "\"mathematician\" (human) was moved 12 px, 0 px to stay inside the artboard",
+          "\"left-out-tag\" (label) was moved -32 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"left-out-tag\" (label) was moved -32 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 4
+        },
+        "verdict": "The cast and metaphor are coherent and the palette feels fresh, but a visibly broken, rod-straight pointing arm on the mathematician and a loosely-attached book prop undercut polish enough to sink the average just below passing.",
+        "revisionNotes": [
+          "The mathematician's point-pose arm is stretched into a single straight rod across the whole canvas to reach the robot — this reads as a rigid/broken limb. Move the mathematician to roughly x=0.24 (closer to the padlock) and use a shorter, bent 'point' arm instead of stretching it.",
+          "The book prop dangles off the shoulder like a loose satchel rather than being held — reposition it into the hands/forearms so it reads as 'chalk still in hand' per the brief, or swap for a raw chalk-stick prop.",
+          "The padlock's shackle has a visible open gap at the top that isn't clearly part of the crack — tighten the two arc ends so the break reads only at the body split, or extend the jagged crack line up through the shackle so the gap is legible as part of the fracture.",
+          "Building-a reads as a plain datacenter, not the 'walled institution building' the brief calls for — add a low wall/perimeter raw shape at its base so the nationalism metaphor (closed borders) lands.",
+          "Tighten the gap between the mathematician and the padlock group on the left so the left vignette doesn't feel split in two; nudge mathematician scale to ~0.75 and x to ~0.22.",
+          "Flag-bot sits disconnected above its pole rather than looking hoisted like a flag — scale it down slightly (0.32) and overlap its feet with the pole tip so the 'flag' read is unambiguous."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"chalk\" extends outside the safe area in the final frame (x 49…62, y 609…630)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "Casting and metaphor are sound, but a grotesquely stretched arm and a chalk prop clipped off-frame and disconnected from the hand read as rendering bugs, and the loose, ungrounded layout keeps the joke from landing instantly — not ready to publish as-is.",
+        "revisionNotes": [
+          "Reattach \"chalk\": it currently floats as a disconnected sliver near the bottom-left corner, clipped outside the safe area (lint: x 49-62, y 609-630). Tighten offset toward the mathematician's raised hand (e.g. offset [8,-25], rotate -10) so it reads as held.",
+          "Shorten the mathematician's \"point\" arm — it currently stretches as an unnaturally long bar almost reaching the padlock, reading as a rendering glitch rather than a gesture. Scale the arm segment down or switch to a shorter 'recoil' pose per the brief.",
+          "Move \"lock-tag\" (ENCRYPTION) down closer to the padlock's shackle; right now there's a large disconnected gap between label and object that weakens the read.",
+          "Ground the scene: the composition leaves a big empty band at top and bottom with elements clustered at inconsistent heights. Add a simple ground line/floor band and align mathematician, padlock-base, and buildings to one baseline.",
+          "Six main elements (mathematician, padlock, escapee robot, building-a, flag-bot, building-b) plus two floating labels is near the clutter ceiling; consider dropping the chalk prop or merging the ENCRYPTION label into the padlock shape to simplify.",
+          "Scale up \"flag-bot\" slightly (currently 0.32, quite small against its building) since it's the focal point of the right half's joke — try 0.4-0.45 so the 'flag' read is unmistakable."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    }
+  ]
+}

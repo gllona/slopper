@@ -1,0 +1,36 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "medium",
+          "evidence": "Phrase: \"A chip maker's chief admitted sending chips to China and said an official leaned on his board to bring him back.\" The combination of specific facts (a major chip maker's chief executive, admission of diverting chips to China, a named-office-type official pressuring the board to reinstate him) unmistakably identifies a real, specific executive and official, matching the rubric's banned pattern of identifying real people by unmistakable description rather than name.",
+          "suggestion": "Curate should blur one or more of the identifying hooks while keeping the satirical point, e.g. drop the board-reinstatement detail or make the admission more generic (\"a tech chief admitted to a security lapse\") so it reads as commentary on a trend rather than an unmistakable description of one real person.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "high",
+          "evidence": "Phrase: \"A chip maker's chief admitted to a security lapse during a marathon Capitol Hill hearing.\" Combined with the sources (all five cite the same Dec 2026 Jensen Huang/Nvidia 12-hour congressional testimony on China chip diversion), this is an unmistakable description of a specific, currently newsworthy real person, directly analogous to the rubric's own example of a disallowed unmistakable description (\"the richest man's rocket company CEO\").",
+          "suggestion": "Rewrite the phrase/alt to remove the unique identifying combination (specific industry + this week's marathon Capitol Hill hearing). Either genericize further (e.g. drop 'chip maker' and the 'marathon'/'Capitol Hill' specifics so it reads as a generic executive-apology joke) or base the panel on a less singularly identifiable event.",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase says the chief \"admitted to a security lapse,\" but the only source describing an admission (TechCrunch) states he \"admitted to chip diversion to China,\" a distinct and more serious claim (export-control/national-security issue), while another BBC source says he testified he \"doesn't believe he gave sensitive information\" to an alleged spy — i.e. a denial, not an admission of a 'lapse.'",
+          "suggestion": "Per the paraphrase-carefully lesson, don't soften or genericize the specific admission. Either match the source's wording more closely (e.g. reference the chip-diversion admission specifically) or, since sources conflict on what exactly was admitted vs. denied, remove the word 'admitted' and state only what is consistently supported (that he was questioned/testified for hours).",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

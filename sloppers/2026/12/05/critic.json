@@ -1,0 +1,102 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 2,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The cast and concept are coherent (robot for the AI patch, humans for the officer and investor), but the piece fails on execution: the three speech bubbles collide and tear into an illegible mess, the investor's arm overlaps the officer unnaturally, and the composition crowds the right edge instead of the 'visually separate' zones the brief called for — not ready to publish.",
+        "revisionNotes": [
+          "Fix overlapping speech bubbles: 'NOT URGENT' is torn away by 'CYBER ALERT' colliding into it, truncating both texts into an illegible jagged mass. Scale bot-bubble to 0.8 and push officer-bubble right/down so edges clear each other by at least 40px.",
+          "Brief calls for the officer and investor 'kept visually separate' with generous negative space, but they're shoulder-to-shoulder with bubbles merging. Move investor anchor to x≈0.88 and widen the gap from officer to x≈0.68.",
+          "Investor's pointing arm stretches unnaturally long and its elbow joint overlaps the officer's shoulder/arm — pull the meter in to x≈0.85 so the arm reads as one clean gesture instead of a broken, overlapping limb.",
+          "Thermometer gauge sits almost at the right edge (x=0.9102) and crowds the safe area; bring it inward and scale to 0.9 so it isn't clipped.",
+          "Composition is very close to a recent slopper with the same cast (cracked padlock + patching robot + pointing human) — vary the object being patched or the prop business on the left to differentiate from that recent piece.",
+          "Add clearer spacing beats: bot's calm patch, then officer's shout, then investor's claim should each occupy its own visual beat rather than a packed row of four figures."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"gauge\" (meter) was moved -32 px, 0 px to stay inside the artboard",
+          "\"gauge\" extends outside the safe area in the final frame (x 1006…1072, y 572…800)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Fails: the three-beat joke reads clearly and the cast is correctly human/robot, but the composition wastes most of the upper canvas, the thermometer breaches the safe area, and the cracked-padlock-plus-patching-robot setup closely repeats a recent slopper's layout.",
+        "revisionNotes": [
+          "Swap the giant cracked padlock for a different crack prop (cracked vault door, firewall icon, or shield) — a recent slopper already used a cracked-padlock + small robot + patch composition, so this reads as a near-repeat.",
+          "Rebalance vertically: the top ~60% of the canvas is empty cream. Raise the lock+bot/officer/investor cluster and scale it up, or add a small background element (skyline, grid lines) in the upper two-thirds so the square isn't bottom-heavy.",
+          "Scale the thermometer gauge down to ~0.6 and nudge it left (attachTo investor, side 'right' with smaller offset) — it currently sits at x 1006-1072, breaching the right safe margin per the lint warning.",
+          "Give the robot an active pose (arms: 'work' or 'point' at the patch) instead of 'arms: down' so it visibly presses the bandage patch onto the lock, matching the brief's action rather than just standing beside it.",
+          "Minor: the thermometer's 'swinging needle' metaphor from the brief is lost since the component renders as a static thermometer — consider the dial/gauge-with-needle variant if available for a closer match to 'meter needle swinging toward a red zone'."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"gauge\" (meter) was moved -39 px, 0 px to stay inside the artboard",
+          "\"investor\" extends outside the safe area in the final frame (x 816…1058, y 544…864)",
+          "\"gauge\" extends outside the safe area in the final frame (x 1034…1073, y 633…770)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The cast and bubbles are legible, but the shield-not-padlock icon, the robot standing apart from the crack it's meant to be patching, edge-clipping on the investor's gauge, and a composition crowded into the bottom third pull this below publishable; it also echoes a recent slopper's padlock/robot/pointing-human template too closely.",
+        "revisionNotes": [
+          "Investor and gauge are clipped by the right safe-area edge (lint confirms investor x816-1058, gauge x1034-1073) — shift investor to roughly x=0.74 and pull the thermometer in closer so the bulb clears the border.",
+          "The robot never touches the shield/crack, so the 'calm patch job' beat is lost — move bot to roughly x=0.27 with its free arm reaching toward the crack instead of floating at x=0.387 far from it.",
+          "Swap the shield-shaped raw icon for a clearer padlock silhouette (body + shackle) — a shield reads as generic defense, not the cryptography/encryption idea the phrase needs.",
+          "Top half of the frame is empty grid while all four characters crowd the bottom third — scale the shield up slightly and/or raise the whole cast row to use the square more evenly.",
+          "This padlock + robot + pointing-human template is very close to a recent slopper's cast and props (same crack, robot, pointing figure) — vary the vantage or arrangement for more novelty.",
+          "Robot's and officer's outstretched hands nearly touch at mid-frame — add a small gap so it doesn't read as accidental contact between unrelated figures."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}

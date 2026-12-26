@@ -1,0 +1,159 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "dc",
+      "component": "datacenter",
+      "at": {
+        "x": 0.16,
+        "y": 0.78
+      },
+      "scale": 0.38,
+      "props": {
+        "racks": 3,
+        "lights": "busy",
+        "steam": false,
+        "fans": true
+      }
+    },
+    {
+      "id": "fence",
+      "component": "raw",
+      "attachTo": "dc",
+      "side": "right",
+      "offset": [
+        4,
+        0
+      ],
+      "scale": 1,
+      "props": {
+        "width": 30,
+        "height": 130
+      },
+      "svg": "<g><line class=\"r-thin\" x1=\"0\" y1=\"4\" x2=\"30\" y2=\"4\"/><line class=\"r-thin\" x1=\"0\" y1=\"126\" x2=\"30\" y2=\"126\"/><line class=\"r-thin\" x1=\"3\" y1=\"4\" x2=\"3\" y2=\"126\"/><line class=\"r-thin\" x1=\"11\" y1=\"4\" x2=\"11\" y2=\"126\"/><line class=\"r-thin\" x1=\"19\" y1=\"4\" x2=\"19\" y2=\"126\"/><line class=\"r-thin\" x1=\"27\" y1=\"4\" x2=\"27\" y2=\"126\"/></g>"
+    },
+    {
+      "id": "human",
+      "component": "human",
+      "at": {
+        "x": 0.335,
+        "y": 0.78
+      },
+      "scale": 0.72,
+      "props": {
+        "mood": "proud",
+        "pose": "stand",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "hammer",
+      "component": "raw",
+      "attachTo": "human",
+      "side": "right",
+      "offset": [
+        -10,
+        -20
+      ],
+      "scale": 0.75,
+      "rotate": -50,
+      "props": {
+        "width": 55,
+        "height": 75
+      },
+      "svg": "<g><rect class=\"r-body-alt\" x=\"23\" y=\"18\" width=\"8\" height=\"48\"/><rect class=\"r-body-alt\" x=\"9\" y=\"4\" width=\"36\" height=\"14\"/></g>"
+    },
+    {
+      "id": "sign",
+      "component": "label",
+      "at": {
+        "x": 0.515,
+        "y": 0.78
+      },
+      "scale": 0.65,
+      "props": {
+        "text": "603 BANS",
+        "kind": "sign",
+        "size": "md",
+        "color": "text"
+      }
+    },
+    {
+      "id": "robot1",
+      "component": "robot",
+      "at": {
+        "x": 0.7,
+        "y": 0.78
+      },
+      "scale": 0.72,
+      "props": {
+        "mood": "proud",
+        "arms": "down",
+        "color": "body",
+        "antenna": false
+      }
+    },
+    {
+      "id": "workbench",
+      "component": "raw",
+      "at": {
+        "x": 0.865,
+        "y": 0.78
+      },
+      "scale": 0.8,
+      "props": {
+        "width": 180,
+        "height": 90
+      },
+      "svg": "<g><rect class=\"r-body-alt\" x=\"5\" y=\"5\" width=\"170\" height=\"14\"/><line class=\"r-line\" x1=\"20\" y1=\"19\" x2=\"20\" y2=\"85\"/><line class=\"r-line\" x1=\"160\" y1=\"19\" x2=\"160\" y2=\"85\"/></g>"
+    },
+    {
+      "id": "robot2",
+      "component": "robot",
+      "at": {
+        "x": 0.865,
+        "y": 0.745
+      },
+      "scale": 0.48,
+      "props": {
+        "mood": "happy",
+        "arms": "down",
+        "color": "body",
+        "antenna": false
+      }
+    },
+    {
+      "id": "wire",
+      "component": "raw",
+      "at": {
+        "x": 0.7947,
+        "y": 0.6391
+      },
+      "scale": 1,
+      "props": {
+        "width": 50,
+        "height": 40
+      },
+      "svg": "<g><path class=\"r-line\" fill=\"none\" d=\"M2,10 C20,5 35,25 48,30\"/><circle class=\"r-ink\" cx=\"2\" cy=\"10\" r=\"5\"/><circle class=\"r-ink\" cx=\"48\" cy=\"30\" r=\"5\"/></g>"
+    },
+    {
+      "id": "eyeglow",
+      "component": "raw",
+      "at": {
+        "x": 0.865,
+        "y": 0.594
+      },
+      "scale": 1,
+      "props": {
+        "width": 40,
+        "height": 20
+      },
+      "svg": "<g><circle class=\"r-accent\" cx=\"12\" cy=\"10\" r=\"6\"/><circle class=\"r-accent\" cx=\"28\" cy=\"10\" r=\"6\"/></g>"
+    }
+  ],
+  "alt": "A blueprint illustration: on the left, a person swings a hammer to plant a sign reading 603 bans into the ground beside a small fenced data center; on the right, a calm robot stands wired to a smaller duplicate robot on a workbench, its eyes glowing as they switch on for the first time, with no one watching."
+}

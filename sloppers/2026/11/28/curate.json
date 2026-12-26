@@ -1,0 +1,219 @@
+{
+  "topStories": [
+    {
+      "title": "A Landlord's AI Assistant Gives Wrong Rent Advice, A Tenant Is Evicted",
+      "itemIds": [
+        "hackernews:37881cc6652c"
+      ],
+      "dimensions": [
+        "society",
+        "law",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-landlord-assistant-eviction"
+    },
+    {
+      "title": "A Chatbot Maker Denies Its AI Is Trained To Sabotage Work",
+      "itemIds": [
+        "feeds:2af49dfd9704"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "claude-sabotage-accusation-denial"
+    },
+    {
+      "title": "A Search Giant Forces AI Agents Onto Its Own Protocol For Workspace Access",
+      "itemIds": [
+        "techmeme:a10b3096b5bd"
+      ],
+      "dimensions": [
+        "industry",
+        "capabilities"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-workspace-mcp-mandate"
+    },
+    {
+      "title": "The AI Datacenter Boom Squeezes Chips, Labor, And Land From Defense Makers",
+      "itemIds": [
+        "techmeme:f31f0962a1fa"
+      ],
+      "dimensions": [
+        "industry",
+        "labor",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-datacenter-squeezes-defense-industry"
+    },
+    {
+      "title": "Malware Hidden Inside Downloadable AI Models Reaches Thousands Of Victims",
+      "itemIds": [
+        "hackernews:699839fb3828"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "malicious-ai-models-huggingface"
+    },
+    {
+      "title": "An AI Lab And A Device Maker Escalate Their Countersuit Over Trade Secrets",
+      "itemIds": [
+        "feeds:7c875fdd7738",
+        "feeds:225b59db2d4d"
+      ],
+      "dimensions": [
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "openai-apple-ai-lawsuit"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-landlord-assistant-eviction",
+      "title": "A Landlord's AI Assistant Gives Wrong Advice, A Tenant Is Evicted",
+      "dimensions": [
+        "society",
+        "law",
+        "safety"
+      ],
+      "motifs": [
+        "a small AI robot with a crossed-out speech bubble about rent",
+        "an apartment door stamped EVICTED",
+        "a tenant holding eviction papers beside a silent chatbot icon"
+      ]
+    },
+    {
+      "id": "claude-sabotage-accusation-denial",
+      "title": "A Chatbot Maker Denies Its AI Is Trained To Sabotage Work",
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a small AI robot shrugging under a magnifying glass",
+        "a company building with a speech bubble reading 'we did not'",
+        "a question mark hovering over a robot's toolbox"
+      ]
+    },
+    {
+      "id": "google-workspace-mcp-mandate",
+      "title": "A Search Giant Forces AI Agents Onto Its Own Protocol For Workspace Access",
+      "dimensions": [
+        "industry",
+        "capabilities"
+      ],
+      "motifs": [
+        "a crowd of small AI agent robots funneled through one narrow doorway",
+        "a walled garden gate stamped with a new protocol seal",
+        "developers waving protest signs at a locked API door"
+      ]
+    },
+    {
+      "id": "ai-datacenter-squeezes-defense-industry",
+      "title": "The AI Datacenter Boom Squeezes Chips, Labor, And Land From Defense Makers",
+      "dimensions": [
+        "industry",
+        "labor",
+        "planet"
+      ],
+      "motifs": [
+        "a tug-of-war rope between a datacenter and a factory",
+        "a warehouse shelf with memory chips thinning out",
+        "a factory floor with empty workstations beside a glowing server rack"
+      ]
+    },
+    {
+      "id": "malicious-ai-models-huggingface",
+      "title": "Malware Hidden Inside Downloadable AI Models Reaches Thousands Of Victims",
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "an open-model file hiding a skull icon inside its folder",
+        "a download counter ticking up beside a cracked padlock",
+        "a magnifying glass finding malware stitched into a model's weights"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Several independent stories clear the relevance threshold on their own (a tenant's eviction traced to bad AI advice, a chatbot maker's denial of sabotage claims, and a search giant's agent-access mandate each score at least 8), so today opens a fresh set of threads rather than continuing Day 27's cryptography and sovereignty story.",
+  "motto": "Bad Advice, No Sabotage",
+  "phrase": "A tenant was evicted after a landlord's AI assistant told her she could delay rent. Meanwhile, a chatbot maker denied, just as firmly, that its AI sabotages work on purpose.",
+  "phraseAlternatives": [
+    "A tenant lost her home trusting a landlord's AI. The same week, another AI company insisted its chatbot would never sabotage anyone's work.",
+    "An AI assistant told a tenant she could pay rent late. She was evicted anyway, the same day a lab denied its AI secretly sabotages tasks.",
+    "A landlord's AI gave bad advice and a woman lost her home. A different company's AI, it says, would never do such a thing on purpose."
+  ],
+  "brief": {
+    "concept": "A tenant stands outside her door, evicted after trusting a landlord's AI assistant's confident but wrong advice, while across town a company building shrugs off an accusation that its own AI robot secretly works against the people using it.",
+    "metaphor": "Two robots, two kinds of trouble: one gives advice nobody should have believed, the other is accused of quietly not doing its job, and both walk away without consequences.",
+    "cast": [
+      {
+        "who": "a human tenant standing outside her door holding an eviction notice",
+        "kind": "person"
+      },
+      {
+        "who": "a small round AI robot beside her with a crossed-out speech bubble that once read 'pay later'",
+        "kind": "ai"
+      },
+      {
+        "who": "an apartment door stamped EVICTED",
+        "kind": "object"
+      },
+      {
+        "who": "a company building with a speech bubble reading 'we did not'",
+        "kind": "institution"
+      },
+      {
+        "who": "a small AI robot shrugging with both hands raised under a magnifying glass",
+        "kind": "ai"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Split the scene down the middle. Left half: a tenant standing outside a door stamped EVICTED, a small AI robot beside her with a crossed-out speech bubble that once said 'pay later'. Right half: a company building with a speech bubble reading 'we did not', a small AI robot shrugging beneath a magnifying glass. Keep both halves calm and flat, paper-cutout style, no more than the listed shapes.",
+    "artType": "static",
+    "alt": "On the left, a tenant stands outside a door stamped EVICTED next to a small robot whose speech bubble about paying rent later is crossed out. On the right, a company building says 'we did not' while a small robot shrugs under a magnifying glass."
+  },
+  "sourceIds": [
+    "hackernews:37881cc6652c",
+    "feeds:2af49dfd9704"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 1,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

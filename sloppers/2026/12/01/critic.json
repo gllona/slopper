@@ -1,0 +1,102 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"rocket\" (raw) was moved 0 px, 198 px to stay inside the artboard",
+          "\"rocket\" extends outside the safe area in the final frame (x 254…380, y 14…369)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 1,
+          "style": 3,
+          "polish": 1,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The two-panel \"no connection\" composition promised in the brief never materializes: the rocket is clipped and straddles the divider, the datacenter bleeds across the line, no chips or stars appear, the podium is invisible, and only one unseated \"lawmaker\" stands next to the CEO — the launch and the hearing read as one cluttered scene, not two separate matters.",
+        "revisionNotes": [
+          "Rocket (raw) is clipped at the top and straddles the divider per the lint warning — scale it to ~0.6 and anchor it fully inside the left panel (x well under 0.35), and add the chip-cluster props and starry-sky background called for in the brief, which are both missing.",
+          "Datacenter/factory component overlaps the dividing line, merging the two panels — pull its anchor further left (reduce the -30px offset further) so no element crosses x=0.35.",
+          "Only one 'lawmaker' human is placed and it's standing, not seated as scripted — set pose to 'sit' and add 2-3 more lawmaker instances in a row anchored in the right-third, matching the brief's 'row of lawmakers'.",
+          "Podium (raw, attached to ceo) is not visible in the final render — fix scale/z-order so it sits clearly in front of the ceo, not hidden behind the body.",
+          "The ceo and lawmaker figures overlap arms and are hard to tell apart — separate their anchors by at least one figure-width, and make the speech-bubble tail point unambiguously at the ceo's head only.",
+          "Right portion of the canvas past x≈830 is empty while the left is crowded — rebalance by filling the right-third with the hearing panel's additional lawmakers and podium for a symmetric split across the divider."
+        ]
+      },
+      "average": 2.14,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"stars\" (raw) was moved 3 px, 0 px to stay inside the artboard",
+          "\"chips\" extends outside the safe area in the final frame (x 241…283, y 29…71)",
+          "\"stars\" extends outside the safe area in the final frame (x 20…282, y 82…194)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Doesn't pass: the right panel's exec-and-hearing beat reads fine, but the left panel's \"billions of dollars of chips\" payload is clipped and visually indistinguishable from the stars, and the blueprint style/composition is a near-repeat of several recent pieces.",
+        "revisionNotes": [
+          "Scale up \"chips\" (currently scale 0.4, clipped at x241-283,y29-71) and pull it inward from the rocket's top offset so the cluster sits fully inside the safe area and reads as distinct chip shapes, not more star dots.",
+          "Shift \"stars\" at.x/at.y inward (currently clipped x20-282,y82-194) so the whole field sits inside the safe margin instead of being cropped at the top-left corner.",
+          "Replace the \"podium\" raw shape — the current trapezoid reads as a pedestal under the CEO's feet rather than a lectern in front of them; redraw it waist-high and in front of the body so the CEO appears to stand behind it.",
+          "Blueprint grid-on-navy has appeared in several recent sloppers (see recent.png row1/row2/row3) — swap to a different style card for this piece to improve novelty.",
+          "Space out lawmaker1/2/3 (currently x 0.65/0.76/0.88, scale 0.5) so their arms don't visually chain into a hand-holding line; add a simple raw dais/table prop in front of them to signal \"hearing panel\" rather than a row of bystanders.",
+          "Simplify the \"steam\" puffs on the factory — the dark olive overlapping circles look muddy against the clean white linework; use lighter, thinner swirl strokes consistent with the blueprint line style."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The two-panel split reads clearly and casts humans correctly, but a caption-overlap bug and a leg/podium shape that reads as a skirt drag down polish, and the blueprint-plus-divider look repeats a recent slopper too closely — fails the bar today.",
+        "revisionNotes": [
+          "Polish bug: the podium's front edge line cuts straight through the caption \"matters\", giving it a strikethrough look — raise the caption to y~0.9 or shorten the podium height so the two don't overlap.",
+          "The podium polygon fuses visually with the CEO's legs (same fill/line weight), reading as a long skirt instead of a lectern — widen the podium offset so its top edge sits clearly above the CEO's waist, or shade it with r-shade to separate it from the body.",
+          "Novelty: a blueprint-grid palette with a vertical divider line was used recently (the '603 BANS' panel); vary the style card or swap in a different accent color/texture so this doesn't read as a repeat.",
+          "Left panel feels empty between the chip cluster and the factory — scale the rocket+chips group up to ~0.65 or move the factory to y~0.7 to better fill the panel and balance against the denser right panel.",
+          "Lawmaker heads/eyes are tiny at scale 0.35 and start to blur together behind the dais — bump to 0.4 and add a touch more x-spacing between them."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    }
+  ]
+}

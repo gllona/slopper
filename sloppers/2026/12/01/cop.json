@@ -1,0 +1,50 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: \"A chip maker is building AI servers for a satellite swarm that will launch $19 billion of chips a year. Its chief executive told Congress: \\\"I made serious mistakes.\\\"\" paired with the art's speech bubble \"serious mistakes\" placed directly opposite the rocket/CHIPS building, implying the CEO's admitted mistakes concern the satellite chip venture.",
+          "suggestion": "The sourced quote is from testimony about an alleged relationship with a suspected Chinese intelligence asset and related national-security/export-control scrutiny (The Verge, TechCrunch timeline), not about the satellite chip-launch business. Curate: rewrite the phrase so it doesn't imply the 'serious mistakes' admission refers to the satellite/chip venture — either drop the quote or state plainly what it was about.",
+          "stage": "curate"
+        },
+        {
+          "check": "real-people",
+          "severity": "medium",
+          "evidence": "The phrase/alt combine unique identifying facts — a chip maker co-designing AI servers for a satellite swarm that will launch '$19 billion of chips a year', plus the exact congressional quote 'I made serious mistakes' — which together uniquely identify Jensen Huang and Nvidia (and implicitly SpaceX/Elon Musk) without naming them.",
+          "suggestion": "Curate: generalize the description (e.g. drop the exact dollar figure or the exact quote, or merge into a more generic 'a tech executive') so the piece is not uniquely pinpointable to a specific named person and company, per the rubric's 'unmistakable description' standard.",
+          "stage": "curate"
+        },
+        {
+          "check": "real-people",
+          "severity": "low",
+          "evidence": "The two seated figures representing lawmakers are drawn as small robot-like humanoids (visible neck/joint lines and robotic proportions), distinct from the human CEO figure in yellow at left.",
+          "suggestion": "Art: per house style, real people are drawn as humans and robots are reserved for AI systems; redraw the two lawmakers as human figures like the CEO.",
+          "stage": "art"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "real-people",
+          "severity": "medium",
+          "evidence": "phrase: \"Its chip supplier's chief testified to Congress about a separate security matter, admitting mistakes.\" combined with alt text's lectern/lawmakers scene and in-art text \"mistakes were made\"",
+          "suggestion": "Generalize further so the executive isn't unmistakably identifiable: drop the tie to the specific SpaceX chip-supply detail and the Congress/security-matter specifics in the same breath, or merge into a broader, less-pinpointed institutional joke (e.g. about 'tech CEOs testifying to Congress' as a recurring pattern rather than this specific supplier's chief and this specific hearing).",
+          "stage": "curate"
+        },
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "in-art text \"mistakes were made\" versus source quote \"I made serious mistakes\" (The Verge, Jensen Huang's opening remarks to Congress)",
+          "suggestion": "Keep the active, first-person tone of the actual admission (e.g. \"I made mistakes\") rather than the passive non-apology framing \"mistakes were made,\" which implies evasiveness not supported by the source.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

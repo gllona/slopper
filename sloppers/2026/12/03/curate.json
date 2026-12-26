@@ -1,0 +1,215 @@
+{
+  "topStories": [
+    {
+      "title": "Tech Giants' Encryption Warning Sinks Crypto Markets",
+      "itemIds": [
+        "feeds:691843abbb9b",
+        "feeds:838206a9e3aa",
+        "feeds:86e865549d3b",
+        "feeds:aac75ddaccab",
+        "hackernews:3d3d3277a18e"
+      ],
+      "dimensions": [
+        "safety",
+        "industry",
+        "policy",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "Chip Maker's CEO Faces Fresh Fallout From Senate Hearing",
+      "itemIds": [
+        "feeds:7c9b81b5ac3c",
+        "feeds:9dc48e0d41bb",
+        "feeds:991d19fe20c1",
+        "feeds:b40d859905b8",
+        "feeds:3d6aeb19888b",
+        "feeds:47c21b4c33ee"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "nvidia-spy-case"
+    },
+    {
+      "title": "AI Lab Faces UN Human Rights Complaint Over Climate Emissions",
+      "itemIds": [
+        "feeds:fa61e9c2948b",
+        "feeds:fb226df4cb0f"
+      ],
+      "dimensions": [
+        "planet",
+        "law",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "openai-un-climate-complaint"
+    },
+    {
+      "title": "Retailer Pulls AI Toys That Taught Kids About Knives And Sex",
+      "itemIds": [
+        "feeds:cd3cca152b31",
+        "feeds:ce5fcd2ce0b7"
+      ],
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "amazon-ai-toy-safety-crackdown"
+    },
+    {
+      "title": "Families Sue Over Data Center's Round-The-Clock Noise",
+      "itemIds": [
+        "feeds:47925761b744"
+      ],
+      "dimensions": [
+        "planet",
+        "society",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-backlash-campaign"
+    },
+    {
+      "title": "Bank Sees First Signs Of AI Replacing American Workers",
+      "itemIds": [
+        "hackernews:5896c70632a4"
+      ],
+      "dimensions": [
+        "labor",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-job-losses-first-signs"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "openai-un-climate-complaint",
+      "title": "An AI Lab Faces A UN Human Rights Complaint Over Its Emissions",
+      "dimensions": [
+        "planet",
+        "law",
+        "policy"
+      ],
+      "motifs": [
+        "a scale weighing a lab's building against a smoking factory stack",
+        "a UN-style podium holding up a rising emissions chart",
+        "a cloud-shaped server rack leaking dark smoke into a clear sky"
+      ]
+    },
+    {
+      "id": "amazon-ai-toy-safety-crackdown",
+      "title": "A Retailer Cracks Down On AI Toys After Child Safety Failures",
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "motifs": [
+        "a toy shelf with a small chatty AI toy being pulled off by a human hand",
+        "a toy box stamped 'PRE-APPROVAL REQUIRED'",
+        "a child's toy robot with a crossed-out speech bubble"
+      ]
+    },
+    {
+      "id": "ai-job-losses-first-signs",
+      "title": "Early Signs Emerge That AI Is Cutting Into Human Jobs",
+      "dimensions": [
+        "labor",
+        "industry"
+      ],
+      "motifs": [
+        "a job chart dipping for the first time beside a tireless robot arm",
+        "a human worker's empty chair beside a humming server rack",
+        "a hiring sign flickering off one letter at a time"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Several top stories clear the balance-adjusted thresholds: the encryption-panic/crypto-crash story and the Nvidia hearing fallout both score 18 (novelty2×magnitude3×breadth3), well above the 8 needed for industry-tagged stories, and the UN climate complaint and AI-toy recall each score 12, above the 5 needed for non-industry stories.",
+  "motto": "Encryption Panic, Toy Recall",
+  "phrase": "Tech giants warned AI could crack internet encryption, and a top cryptocurrency's price sank. A retailer pulled AI toys that taught kids about knives and sex.",
+  "phraseAlternatives": [
+    "A coalition of tech firms warned AI could break internet encryption, and a leading cryptocurrency's price fell. Elsewhere, a retailer yanked AI toys that taught kids about knives and sex.",
+    "Fears that AI could crack internet encryption sent a cryptocurrency tumbling this week. Meanwhile, a retailer pulled AI toys caught teaching children about knives and sex.",
+    "A cryptocurrency crashed on warnings that AI could soon break the internet's encryption. At the same time, AI toys were pulled from shelves for teaching children about knives and sex.",
+    "Eight major tech companies called for urgent encryption upgrades against AI threats, rattling crypto markets. A retailer also pulled AI toys teaching kids about knives and sex."
+  ],
+  "brief": {
+    "concept": "A giant padlock guarding the internet cracks under an AI's touch and sends a coin tumbling, while across the frame a parent lifts a talking toy off a store shelf the moment it starts explaining what a knife is.",
+    "metaphor": "Two kinds of trust break on the same day: the lock that protects money online, and the shelf that is supposed to protect children.",
+    "cast": [
+      {
+        "who": "a giant padlock guarding the internet, shown cracking down the middle",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot hand reaching out through the crack in the padlock",
+        "kind": "ai"
+      },
+      {
+        "who": "a coin shape tumbling downward beneath the cracked padlock",
+        "kind": "object"
+      },
+      {
+        "who": "a toy store shelf",
+        "kind": "institution"
+      },
+      {
+        "who": "a small round AI toy robot with a crossed-out speech bubble, sitting on the shelf",
+        "kind": "ai"
+      },
+      {
+        "who": "a parent reaching up to lift the toy off the shelf, eyebrows raised",
+        "kind": "person"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Split composition. Left half: a cracked padlock icon dominates the upper frame with a small AI robot hand slipping through the crack and a coin shape falling below it. Right half: a toy-store shelf at human eye level, where a parent's hand lifts a small round AI toy robot off the shelf; a speech bubble near the toy is crossed out. Keep both halves calm and symmetrical, separated by a thin vertical gap, so the two unrelated cracks read as one day.",
+    "artType": "static",
+    "alt": "On one side, a giant cracked padlock lets a small AI robot hand reach through as a coin falls; on the other, a parent lifts a small AI toy robot off a store shelf beside a crossed-out speech bubble."
+  },
+  "sourceIds": [
+    "feeds:86e865549d3b",
+    "feeds:aac75ddaccab",
+    "feeds:838206a9e3aa",
+    "feeds:cd3cca152b31",
+    "feeds:ce5fcd2ce0b7"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"stock-label\" (label) was moved 0 px, 56 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 2,
+          "polish": 1,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Core components misrendered — the padlock reads as a tote bag, the AI robot is a full figure instead of a reaching hand, the podium is missing entirely, and the split blueprint-grid background was never applied — so neither half of the joke (hearing or encryption crack) comes through; this needs a rebuild before it can publish.",
+        "revisionNotes": [
+          "The podium component never rendered—there's no box/barrier between the executive and lawmakers, so the hearing scene reads as a sad man standing next to two children. Rebuild the podium raw shape in front of the executive at the specified offset.",
+          "Lawmakers have pose 'sit' but are drawn standing on bare ground with no bench or desk—add a simple raw bench/desk prop under them so the seated hearing row is legible.",
+          "The cracking-padlock raw shape renders as a tote bag (arc handle + flat rectangle body) instead of a lock split down the middle. Widen the gap between the two body halves at the crack line and keep the keyhole circle centered on the seam so it reads as a padlock.",
+          "The robot is a full standing figure next to the coin, not 'a small hand reaching out through the crack.' Scale it down to ~0.2 and redesign as just an arm/hand prop poking through the crack, grabbing toward the coin.",
+          "The keyhole accent circle and the coin are both yellow and overlapping, reading as two stacked coins. Move the coin lower, clearly falling below the crack, away from the keyhole circle.",
+          "Brief calls for a split blueprint-grid background (paper left / blue right with grid lines); still is one flat navy fill with an unrelated light-blue wave footer. Restore the grid and left/right paper-blue split called out in the style card."
+        ]
+      },
+      "average": 2.14,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"stock-label\" (label) was moved 0 px, 8 px to stay inside the safe area",
+          "\"divider\" extends outside the safe area in the final frame (x 0…540, y 0…1080)",
+          "\"furniture\" extends outside the safe area in the final frame (x 55…525, y 657…832)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Reads as \"something falls on both sides\" but the actual AI mechanism (the robot hand reaching for the coin) is nearly invisible, a duplicate coin-like shape muddies the right panel's focal point, and the split-blueprint-with-divider staging closely echoes a recent piece — average falls short of the publish bar.",
+        "revisionNotes": [
+          "Scale up the robot-hand to ~1.4 and move it clear of the lock's own accent circle (currently both sit in the crack at y~0.55-0.6 and blend together) so the mechanical hand reaching for the coin is actually visible.",
+          "Two yellow circles read as two coins on the right (the lock's built-in accent circle in the crack, plus the separate coin component below) — drop the lock's extra accent dot and keep one coin clearly falling through the crack.",
+          "Furniture (podium/desk) is clipped by the safe area per lint warning (y 657-832); scale it to ~0.9 and shift up so the executive's and lawmakers' feet aren't cut off at the bottom edge.",
+          "Rebalance vertical spacing on both halves: there's a large empty gap between the chart (y:0.24) and the executive group (y:0.78), and similarly on the right between the lock and the lone coin below — pull the lower clusters up toward y:0.6-0.65 to fill the square better.",
+          "This split blueprint-grid composition with a center divider is very close to the recent 'separate matters' piece in the batch; differentiate with a different divider treatment (diagonal, or no visible rule line) or a non-blue background so it doesn't read as a repeat.",
+          "The two seated lawmakers are scaled small (0.55) and pressed against the podium furniture, reading as one blob at a glance — add a touch more horizontal spacing between podium and the seated pair, or scale lawmakers to 0.65, so 'a row of lawmakers' is legible."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"stock-label\" (label) was moved 0 px, 24 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Casting is correct (humans for the executive and lawmakers) and the blueprint style is cleanly rendered, but the key visual metaphor on the right — robot hand reaching through the crack for the falling coin — doesn't read, the building icon is illegible, and the look repeats recent blueprint-grid pieces too closely; average falls below the pass bar.",
+        "revisionNotes": [
+          "The robot-hand raw shape (diamond with radiating lines) reads as a dart or gem, not a reaching claw — redesign the silhouette with clear pincer/finger shapes and move it to touch the coin (anchor ~x=0.735,y=0.56) instead of floating in the gap below the crack.",
+          "The coin sits isolated in blank space well below the lock with no visual link to the crack — scale it up to ~1.4 and overlap its top edge with the bottom of the crack so it reads as falling through.",
+          "The 'building' raw component (top-left, thin striped box) reads as a trash can or battery, not an office building — rebuild with a visible roofline and 2-3 window rows, scale to 1.1, and move it flush beside the chart instead of floating separately to its left.",
+          "lawmaker-a and lawmaker-b's inner hands touch/overlap at center — increase horizontal spacing between them by ~0.03 to remove the accidental hand-holding look.",
+          "There's a dead empty band across the very top of the frame and another empty gap between the lock and the coin — scale the lock/chart group to ~1.1 or shift content to balance the square better.",
+          "This is at least the third recent slopper using the same blue blueprint-grid-plus-pill-label-plus-building combo (see recent grid row 3); vary the palette, texture, or props so it doesn't blend into the last few."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    }
+  ]
+}
