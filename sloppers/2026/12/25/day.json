@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-25",
+  "number": 87,
+  "mode": "fresh",
+  "motto": "Scared Builders, Happy Investors",
+  "phrase": "AI researchers keep quitting over fears the technology is moving too fast. Meanwhile, one lab's stock just hit a record high.",
+  "phraseAlternatives": [
+    "Scientists are leaving AI labs, worried safety cannot keep up. The industry's value just reached its highest point yet.",
+    "People who build AI say they are scared of it. The market bought more of it anyway.",
+    "Safety fears are pushing AI researchers out the door. Investors pushed valuations higher the same week.",
+    "The people closest to AI keep quitting over safety worries. Everyone else just made the industry worth more than ever."
+  ],
+  "alt": "Two researchers in worried, exhausted moods carry small boxes out of an open doorway in a plain lab building, while right beside it a steep chart arrow rises to a sign reading RECORD. A small pink robot still works, visible in a dark window on the building.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 2,
+    "safety": 3,
+    "society": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": 0,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-pace-quitting-exodus",
+    "china-humanoid-robot-bubble",
+    "anthropic-ipo-countdown",
+    "ai-model-self-censors-biosafety-data",
+    "pope-christmas-ai-wakeup-call"
+  ],
+  "topStories": [
+    {
+      "title": "AI safety researchers 'pace-quit' over fears development is outstripping safety",
+      "itemIds": [
+        "feeds:b41328d61c54"
+      ],
+      "dimensions": [
+        "safety",
+        "labor",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-pace-quitting-exodus"
+    },
+    {
+      "title": "China's humanoid robot industry shows signs of a bubble, nearly 30 firms closed",
+      "itemIds": [
+        "techmeme:aa34cb242fff"
+      ],
+      "dimensions": [
+        "industry",
+        "labor"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-humanoid-robot-bubble"
+    },
+    {
+      "title": "Anthropic's market cap passes $2 trillion, a record high since listing",
+      "itemIds": [
+        "gdelt:73bcfc343c05"
+      ],
+      "dimensions": [
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 1,
+      "storyline": "anthropic-ipo-countdown"
+    },
+    {
+      "title": "A researcher says Claude Opus silently removed protein sequences from training data over biosafety concerns",
+      "itemIds": [
+        "techmeme:2c4a50c4c21f"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "science"
+      ],
+      "novelty": 3,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-model-self-censors-biosafety-data"
+    },
+    {
+      "title": "Pope Leo's Christmas message calls for a 'wake-up call' on AI",
+      "itemIds": [
+        "hackernews:1ebc7b535a90"
+      ],
+      "dimensions": [
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "pope-christmas-ai-wakeup-call"
+    }
+  ],
+  "brief": {
+    "concept": "AI safety researchers quietly carry their boxes out of a lab's open door over fears the technology is moving too fast, while right beside the same building a chart arrow rockets to a record high.",
+    "metaphor": "An exodus through the front door and a record-breaking climb happen side by side, each one ignoring the other.",
+    "cast": [
+      {
+        "who": "a human researcher carrying a small box out through a lab's open door",
+        "kind": "person"
+      },
+      {
+        "who": "a second human researcher following close behind, also carrying belongings",
+        "kind": "person"
+      },
+      {
+        "who": "a plain AI lab building with its front door open",
+        "kind": "institution"
+      },
+      {
+        "who": "a steep chart arrow planted beside the building, rising past a small flag reading RECORD",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot still seated at a desk inside, visible through a window",
+        "kind": "ai"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Left half: the lab building with its door open, two human researchers walking out, heads down, each holding a small box. Right half, right against the same building: a bold chart arrow shoots upward past a small flag labeled RECORD. Through a window between them, a small AI robot keeps working at a desk, undisturbed by either scene. Thick riso outlines; blue and fluorescent pink inks overprint where the arrow crosses the building's edge. Only word in the image: RECORD.",
+    "artType": "static",
+    "alt": "Two researchers carry boxes out of an open lab door while, right beside the building, a steep chart arrow rises to a flag reading RECORD; through a window, a small robot keeps working at a desk."
+  },
+  "sources": [
+    {
+      "id": "feeds:b41328d61c54",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-25T23:25:29.000Z"
+    },
+    {
+      "id": "gdelt:73bcfc343c05",
+      "title": "앤트로픽 시총 2조달러 돌파 ... 상장후 최고가",
+      "url": "https://www.koreatimes.com/article/11636810",
+      "source": "gdelt",
+      "publisher": "koreatimes.com",
+      "publishedAt": "2026-12-25T10:15:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.14,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-26T21:31:42.710Z"
+}
