@@ -1,0 +1,97 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Casting is right (robot for AI, human for the person) but the intended left/right split between the two unrelated news stories never materializes, and overlapping props (tag crossing the chart line, brake merging into the human's arm) read as rendering bugs rather than intentional metaphor — this needs another pass before publishing.",
+        "revisionNotes": [
+          "The brake should pin the speech bubble flat per the brief, but it's rendered between the human's arm and robot's shoulder instead, so the bubble above still looks like a normal open bubble — reattach the brake to the bubble (side: bottom, over the tail).",
+          "Fix the overlap where the 'Pay Cut' tag crosses directly over the falling chart line — move the tag below the chart's last point, or scale the chart down to 0.6 to clear space.",
+          "The coin floats awkwardly between the chart and building roofline, disconnected from 'money that used to be a tall stack' — attach it to the building's top-left corner and reduce scale so it reads as sitting on the building.",
+          "Add a visible thin vertical divider (raw rect, full height, centered) to realize the brief's 'split frame down the middle' — right now all four elements sit in one undivided scene, losing the two-companies setup.",
+          "Pull the human figure further right (offset from -250 toward -150) so it groups with the robot on the right half instead of crowding the datacenter on the left half.",
+          "Stock chart + coin + building + figures echoes a recent slopper's icon set (chart/coin/people/robot) — swap the coin+chart pairing for a shrinking stack-of-bills raw shape to feel fresher."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 4,
+          "novelty": 2,
+          "kindness": 3
+        },
+        "verdict": "A clean, on-style split illustration, but the money-to-coin metaphor is illegible, the layout repeats a recent composition (building/chart vs. human/robot split), and the human's gesture doesn't match the brief, so it falls short of publish quality.",
+        "revisionNotes": [
+          "The shrunken-money prop above the building reads as a thin pill/capsule, not cash; redraw it as a single flat coin disc on the rooftop (scale ~1.1, accent color) so the 'token amount' metaphor is instantly legible.",
+          "Large empty space sits in the bottom-left and top-right quadrants; lower the building/chart cluster slightly or add a small ground shadow so both halves use the square evenly.",
+          "This split-frame layout (building+chart left, human+robot right) closely echoes a recent slopper's composition; try a diagonal or color-block divider instead of the centered vertical line to differentiate it.",
+          "Human's raised arm reads as resting on the robot's shoulder rather than pointing at the pressed-down bubble per the brief; angle the arm/hand up toward the red brake bar to sell the 'added safeguard' beat.",
+          "Subject matter (teen deaths linked to chatbots) is heavy for this lighthearted icon style; keep focus on the fix (brake/bar) rather than the robot's worried face to avoid any read of trivializing the harm."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"human\" (human) was moved -29 px, 0 px to stay inside the artboard"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The split-frame idea and robot/human casting are sound, but overlapping shapes on the left (coin crashing into the Pay Cut tag and a messy arrowhead) and an awkward human pose colliding into the robot create real clutter and polish bugs, and the composition closely repeats recent sloppers — not ready to publish.",
+        "revisionNotes": [
+          "Detach the coin from the Pay Cut tag/chart cluster — it currently overlaps the tag, obscuring the letters 'ay C'. Re-anchor the coin clearly above the building roof with a gap from the chart's bottom label.",
+          "Clean up the chart's end-arrow: it renders as a messy dark blob tangled with the descending line and the Pay Cut tag below it. Simplify to a small clean triangle arrowhead, offset clear of the tag.",
+          "Rework the human's pose: rotated -22° and leaning into the robot's torso reads as a collision, not 'reaching toward the bubble.' Stand the human upright near x=0.88 with the raised arm pointed up at the brake/bubble instead of into the robot's chest panel.",
+          "Left cluster (chart, tag, coin, building) is stacked too tightly in one narrow vertical band — add spacing or scale the chart down to ~0.5 so the coin has clear room and doesn't collide with the tag.",
+          "This split-frame formula (stock chart + tag + building + coin, paired with robot + human) closely echoes recent sloppers (e.g., the 'STOCK' tile). Vary the divider, label placement, or palette accent to read as fresh.",
+          "Double-check all attachTo offsets after the human's -29px artboard nudge — confirm the reposition didn't push the coin/chart into their current overlap."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}

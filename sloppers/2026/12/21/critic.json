@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"chips-label\" (label) was moved 35 px, 0 px to stay inside the safe area",
+          "\"arch\" (raw) was moved 0 px, -28 px to stay inside the artboard",
+          "\"chips\" extends outside the safe area in the final frame (x 43…151, y 516…665)",
+          "\"arch\" extends outside the safe area in the final frame (x 420…660, y 806…1074)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The core gag stalls because the tiny wedding arch — the whole point of the joke — is sunk into the ground and clipped at the bottom edge, leaving the toy bride/groom nearly invisible; combined with a clipped chip stack and a disconnected floating plug, this needs a composition fix before publishing.",
+        "revisionNotes": [
+          "Raise the 'arch' anchor: change offset from [0,150] to about [0,40] so the full arch and both toy figures sit above the ground line — lint shows it clipped at y 806…1074, burying the bride/groom (the actual punchline) at the bottom edge.",
+          "Nudge 'chips' offset right by ~15px (from -10 to +10) so the stack stays inside the safe area; lint shows it clipped on the left (x 43…151).",
+          "Scale up the two toy figures inside the arch raw shape so they read as a bride/groom pair rather than a buried blob at this resolution.",
+          "Add a short wall-plate/baseboard raw shape under the plug, or lower it slightly, so it reads as mounted on a wall rather than floating disconnected near the human's reaching arm.",
+          "Keep the robot's proud pose, the wavy poetry bubble, and the worried human reaching for the plug — those read clearly and support the phrase well."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"chips-label\" (label) was moved 15 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 4,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "Clears the bar, but two beats are muddled: the human's arm points sideways with no visual line to the wall plug, and the 'wedding arch' reads more like a basket with two dolls than a wedding scene, so the punchline takes a second look to land.",
+        "revisionNotes": [
+          "Angle the human's arm diagonally upward toward the plug instead of straight out — the pointed arm ends well below/left of the plug, so 'reaching for the outlet' doesn't read; switch to a reach pose or move the plug/plate to about (0.8, 0.45) so the hand nearly meets it.",
+          "Strengthen the wedding-arch component: thicken the two side posts and add a crossbar or small flower cluster at the peak so it doesn't read as a tote-bag handle; the thin curve plus teal rectangle sides currently scans as a basket.",
+          "Give the two toy figures under the arch one small distinguishing prop each (tiny veil shape, bowtie shape) at this scale so 'wedding' is legible rather than two generic color-blocked peg dolls.",
+          "Nudge the arch element up slightly (reduce the +40 y offset) so its base doesn't sit flush on the horizon seam, which currently makes it look like it's sinking into the ground plane.",
+          "Shift the CHIPS stack a touch further left (offset around -20, 60) to clear more air between it and the robot's raised arm."
+        ]
+      },
+      "average": 3.71,
+      "passed": true
+    }
+  ]
+}

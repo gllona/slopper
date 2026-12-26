@@ -1,0 +1,121 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {},
+  "elements": [
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": "left-third",
+      "scale": 1.1,
+      "props": {
+        "mood": "proud",
+        "arms": "up",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "chips",
+      "component": "raw",
+      "attachTo": "bot",
+      "side": "left",
+      "offset": [
+        10,
+        60
+      ],
+      "scale": 0.9,
+      "props": {
+        "width": 140,
+        "height": 170
+      },
+      "svg": "<ellipse cx=\"70\" cy=\"162\" rx=\"55\" ry=\"10\" class=\"r-shade\"/><rect x=\"10\" y=\"112\" width=\"120\" height=\"48\" rx=\"14\" class=\"r-accent\"/><rect x=\"20\" y=\"58\" width=\"100\" height=\"48\" rx=\"14\" class=\"r-body\"/><rect x=\"30\" y=\"6\" width=\"80\" height=\"46\" rx=\"14\" class=\"r-accent-2\"/>"
+    },
+    {
+      "id": "chips-label",
+      "component": "label",
+      "attachTo": "chips",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "CHIPS",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "arch",
+      "component": "raw",
+      "at": "center-third",
+      "offset": [
+        0,
+        40
+      ],
+      "scale": 1,
+      "props": {
+        "width": 300,
+        "height": 340
+      },
+      "svg": "<ellipse cx=\"150\" cy=\"326\" rx=\"95\" ry=\"14\" class=\"r-shade\"/><path d=\"M40,110 Q150,-10 260,110 L260,145 Q150,25 40,145 Z\" class=\"r-body-alt\"/><rect x=\"48\" y=\"100\" width=\"26\" height=\"220\" rx=\"12\" class=\"r-accent-2\"/><rect x=\"226\" y=\"100\" width=\"26\" height=\"220\" rx=\"12\" class=\"r-accent-2\"/><circle cx=\"118\" cy=\"230\" r=\"22\" class=\"r-paper\"/><path d=\"M98,252 L138,252 L152,320 L84,320 Z\" class=\"r-accent\"/><circle cx=\"182\" cy=\"230\" r=\"22\" class=\"r-paper\"/><rect x=\"160\" y=\"252\" width=\"44\" height=\"68\" rx=\"10\" class=\"r-ink\"/><rect x=\"176\" y=\"252\" width=\"12\" height=\"8\" rx=\"2\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "bubble",
+      "component": "raw",
+      "attachTo": "bot",
+      "side": "top",
+      "offset": [
+        40,
+        -20
+      ],
+      "scale": 1,
+      "props": {
+        "width": 240,
+        "height": 160
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"220\" height=\"100\" rx=\"40\" class=\"r-paper\"/><path d=\"M50,120 L30,155 L85,122 Z\" class=\"r-paper\"/><path d=\"M40,40 Q60,25 80,40 T120,40 T160,40 T200,40\" class=\"r-thin\"/><path d=\"M40,65 Q60,50 80,65 T120,65 T160,65 T200,65\" class=\"r-thin\"/><path d=\"M40,90 Q60,75 80,90 T120,90 T160,90 T200,90\" class=\"r-thin\"/>"
+    },
+    {
+      "id": "human",
+      "component": "human",
+      "at": "right-third",
+      "scale": 1,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "plate",
+      "component": "raw",
+      "at": {
+        "x": 0.87,
+        "y": 0.3
+      },
+      "scale": 1,
+      "props": {
+        "width": 140,
+        "height": 170
+      },
+      "svg": "<rect x=\"5\" y=\"5\" width=\"130\" height=\"135\" rx=\"18\" class=\"r-paper\"/><rect x=\"0\" y=\"135\" width=\"140\" height=\"16\" rx=\"6\" class=\"r-ink\"/><ellipse cx=\"70\" cy=\"160\" rx=\"60\" ry=\"9\" class=\"r-shade\"/>"
+    },
+    {
+      "id": "plug",
+      "component": "raw",
+      "at": {
+        "x": 0.87,
+        "y": 0.3
+      },
+      "scale": 1,
+      "props": {
+        "width": 110,
+        "height": 150
+      },
+      "svg": "<rect x=\"5\" y=\"5\" width=\"100\" height=\"140\" rx=\"16\" class=\"r-body-alt\"/><rect x=\"35\" y=\"55\" width=\"10\" height=\"30\" rx=\"4\" class=\"r-ink\"/><rect x=\"65\" y=\"55\" width=\"10\" height=\"30\" rx=\"4\" class=\"r-ink\"/><circle cx=\"55\" cy=\"25\" r=\"5\" class=\"r-ink\"/>"
+    }
+  ],
+  "alt": "A small AI robot stands proudly next to a tiny wedding arch holding a bride and groom figure, with a wavy speech bubble of poetry above it. A labeled stack of CHIPS blocks sits untouched beside the robot, while a worried person reaches toward a wall outlet mounted on a small panel, not quite touching it."
+}

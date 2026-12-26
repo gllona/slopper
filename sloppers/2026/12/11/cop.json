@@ -1,0 +1,21 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase states 'officials in 25 states said an AI-driven cyberattack had knocked out unemployment systems,' but the source says the number of affected states 'grew to at least 25 and some attributed the attacks to artificial intelligence' — only 'some,' not officials across all 25 states, made the AI-driven claim; only Maryland's governor is quoted directly.",
+          "suggestion": "Reword to match the source's scope, e.g. 'officials said an AI-driven cyberattack had knocked out unemployment systems in Maryland as outages spread to at least 25 states' or 'some officials among 25 affected states blamed an AI-driven cyberattack.'",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}
