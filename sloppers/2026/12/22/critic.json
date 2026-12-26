@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The dual-gatekeeping metaphor reads with a moment's study, but merged limbs make the props illegible and the blueprint-style split-scene composition repeats the last two sloppers too closely to call it fresh — doesn't clear the bar today.",
+        "revisionNotes": [
+          "Wrench prop is swallowed by the handshake-like overlap between human-wrench's hand and robot1's arm — add a visible gap and redraw the wrench with two clear circular jaws so it doesn't read as the human and robot touching.",
+          "Magnifier-prop disappears into human-magnifier's arm, which looks like it's stuck through drawer1 — pull the arm back, show the magnifying-glass circle clearly between hand and drawer face.",
+          "Brief calls for the robot to block a person at 'a small gate' but no gate component exists, just the ACCESS label floating on a stick above the robot — add a raw-shape turnstile or arch at robot1's position (scale ~1.0) so the blocking beat is physical, not just textual.",
+          "Add a vertical divider line down the center (as in the HALT blueprint scene) to visually split the ACCESS half from the PROOF half; right now all four figures read as one continuous row instead of two parallel situations.",
+          "Lock icon on drawer1 is a tiny badge (~36x26) easy to miss at small size — scale it up or swap for a bigger raw padlock shape so 'won't budge' is legible in 3 seconds.",
+          "Blueprint background with a blue grid has appeared twice in the last eight sloppers (HALT, Awards Season) — shift palette (e.g., warmer accent, lighter grid density) or swap to a different style card option to avoid feeling like a repeat."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"wrench-prop\" (raw) was moved 116 px, 0 px to stay inside the artboard",
+          "\"proof-sign\" (label) was moved -29 px, 0 px to stay inside the safe area",
+          "\"human-wrench\" extends outside the safe area in the final frame (x 25…191, y 501…842)",
+          "\"wrench-prop\" extends outside the safe area in the final frame (x 14…104, y 653…685)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The split-screen concept and casting are coherent and kind, but a hidden gate structure, an illegible wrench prop clipping the frame, and strong visual overlap with the recent HALT blueprint slopper keep this below the publish bar.",
+        "revisionNotes": [
+          "The gate-arch turnstile bars are nearly invisible behind robot1 (they blend into the antenna pole and chest panel) — pull the bars forward or offset robot1 by +0.03x so the 'small gate' the human is stopped at actually reads.",
+          "wrench-prop renders as two overlapping circles on the human's chest, illegible as a wrench — redraw with a clearer open-jaw silhouette and reposition; lint flags it was force-moved 116px and still clips the safe area.",
+          "Move human-wrench off the left edge (lint: extends x 25…191, clipping risk) to roughly x=0.14, scale 0.8, so it isn't hugging the artboard border.",
+          "This split-by-a-ruled-vertical-line blueprint composition closely repeats the recent HALT blueprint slopper (same palette, same literal divider device) — try a diagonal split or a color-block divide instead for novelty.",
+          "Right half (drawer + PROOF tag) sits in a lot of empty space while the left half is cramped around the gate/robot — shift drawer1 and proof-sign slightly left/down to balance weight across the square.",
+          "Magnifying glass currently touches the padlock rather than the drawer itself — nudge magnifier-prop down-left by ~20px so it reads as 'prying at the drawer', matching the brief's 'tugs at a locked drawer'."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 3,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "Right cast and a clean PROOF callout, but two key props (wrench, magnifier) failed to attach where the brief needs them, the split background and blueprint grid texture are missing, and the gate reads as a scanner frame rather than a blockade — average falls below the pass bar.",
+        "revisionNotes": [
+          "Restore the wrench-prop on human-wrench's right hand (offset ~0,70, scale 0.6, rotate -25) — it's missing entirely in the render, so the left figure reads as a generic bystander instead of someone stopped mid-repair.",
+          "Reattach magnifier-prop to human-magnifier's hand, not the drawer's corner — right now the magnifying glass floats on the drawer's lid, so no one visibly reaches for PROOF.",
+          "Render the split background (warm paper left / blueprint navy right per scene.background.type=split) — the still is one flat navy field, losing the two-worlds contrast the motto needs.",
+          "Separate the gate-arch posts/crossbar from the robot's raised arms — right now the robot looks gripped inside a turnstile/scanner rather than standing guard in front of a gate; pull the bars behind the robot at scale ~0.9 so the blocking pose reads clearly.",
+          "Add blueprint grid or corner-tick linework behind the scene to match the style card; compare to other blueprint pieces that use visible grid texture — this one looks like plain flat-icon style instead.",
+          "Keep the yellow PROOF highlight and lock icon, both work well — just tuck the magnifier into human-magnifier's hand near the lock instead of leaving it adrift."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "topStories": [
+    {
+      "title": "A Chatbot Maker Tightens Security Permissions While Facing A Trust Backlash",
+      "itemIds": [
+        "hackernews:de3e0e2f43dd",
+        "feeds:47faceabab2e",
+        "hackernews:237c5121ee02",
+        "gdelt:7d52fed734a7",
+        "gdelt:8caf9f4cfb3e"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "anthropic-restricts-ai-trust-backlash"
+    },
+    {
+      "title": "Lawmakers Pass Sweeping AI Chip Export Controls On China, Which Threatens To Respond",
+      "itemIds": [
+        "feeds:775283ebdac4",
+        "gdelt:4411085dcb31",
+        "gdelt:508783662923",
+        "gdelt:2a7a16495bd9"
+      ],
+      "dimensions": [
+        "policy",
+        "industry",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "us-congress-ai-chip-export-controls"
+    },
+    {
+      "title": "Public Pushback Against AI Grows Across Entertainment, Forums, And Daily Life",
+      "itemIds": [
+        "feeds:c5815ed98949",
+        "hackernews:2fff01a0f22d",
+        "hackernews:86ba25666e67",
+        "hackernews:713e9f9bd8fe"
+      ],
+      "dimensions": [
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "public-ai-fatigue-backlash"
+    },
+    {
+      "title": "US Hospitals Push AI Tools; Nurses Say It Makes Care Worse",
+      "itemIds": [
+        "hackernews:bc4652b0fcc5"
+      ],
+      "dimensions": [
+        "labor",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "hospital-ai-nurses-backlash"
+    },
+    {
+      "title": "AI's Climate Footprint Is Larger Than Previously Measured",
+      "itemIds": [
+        "hackernews:58adffbf5c40"
+      ],
+      "dimensions": [
+        "planet",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-energy-footprint"
+    },
+    {
+      "title": "Mathematicians Demand Proof From AI Labs Claiming To Solve Top Math Problems",
+      "itemIds": [
+        "feeds:1bd8c9ceb12f"
+      ],
+      "dimensions": [
+        "science",
+        "capabilities",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-claims-riemann-proof"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "anthropic-restricts-ai-trust-backlash",
+      "title": "A Chatbot Maker Tightens Controls While Facing A Trust Backlash",
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a small AI robot holding up an ACCESS sign to block a simple request",
+        "a locked drawer marked PROOF that nobody can open",
+        "a speech bubble reading 'trust us' cracking down the middle"
+      ]
+    },
+    {
+      "id": "us-congress-ai-chip-export-controls",
+      "title": "Lawmakers Tighten AI Chip Export Controls On China",
+      "dimensions": [
+        "policy",
+        "industry",
+        "law"
+      ],
+      "motifs": [
+        "a shipping crate of chips stopped at a border gate with a new stamp",
+        "two government buildings pointing papers at each other across an ocean",
+        "a pen hovering over a bill titled EXPORT CONTROLS"
+      ]
+    },
+    {
+      "id": "public-ai-fatigue-backlash",
+      "title": "People Push Back Against AI In Entertainment, Forums, And Daily Life",
+      "dimensions": [
+        "society"
+      ],
+      "motifs": [
+        "a theater marquee with a hand-drawn sign reading NO AI",
+        "a crowd of human figures turning away from a chatbot kiosk",
+        "a forum sign reading HUMANS ONLY propped beside a monitor"
+      ]
+    },
+    {
+      "id": "hospital-ai-nurses-backlash",
+      "title": "Hospitals Push AI Tools; Nurses Say It Makes Things Worse",
+      "dimensions": [
+        "labor",
+        "safety",
+        "society"
+      ],
+      "motifs": [
+        "a nurse holding a chart while a chatbot icon talks over her",
+        "a hospital hallway with a robot cart blocking a nurse's path",
+        "a call button glowing red beside an unanswered AI assistant"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Two top stories (the chatbot maker's security/trust story and the chip export controls story) each score 18 on novelty×magnitude×breadth, far above the fresh threshold of 8 (or 5 for non-industry stories), so today is fresh rather than continuation.",
+  "motto": "Strict Access, Silent Proof",
+  "phrase": "A top chatbot needs permission to scan your site for bugs. Its maker won't show the work behind the huge math problems it says it solved.",
+  "phraseAlternatives": [
+    "One lab locks a simple security check behind a permission screen, yet stays silent on proof for the math problems it claims to have cracked.",
+    "A chatbot maker guards everyday security requests closely, but won't open its books on record-breaking math claims.",
+    "Fixing a bug on your own website now needs special sign-off. Solving a century-old math problem, apparently, does not.",
+    "The same company that locks its chatbot's security tools tight has yet to show its homework on the math problems it says it solved."
+  ],
+  "brief": {
+    "concept": "The same AI company locks a simple security favor behind a permission gate while keeping the real proof of its biggest math claims in a drawer nobody can open.",
+    "metaphor": "Selective transparency: strict gatekeeping for small everyday requests, total silence for the claims that matter most.",
+    "cast": [
+      {
+        "who": "a small round AI chatbot robot holding up a sign reading ACCESS",
+        "kind": "ai"
+      },
+      {
+        "who": "a person holding a wrench, stopped at a small gate",
+        "kind": "person"
+      },
+      {
+        "who": "a person with a magnifying glass reaching for a locked drawer labeled PROOF",
+        "kind": "person"
+      },
+      {
+        "who": "a locked file drawer labeled PROOF",
+        "kind": "object"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split scene on a fine grid: on the left, a small AI chatbot robot plants itself in front of a gate marked ACCESS, blocking a person holding a wrench; on the right, a person with a magnifying glass tugs at a locked drawer marked PROOF that won't budge. One yellow highlight picks out the word PROOF.",
+    "artType": "static",
+    "alt": "On one side a small robot blocks a person holding a wrench at a gate labeled access; on the other side a person with a magnifying glass tries to pry open a locked drawer labeled proof."
+  },
+  "sourceIds": [
+    "hackernews:de3e0e2f43dd",
+    "feeds:1bd8c9ceb12f"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "labor": 2,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 3,
+    "planet": 2,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

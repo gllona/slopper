@@ -1,0 +1,122 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {
+    "type": "grid",
+    "horizon": 0.78,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "human-wrench",
+      "component": "human",
+      "at": {
+        "x": 0.14,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "holds": "none",
+        "color": "body"
+      }
+    },
+    {
+      "id": "wrench-prop",
+      "component": "raw",
+      "attachTo": "human-wrench",
+      "side": "right",
+      "scale": 1,
+      "props": {
+        "width": 90,
+        "height": 40
+      },
+      "svg": "<g class=\"r-line\" fill=\"none\"><path d=\"M10 20 H34 M56 20 H80\" stroke-width=\"6\"/><circle cx=\"34\" cy=\"20\" r=\"10\" stroke-width=\"6\"/><circle cx=\"56\" cy=\"20\" r=\"10\" stroke-width=\"6\"/></g>"
+    },
+    {
+      "id": "robot1",
+      "component": "robot",
+      "at": {
+        "x": 0.36,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "neutral",
+        "arms": "out",
+        "antenna": true,
+        "color": "body"
+      }
+    },
+    {
+      "id": "access-sign",
+      "component": "label",
+      "attachTo": "robot1",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "ACCESS",
+        "size": "md",
+        "kind": "sign",
+        "color": "paper"
+      }
+    },
+    {
+      "id": "human-magnifier",
+      "component": "human",
+      "at": {
+        "x": 0.6,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "holds": "none",
+        "color": "body"
+      }
+    },
+    {
+      "id": "magnifier-prop",
+      "component": "raw",
+      "attachTo": "human-magnifier",
+      "side": "right",
+      "scale": 1,
+      "props": {
+        "width": 70,
+        "height": 90
+      },
+      "svg": "<g class=\"r-line\" fill=\"none\" stroke-width=\"6\"><circle cx=\"28\" cy=\"28\" r=\"20\"/><path d=\"M42 42 L64 64\"/></g>"
+    },
+    {
+      "id": "drawer1",
+      "component": "raw",
+      "at": {
+        "x": 0.8,
+        "y": 0.66
+      },
+      "scale": 1,
+      "props": {
+        "width": 160,
+        "height": 260
+      },
+      "svg": "<g><rect class=\"r-body\" x=\"10\" y=\"10\" width=\"140\" height=\"240\" rx=\"8\" stroke-width=\"4\"/><path class=\"r-line\" d=\"M10 95 H150 M10 180 H150\" stroke-width=\"4\" fill=\"none\"/><rect class=\"r-accent-2\" x=\"62\" y=\"118\" width=\"36\" height=\"26\" rx=\"4\"/><path class=\"r-line\" d=\"M68 118 V104 a12 12 0 0 1 24 0 V118\" fill=\"none\" stroke-width=\"4\"/></g>"
+    },
+    {
+      "id": "proof-sign",
+      "component": "label",
+      "attachTo": "drawer1",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "PROOF",
+        "size": "lg",
+        "kind": "tag",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "Blueprint-style diagram: on the left a small robot with arms out blocks a worried person holding a wrench in front of a sign labeled ACCESS; on the right another worried person with a magnifying glass cannot open a locked file drawer, which has a bright yellow tag reading PROOF."
+}
