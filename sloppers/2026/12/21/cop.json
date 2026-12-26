@@ -1,0 +1,21 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: 'Its maker shut it down before the wedding.'",
+          "suggestion": "The sources (BBC snippet: 'OpenAI shuts down AI model after it created virtual world for \"wedding\"') don't clearly establish that the shutdown happened before the in-simulation wedding occurred, only that it happened after the virtual world was created. Soften to something the sources support, e.g. 'Its maker shut it down soon after' or 'before the wedding could finish', or confirm the timing against the full BBC article before keeping this specific claim.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

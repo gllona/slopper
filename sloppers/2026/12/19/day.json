@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-19",
+  "number": 81,
+  "mode": "fresh",
+  "motto": "Locked Doors And Loud Towers",
+  "phrase": "A top AI lab shut outsiders out of its own research, saying it's for safety. Meanwhile, air traffic controllers say a different AI tool mostly adds confusion.",
+  "phraseAlternatives": [
+    "A leading AI lab locked outsiders out of its own research, citing safety. Air traffic controllers say a different AI tool mostly adds confusion.",
+    "One AI lab is guarding its own safety research like a secret. Nearby, a different AI tool is leaving real controllers more confused, not less.",
+    "A safety-minded AI lab shut its doors to outside researchers. A different AI tool, meanwhile, is leaving air traffic controllers with more questions than answers."
+  ],
+  "alt": "Blueprint-style split scene. Left: a plain building with a bolted yellow padlock over its door and a stack of papers peeking out beside it, while a worried person stands outside holding a blank sign. Right: a human air traffic controller sits at a plain desk console, head surrounded by a tight cluster of overlapping exclamation-mark alert bubbles.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 3,
+    "education": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "anthropic-research-access-restrictions",
+    "faa-ai-air-traffic-confusion",
+    "ai-exam-cheating-nationwide-alert",
+    "ai-job-losses-first-signs"
+  ],
+  "topStories": [
+    {
+      "title": "A Top AI Lab Locks Down Research Access, Sparking Backlash",
+      "itemIds": [
+        "feeds:0a7cb7050698",
+        "hackernews:c682aa497b42",
+        "hackernews:74ceec1c306f",
+        "hackernews:f7a20a189848",
+        "hackernews:5f53f1416664"
+      ],
+      "dimensions": [
+        "safety",
+        "industry",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "anthropic-research-access-restrictions"
+    },
+    {
+      "title": "Air Traffic Controllers Say New AI Rollout Leaves Them Confused",
+      "itemIds": [
+        "feeds:ab0fb5c294ff"
+      ],
+      "dimensions": [
+        "labor",
+        "safety",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "faa-ai-air-traffic-confusion"
+    },
+    {
+      "title": "A Student's Death In South Korea Raises The Stakes Of AI-Cheating Suspicion",
+      "itemIds": [
+        "feeds:e2e24964a7d3"
+      ],
+      "dimensions": [
+        "education",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-exam-cheating-nationwide-alert"
+    },
+    {
+      "title": "Evidence Mounts That AI Is Already Cutting Young People's Job Prospects",
+      "itemIds": [
+        "hackernews:09348bfe4214"
+      ],
+      "dimensions": [
+        "labor",
+        "industry"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-job-losses-first-signs"
+    }
+  ],
+  "brief": {
+    "concept": "A lab bolts a padlock over its own research door in the name of safety, while down the hall of modern life a different AI system buries a human air traffic controller under a swarm of alerts.",
+    "metaphor": "Safety becomes a locked door in one building, and in the next building the same promise of help turns into noise.",
+    "cast": [
+      {
+        "who": "an AI lab building with a heavy padlock bolted over its research door",
+        "kind": "institution"
+      },
+      {
+        "who": "a small group of human researchers standing locked outside, one holding a blank protest sign",
+        "kind": "person"
+      },
+      {
+        "who": "a human air traffic controller seated at a plain console",
+        "kind": "person"
+      },
+      {
+        "who": "a tight cluster of overlapping AI alert speech bubbles crowding the console",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split scene divided by a faint vertical line. Left half: a plain institution building, door replaced by a large padlock shape with a small stack of papers just visible behind it; two or three generic human figures stand outside, one holding a blank sign. Right half: a human controller at a simple desk console; directly above, a dense cluster of plain speech-bubble shapes (each with a small exclamation mark, no readable words) crowds the view. Keep both halves sparse so the padlock and the bubble cluster each read clearly as the joke.",
+    "artType": "static",
+    "alt": "On the left, a building padlocks its research door shut while a few people stand locked outside. On the right, a human air traffic controller is buried under a swarm of overlapping AI alert bubbles."
+  },
+  "sources": [
+    {
+      "id": "feeds:0a7cb7050698",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "id": "hackernews:c682aa497b42",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "hackernews",
+      "publisher": "anthropic.com",
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "id": "hackernews:74ceec1c306f",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "hackernews",
+      "publisher": "news.ycombinator.com",
+      "publishedAt": "2026-12-19T18:29:30.000Z"
+    },
+    {
+      "id": "hackernews:f7a20a189848",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "hackernews",
+      "publisher": "dumpclaude.com",
+      "publishedAt": "2026-12-19T21:29:21.000Z"
+    },
+    {
+      "id": "hackernews:5f53f1416664",
+      "title": "It's Time to Declaude",
+      "url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "source": "hackernews",
+      "publisher": "twitter.com",
+      "publishedAt": "2026-12-19T18:51:14.000Z"
+    },
+    {
+      "id": "feeds:ab0fb5c294ff",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-19T20:43:28.000Z"
+    }
+  ],
+  "critic": {
+    "passed": true,
+    "average": 3.71,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-20T11:42:29.401Z"
+}

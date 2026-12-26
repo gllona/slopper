@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-16",
+  "number": 78,
+  "mode": "fresh",
+  "motto": "Already Outnumbered",
+  "phrase": "Four states are suing to have advanced AI declared a public danger and halted by courts. Meanwhile bots already outnumber the humans those courts want to protect.",
+  "phraseAlternatives": [
+    "Four states want courts to call advanced AI a public danger and stop it. Online, the public is already a minority — most traffic now comes from bots.",
+    "Courts may soon rule on whether advanced AI is too dangerous to build. The humans those courts protect are already a minority online.",
+    "Four states sued to halt advanced AI as a danger to the public. The public, it turns out, now shares the internet mostly with bots."
+  ],
+  "alt": "A government official holds up a HALT sign toward a small worried robot on a construction scaffold beside a courthouse with a pediment, columns, and steps. Across a dividing mark, a tightly packed street of small identical robots fills the frame, with one tiny human squeezed among them, clearly dwarfed.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "policy": 3,
+    "law": 3,
+    "safety": 3,
+    "society": 3,
+    "education": 2,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "states-sue-ai-ultrahazardous-development",
+    "bots-outnumber-humans-online",
+    "google-school-ai-overviews-backlash",
+    "russia-ai-recruitment-tools",
+    "frontier-cyber-defense-models",
+    "datacenter-backlash-campaign"
+  ],
+  "topStories": [
+    {
+      "title": "Four States Sue To Halt 'Ultrahazardous' Frontier AI Development",
+      "itemIds": [
+        "feeds:68603b7724a6",
+        "feeds:c64ced234a59"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "states-sue-ai-ultrahazardous-development"
+    },
+    {
+      "title": "Bots Now Outnumber Humans On The Internet, Report Finds",
+      "itemIds": [
+        "feeds:a14611b56be8"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "bots-outnumber-humans-online"
+    },
+    {
+      "title": "Search Giant Pays $1B, Lets Schools Opt Out Of AI In FTC Settlement",
+      "itemIds": [
+        "feeds:67bf134bd7d8",
+        "feeds:85e64f749e56",
+        "feeds:8425ba6402e6",
+        "hackernews:41589370651c"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "education",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "google-school-ai-overviews-backlash"
+    },
+    {
+      "title": "War Recruiters Used Western AI Tools To Lure Foreign Fighters",
+      "itemIds": [
+        "feeds:edf02c61e793"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "russia-ai-recruitment-tools"
+    },
+    {
+      "title": "A Search Giant Launches A Frontier Cyber-Defense AI Model",
+      "itemIds": [
+        "feeds:c4216e1eab12",
+        "hackernews:624afa75f327"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "frontier-cyber-defense-models"
+    },
+    {
+      "title": "A Contested Mega-Datacenter Wins Approval Despite Public Opposition",
+      "itemIds": [
+        "hackernews:5004d0397202"
+      ],
+      "dimensions": [
+        "planet",
+        "industry",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "datacenter-backlash-campaign"
+    }
+  ],
+  "brief": {
+    "concept": "A courthouse tries to halt a half-built AI system as a public hazard, while just outside, a street crowd reveals that small AI icons have already outnumbered the humans the lawsuit hopes to protect.",
+    "metaphor": "The law arrives to stop the big dangerous machine, only to find the street outside already belongs to its countless smaller cousins.",
+    "cast": [
+      {
+        "who": "a government official holding up a paper stamped HALT",
+        "kind": "person"
+      },
+      {
+        "who": "a courthouse building",
+        "kind": "institution"
+      },
+      {
+        "who": "a tall AI system being built on a scaffold",
+        "kind": "ai"
+      },
+      {
+        "who": "a crowd of small identical AI chat icons filling a street",
+        "kind": "ai"
+      },
+      {
+        "who": "one small human figure standing alone in the crowd",
+        "kind": "person"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split composition on a blueprint grid: left half shows the official in front of the courthouse holding the HALT paper up toward the half-built AI system on its scaffold; right half shows a street filled almost entirely with small identical AI icon shapes, with one tiny human figure dwarfed among them. A thin vertical divider separates the two scenes. Keep each half to 2-3 simple shapes, one yellow highlight on the HALT paper.",
+    "artType": "static",
+    "alt": "On one side, a government official holds up a paper stamped HALT toward a tall AI system under construction outside a courthouse. On the other side, a crowded street is filled almost entirely with small identical AI icons, with only one tiny human figure among them."
+  },
+  "sources": [
+    {
+      "id": "feeds:68603b7724a6",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-16T13:13:06.000Z"
+    },
+    {
+      "id": "feeds:c64ced234a59",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-16T20:48:54.000Z"
+    },
+    {
+      "id": "feeds:a14611b56be8",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "feeds",
+      "publisher": "MIT Technology Review",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": true,
+    "average": 3.86,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-17T18:46:52.642Z"
+}
