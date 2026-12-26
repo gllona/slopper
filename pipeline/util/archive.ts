@@ -24,9 +24,10 @@ export function recentDays(root: string, date: IsoDate, n: number): Day[] {
 
 /**
  * Storylines before `date`: the snapshot saved with the most recent earlier slopper (each day folder keeps
- * `storylines.json` = the state after that day), or knowledge/storylines.json.
+ * `storylines.json` = the state after that day), or the initial seed in knowledge/storylines.json when there is
+ * none. Daily PRs do not update the seed (decision 48), so the lookback is long enough for any realistic gap.
  */
-export function storylinesBefore(root: string, date: IsoDate, knowledgeFile: string, lookbackDays = 14): StorylinesFile {
+export function storylinesBefore(root: string, date: IsoDate, knowledgeFile: string, lookbackDays = 90): StorylinesFile {
   for (let i = 1; i <= lookbackDays; i++) {
     const f = join(dayDir(root, addDays(date, -i)), 'storylines.json');
     if (existsSync(f)) return StorylinesFileSchema.parse(JSON.parse(readFileSync(f, 'utf8')));

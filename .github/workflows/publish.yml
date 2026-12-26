@@ -30,6 +30,8 @@ jobs:
     timeout-minutes: 15
     outputs:
       merged: ${{ steps.merge.outputs.merged }}
+      conflicts: ${{ steps.merge.outputs.conflicts }}
+      errors: ${{ steps.merge.outputs.errors }}
       deploy: ${{ steps.pending.outputs.deploy }}
       sha: ${{ steps.pending.outputs.sha }}
     steps:
@@ -56,24 +58,52 @@ jobs:
           gh pr list --repo "$GITHUB_REPOSITORY" --label slopper --state open --limit 50 \
             --json number,headRefName,createdAt,labels,statusCheckRollup > prs.json
           numbers=$(npm run -s eligible < prs.json)
-          merged=""
+          merged="" conflicts="" errors=""
           if [ "$DRY_RUN" = "true" ]; then
             echo "DRY_RUN=true: would merge: ${numbers:-nothing}"
           else
             for n in $numbers; do
-              ref=$(gh pr view "$n" --repo "$GITHUB_REPOSITORY" --json headRefName --jq .headRefName)
+              # One PR that cannot be merged must not stop the others or the deploy (decision 48).
+              ref=$(jq -r --argjson n "$n" '.[] | select(.number == $n) | .headRefName' prs.json)
               d=$(npm run -s attempt -- date "$ref")
-              gh pr merge "$n" --repo "$GITHUB_REPOSITORY" --squash --delete-branch
+              # GitHub recomputes this after every merge into main and answers UNKNOWN until it is ready
+              for _ in 1 2 3 4 5 6 7 8 9 10; do
+                state=$(gh pr view "$n" --repo "$GITHUB_REPOSITORY" --json mergeable --jq .mergeable || echo UNKNOWN)
+                [ "$state" = UNKNOWN ] || break
+                sleep "${POLL_SECONDS:-3}"
+              done
+              if [ "$state" = CONFLICTING ]; then
+                echo "::warning::#$n ($d) conflicts with main: skipped"
+                # tell Gorka once: the label marks a conflict that was already reported
+                if ! jq -e --argjson n "$n" '.[] | select(.number == $n) | .labels | any(.name == "merge-conflict")' prs.json >/dev/null; then
+                  conflicts="$conflicts #$n"
+                  gh pr comment "$n" --repo "$GITHUB_REPOSITORY" --body "This PR conflicts with \`main\`, so it was not published. Other sloppers are not affected. Resolve the conflict on this branch (merge \`main\` into it) and the next hourly run publishes it, or close the PR." || echo "::warning::could not comment on #$n"
+                  gh pr edit "$n" --repo "$GITHUB_REPOSITORY" --add-label merge-conflict || echo "::warning::could not label #$n"
+                fi
+                continue
+              fi
+              if ! gh pr merge "$n" --repo "$GITHUB_REPOSITORY" --squash --delete-branch; then
+                # the merge itself may have worked (for example, only the branch deletion failed)
+                if [ "$(gh pr view "$n" --repo "$GITHUB_REPOSITORY" --json state --jq .state || true)" != MERGED ]; then
+                  echo "::error::#$n ($d) could not be merged"
+                  errors="$errors #$n"
+                  continue
+                fi
+              fi
               merged="$merged $d"
               # one slopper per date: close the other open attempts for this date (their branches stay)
               jq -r --arg d "$d" --argjson n "$n" \
                 '.[] | select(.number != $n) | select(.headRefName | test("^slopper/" + $d + "(-[0-9]+)?$")) | .number' prs.json |
               while read -r other; do
-                gh pr close "$other" --repo "$GITHUB_REPOSITORY" --comment "Closed: #$n was published for $d. This attempt is kept (its branch stays)."
+                gh pr close "$other" --repo "$GITHUB_REPOSITORY" --comment "Closed: #$n was published for $d. This attempt is kept (its branch stays)." || echo "::warning::could not close #$other"
               done
             done
           fi
-          echo "merged=${merged# }" >> "$GITHUB_OUTPUT"
+          {
+            echo "merged=${merged# }"
+            echo "conflicts=${conflicts# }"
+            echo "errors=${errors# }"
+          } >> "$GITHUB_OUTPUT"
       - name: Anything to deploy?
         id: pending
         run: |
@@ -149,8 +179,40 @@ jobs:
             --data-urlencode "chat_id=$CHAT" \
             --data-urlencode "text=✅ Published:${links}"
 
-  report-failure:
+  # New merge conflicts: one Telegram message per PR, and the run stays green (decision 48).
+  report-conflicts:
+    needs: decide
+    if: needs.decide.outputs.conflicts != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Alert on Telegram
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ vars.TELEGRAM_CHAT_ID }}
+          CONFLICTS: ${{ needs.decide.outputs.conflicts }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$CHAT" ] || { echo "Telegram not configured"; exit 0; }
+          curl -sS --fail-with-body -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=$CHAT" \
+            --data-urlencode "text=⚠️ Not published because of a merge conflict: ${CONFLICTS}. Other sloppers are not affected. $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/pulls"
+
+  # Any other merge error fails the run, but only after the other sloppers were merged and deployed.
+  merge-errors:
     needs: [decide, deploy, tag]
+    if: always() && needs.decide.outputs.errors != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - env:
+          ERRORS: ${{ needs.decide.outputs.errors }}
+        run: |
+          echo "::error::Could not merge: $ERRORS (see the decide job)"
+          exit 1
+
+  report-failure:
+    needs: [decide, deploy, tag, merge-errors]
     if: failure()
     runs-on: ubuntu-24.04
     permissions:
