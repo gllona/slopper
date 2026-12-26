@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-19",
+  "fetchedAt": "2026-12-20T11:08:06.719Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "source": "gdelt",
+      "ok": false,
+      "count": 0,
+      "error": "all GDELT queries failed"
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:9052a0a184a3",
+      "source": "feeds",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "The year AI got better, and the backlash got worse",
+      "snippet": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:adef9b9e8835",
+      "source": "feeds",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "Of course AI can’t make GTA VI",
+      "snippet": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:badef38f512a",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "title": "Our favorite Installer things of 2026",
+      "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional…",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:85502e85a66a",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "snippet": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:e7f3ea23f186",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "snippet": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:ab0fb5c294ff",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "snippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:0a7cb7050698",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:e2e24964a7d3",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "snippet": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "publishedAt": "2026-12-19T23:05:29.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:a0dfaf426e50",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261219/p14",
+      "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+      "snippet": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 — They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off…",
+      "publishedAt": "2026-12-19T21:00:50.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:3d29c45c36a1",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261219/p13",
+      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+      "snippet": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain — Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into…",
+      "publishedAt": "2026-12-19T17:55:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:74ceec1c306f",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "snippet": "1502 points and 470 comments on Hacker News (https://news.ycombinator.com/item?id=50968353).",
+      "publishedAt": "2026-12-19T18:29:30.000Z",
+      "score": 1502,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:c682aa497b42",
+      "source": "hackernews",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "snippet": "783 points and 798 comments on Hacker News (https://news.ycombinator.com/item?id=50960304).",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "score": 783,
+      "publisher": "anthropic.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:db679f147341",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "snippet": "707 points and 123 comments on Hacker News (https://news.ycombinator.com/item?id=50968901).",
+      "publishedAt": "2026-12-19T19:18:21.000Z",
+      "score": 707,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f7a20a189848",
+      "source": "hackernews",
+      "url": "https://dumpclaude.com/",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "snippet": "262 points and 63 comments on Hacker News (https://news.ycombinator.com/item?id=50970379).",
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "score": 262,
+      "publisher": "dumpclaude.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:5f53f1416664",
+      "source": "hackernews",
+      "url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "title": "It's Time to Declaude",
+      "snippet": "180 points and 7 comments on Hacker News (https://news.ycombinator.com/item?id=50968602).",
+      "publishedAt": "2026-12-19T18:51:14.000Z",
+      "score": 180,
+      "publisher": "twitter.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:4919d342c3fc",
+      "source": "hackernews",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "Brilliant computer chip Diné weaving",
+      "snippet": "168 points and 19 comments on Hacker News (https://news.ycombinator.com/item?id=50967977).",
+      "publishedAt": "2026-12-19T17:58:06.000Z",
+      "score": 168,
+      "publisher": "righto.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:56acda677a15",
+      "source": "hackernews",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "title": "Muse Video 2",
+      "snippet": "115 points and 91 comments on Hacker News (https://news.ycombinator.com/item?id=50960160).",
+      "publishedAt": "2026-12-19T01:23:13.000Z",
+      "score": 115,
+      "publisher": "dev.meta.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:54c0130a1171",
+      "source": "hackernews",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "snippet": "105 points and 31 comments on Hacker News (https://news.ycombinator.com/item?id=50967147).",
+      "publishedAt": "2026-12-19T16:58:16.000Z",
+      "score": 105,
+      "publisher": "cloud.google.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:4b2225bc7fd8",
+      "source": "hackernews",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "snippet": "83 points and 9 comments on Hacker News (https://news.ycombinator.com/item?id=50967788).",
+      "publishedAt": "2026-12-19T17:41:33.000Z",
+      "score": 83,
+      "publisher": "manifold.security",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:98776074b0ea",
+      "source": "hackernews",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "title": "Linux in the Land of LLMs [video]",
+      "snippet": "81 points and 11 comments on Hacker News (https://news.ycombinator.com/item?id=50966500).",
+      "publishedAt": "2026-12-19T16:08:32.000Z",
+      "score": 81,
+      "publisher": "youtube.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:09348bfe4214",
+      "source": "hackernews",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "snippet": "66 points and 24 comments on Hacker News (https://news.ycombinator.com/item?id=50969502).",
+      "publishedAt": "2026-12-19T20:04:52.000Z",
+      "score": 66,
+      "publisher": "reuters.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:5798a41b9f24",
+      "source": "hackernews",
+      "url": "https://mlnews.fyi/",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "snippet": "33 points and 26 comments on Hacker News (https://news.ycombinator.com/item?id=50962553).",
+      "publishedAt": "2026-12-19T07:25:36.000Z",
+      "score": 33,
+      "publisher": "mlnews.fyi",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:9e5dc05611f6",
+      "source": "hackernews",
+      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "title": "US retail investors' exposure to AI stocks grows to more than a third",
+      "snippet": "23 points and 9 comments on Hacker News (https://news.ycombinator.com/item?id=50968446).",
+      "publishedAt": "2026-12-19T18:37:48.000Z",
+      "score": 23,
+      "publisher": "ft.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0f6e124094b7",
+      "source": "hackernews",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+      "snippet": "23 points and 4 comments on Hacker News (https://news.ycombinator.com/item?id=50967763).",
+      "publishedAt": "2026-12-19T17:39:48.000Z",
+      "score": 23,
+      "publisher": "theguardian.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:53dd2707958c",
+      "source": "hackernews",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "title": "Notes from Atop the AI Summit",
+      "snippet": "23 points and 1 comments on Hacker News (https://news.ycombinator.com/item?id=50965255).",
+      "publishedAt": "2026-12-19T14:23:31.000Z",
+      "score": 23,
+      "publisher": "idlewords.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:c22304aeb15b",
+      "source": "hackernews",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "snippet": "23 points and 3 comments on Hacker News (https://news.ycombinator.com/item?id=50961357).",
+      "publishedAt": "2026-12-19T04:20:40.000Z",
+      "score": 23,
+      "publisher": "twitter.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:01051b43f270",
+      "source": "hackernews",
+      "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+      "snippet": "22 points and 1 comments on Hacker News (https://news.ycombinator.com/item?id=50970628).",
+      "publishedAt": "2026-12-19T21:58:28.000Z",
+      "score": 22,
+      "publisher": "jacob.gold",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:760d04cbb39e",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50970720",
+      "title": "Improve HN: Hide all AI-related posts (including this one)",
+      "snippet": "20 points and 15 comments on Hacker News (https://news.ycombinator.com/item?id=50970720).",
+      "publishedAt": "2026-12-19T22:07:12.000Z",
+      "score": 20,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a8f808780c79",
+      "source": "hackernews",
+      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "title": "HSBC blocks customers from linking AI tools to accounts",
+      "snippet": "20 points and 4 comments on Hacker News (https://news.ycombinator.com/item?id=50967756).",
+      "publishedAt": "2026-12-19T17:39:15.000Z",
+      "score": 20,
+      "publisher": "thetimes.com",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:050531955e6e",
+      "source": "huggingface",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "Trending open model: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "snippet": "Task: image-text-to-text. 4172 likes, 121760 downloads.",
+      "publishedAt": "2026-12-12T15:40:56.000Z",
+      "score": 3340,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:ecfe77bc5040",
+      "source": "huggingface",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "Trending open model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "snippet": "Task: image-text-to-text. 1843 likes, 20465 downloads.",
+      "publishedAt": "2026-12-16T13:29:19.000Z",
+      "score": 1667,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:ff6a9d3ae94f",
+      "source": "huggingface",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "Trending open model: meta-models/Muse-Glimmer-1.5-30B",
+      "snippet": "Task: image-text-to-text. 906 likes, 14907 downloads.",
+      "publishedAt": "2026-12-10T21:32:05.000Z",
+      "score": 833,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:85d0a198e9da",
+      "source": "huggingface",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "title": "Trending open model: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "snippet": "Task: image-text-to-text. 684 likes, 5548 downloads.",
+      "publishedAt": "2026-12-16T13:27:53.000Z",
+      "score": 570,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:225b05dda418",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "title": "Trending open model: ACE-Music/ACE-Music-V1-Flash",
+      "snippet": "Task: text-to-audio. 1232 likes, 11706 downloads.",
+      "publishedAt": "2026-12-11T04:24:00.000Z",
+      "score": 477,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}

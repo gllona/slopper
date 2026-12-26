@@ -1,0 +1,153 @@
+{
+  "topStories": [
+    {
+      "title": "A Top AI Lab Locks Down Research Access, Sparking Backlash",
+      "itemIds": [
+        "feeds:0a7cb7050698",
+        "hackernews:c682aa497b42",
+        "hackernews:74ceec1c306f",
+        "hackernews:f7a20a189848",
+        "hackernews:5f53f1416664"
+      ],
+      "dimensions": [
+        "safety",
+        "industry",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "anthropic-research-access-restrictions"
+    },
+    {
+      "title": "Air Traffic Controllers Say New AI Rollout Leaves Them Confused",
+      "itemIds": [
+        "feeds:ab0fb5c294ff"
+      ],
+      "dimensions": [
+        "labor",
+        "safety",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "faa-ai-air-traffic-confusion"
+    },
+    {
+      "title": "A Student's Death In South Korea Raises The Stakes Of AI-Cheating Suspicion",
+      "itemIds": [
+        "feeds:e2e24964a7d3"
+      ],
+      "dimensions": [
+        "education",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-exam-cheating-nationwide-alert"
+    },
+    {
+      "title": "Evidence Mounts That AI Is Already Cutting Young People's Job Prospects",
+      "itemIds": [
+        "hackernews:09348bfe4214"
+      ],
+      "dimensions": [
+        "labor",
+        "industry"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-job-losses-first-signs"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "anthropic-research-access-restrictions",
+      "title": "A Lab Restricts Outside Access To Its Own AI Research, Citing Safety",
+      "dimensions": [
+        "safety",
+        "industry",
+        "society"
+      ],
+      "motifs": [
+        "a lab building bolting a padlock over its own research shelf",
+        "a small crowd of researchers holding blank protest signs outside a locked gate",
+        "a stack of research papers shrinking behind a closing door"
+      ]
+    },
+    {
+      "id": "faa-ai-air-traffic-confusion",
+      "title": "An Aviation Agency's AI Rollout Confuses Air Traffic Controllers",
+      "dimensions": [
+        "labor",
+        "safety",
+        "policy"
+      ],
+      "motifs": [
+        "a control-tower console flooded with overlapping AI alert bubbles",
+        "a human controller holding headphones, surrounded by blinking prompts",
+        "a small plane icon circling above a cluttered dashboard"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The AI-research-restriction backlash story scores novelty3 x magnitude2 x breadth3 = 18, clearing even the stricter industry threshold of 8; the FAA air-traffic story scores 3x2x2=12, clearing the non-industry threshold of 5. Either alone makes today fresh.",
+  "motto": "Locked Doors And Loud Towers",
+  "phrase": "A top AI lab shut outsiders out of its own research, saying it's for safety. Meanwhile, air traffic controllers say a different AI tool mostly adds confusion.",
+  "phraseAlternatives": [
+    "A leading AI lab locked outsiders out of its own research, citing safety. Air traffic controllers say a different AI tool mostly adds confusion.",
+    "One AI lab is guarding its own safety research like a secret. Nearby, a different AI tool is leaving real controllers more confused, not less.",
+    "A safety-minded AI lab shut its doors to outside researchers. A different AI tool, meanwhile, is leaving air traffic controllers with more questions than answers."
+  ],
+  "brief": {
+    "concept": "A lab bolts a padlock over its own research door in the name of safety, while down the hall of modern life a different AI system buries a human air traffic controller under a swarm of alerts.",
+    "metaphor": "Safety becomes a locked door in one building, and in the next building the same promise of help turns into noise.",
+    "cast": [
+      {
+        "who": "an AI lab building with a heavy padlock bolted over its research door",
+        "kind": "institution"
+      },
+      {
+        "who": "a small group of human researchers standing locked outside, one holding a blank protest sign",
+        "kind": "person"
+      },
+      {
+        "who": "a human air traffic controller seated at a plain console",
+        "kind": "person"
+      },
+      {
+        "who": "a tight cluster of overlapping AI alert speech bubbles crowding the console",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split scene divided by a faint vertical line. Left half: a plain institution building, door replaced by a large padlock shape with a small stack of papers just visible behind it; two or three generic human figures stand outside, one holding a blank sign. Right half: a human controller at a simple desk console; directly above, a dense cluster of plain speech-bubble shapes (each with a small exclamation mark, no readable words) crowds the view. Keep both halves sparse so the padlock and the bubble cluster each read clearly as the joke.",
+    "artType": "static",
+    "alt": "On the left, a building padlocks its research door shut while a few people stand locked outside. On the right, a human air traffic controller is buried under a swarm of overlapping AI alert bubbles."
+  },
+  "sourceIds": [
+    "feeds:0a7cb7050698",
+    "hackernews:c682aa497b42",
+    "hackernews:74ceec1c306f",
+    "hackernews:f7a20a189848",
+    "hackernews:5f53f1416664",
+    "feeds:ab0fb5c294ff"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 3,
+    "education": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
