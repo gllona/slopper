@@ -43,6 +43,12 @@ Status: ✅ done · 🟡 in progress · ⬜ not started · 🔒 waiting for Gork
 
 ## After launch: fixes
 
+- 2026-12-26: nothing was published after Slopper #78 (17 Dec) and `publish` failed every hour from 20 Dec. Every
+  daily PR rewrote `knowledge/storylines.json`, so any two open PRs conflicted. After #170 was merged, #172 could
+  not be, and the merge loop stopped there: no later PR and no deploy. Fix (decision 48): daily PRs contain only
+  their day folder, and the publisher skips and reports a PR it cannot merge. The PRs that were already open are
+  repaired once by merging `main` into their branches (keeping `main`'s copy of the file).
+
 - 2026-10-08: Slopper #8 was stuck: the regenerate limit (2) refused another try, and reopening an earlier attempt
   (#33) failed because regenerating deleted and recreated the shared branch. Unblocked by pushing `pull/33/head`
   back to `slopper/2026-10-07` and reopening #33 (published 19:04 Panama). Fix (decision 47): one branch per

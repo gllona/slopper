@@ -101,7 +101,7 @@ The quality bar and spirit are similar to Simon Willison's "pelican riding a bic
 | **Publication date** | Slopper date + 1: the day it is published, used in its public URL (decision 43). |
 | **Digest** | Deterministic JSON bundle of fetched items from all sources for a date. |
 | **Dimension** | One axis of the ontology (e.g. "labor", "planet"). |
-| **Storyline** | A news thread that can span several days, tracked in `knowledge/storylines.json`. |
+| **Storyline** | A news thread that can span several days, tracked in each day's `storylines.json`. |
 | **Fresh day** | A day with enough relevant news to deserve its own slopper. |
 | **Continuation day** | A quiet day; the slopper continues or references yesterday's. |
 | **Motto** | 2–5 word title-like tag for the day. |
@@ -178,7 +178,7 @@ The orchestrator is `pipeline/run.ts`. It calls stages in order, validates every
 - Deduplicate by canonical URL and near-duplicate titles.
 - Cap items per source (config), truncate snippets (max ~300 characters).
 - Write `digest.json`.
-- Also load: the last 14 days of `day.json`, `knowledge/storylines.json`, `knowledge/ontology.yaml`, `knowledge/LESSONS.md`.
+- Also load: the last 14 days of `day.json`, the latest earlier `storylines.json` (§6.5), `knowledge/ontology.yaml`, `knowledge/LESSONS.md`.
 
 ### Stage 2 — Curate (AI)
 
@@ -293,7 +293,7 @@ Each top story is scored 0–3 on:
 
 To avoid a tech-only feed: if the same dimension was the primary dimension for 3 days in a row, the relevance threshold for stories in *other* dimensions is lowered by `balanceBonus` (default **3**) for the next day.
 
-### 6.5 Storylines (`knowledge/storylines.json`)
+### 6.5 Storylines (`storylines.json` in each day folder)
 
 ```json
 {
@@ -318,7 +318,7 @@ To avoid a tech-only feed: if the same dimension was the primary dimension for 3
 - Curate matches new stories to existing storylines before creating new ones.
 - `heat` decays each day a storyline is not seen (config `heatDecay`, default 0.7×). Below 0.1 → `status: "dormant"`.
 - `motifs` let recurring visual elements evolve across days ("Day 4 of the datacenter-water saga").
-- The file is updated only through the daily PR (so Gorka sees changes).
+- Each day folder keeps the state after that day; the next day starts from the most recent one. It is changed only through the daily PR (so Gorka sees changes). `knowledge/storylines.json` is only the seed for an empty archive (decision 48).
 
 ---
 
@@ -757,7 +757,7 @@ slopper/
 │               ├── critic.json
 │               ├── cop.json
 │               ├── curate.json    # Curate's full answer (top stories, storyline matches, brief)
-│               ├── storylines.json # storyline state after this day (next day's input; copied to knowledge/ by open-pr)
+│               ├── storylines.json # storyline state after this day (next day's input)
 │               └── pr.md          # PR title, labels, and body
 │
 ├── site/
@@ -903,7 +903,9 @@ Triggers: `schedule: cron "5 * * * *"` (hourly, at :05, so the 19:05 UTC run pub
    - CI passed; no labels `veto`, `cop-hold`, `critic-fail`, `dry-run`;
    - mode rule: `off` → always; `window` → (current UTC time ≥ `PUBLISH_HOUR_UTC`:00 on the PR's creation day **and** PR age ≥ `VETO_MIN_MINUTES`) **or** label `approved`; `approve` → label `approved` only.
    - Gorka may override `cop-hold` or `critic-fail` by adding **both** `approved` and `override` labels.
-3. Merge eligible PRs (squash) in date order, using the bot App token (the App is on the `main` ruleset bypass list).
+3. Merge eligible PRs (squash) in date order, using the bot App token (the App is on the `main` ruleset bypass list). A PR that cannot be merged never blocks the others or the deploy (decision 48):
+   - merge conflict → skipped, label `merge-conflict`, one comment and one Telegram message; the run stays green. Once the conflict is resolved, a later run publishes the PR (the label does not block it);
+   - any other merge error → the run fails at the end, after the other PRs were merged and deployed.
 4. Build the site (`npm ci && npm run build`).
 5. Deploy job (`environment: production`, holds `CLOUDFLARE_API_TOKEN`): `wrangler pages deploy dist`.
 6. Tag the merge commit `slopper-YYYY-MM-DD`.
@@ -994,6 +996,7 @@ In `approve` mode nothing publishes until you add `approved`.
 | `override` | PR | With `approved`: publish despite `cop-hold`/`critic-fail` |
 | `regenerate` | PR | New attempt for the same date |
 | `cop-hold` / `critic-fail` / `dry-run` | PR | Blocking states (set by bot) |
+| `merge-conflict` | PR | Conflicts with `main`; skipped by the publisher until resolved (set by bot) |
 | `feedback` / `great` / `bad` / `style-idea` | issue | Input for the weekly lessons job |
 | `component-proposal` | PR | New or changed harness component |
 | `takedown` | issue | Legal or rights request — highest priority |
@@ -1097,6 +1100,7 @@ The pipeline uses Gorka's personal Max subscription via an OAuth token for autom
 | Invalid JSON from Claude | Retry the stage once with the validation error; then stop. |
 | Art never passes Critic | Best attempt goes to PR labeled `critic-fail` (not auto-published). |
 | Cop holds | PR labeled `cop-hold` (not auto-published). |
+| A slopper PR conflicts with `main` | Skip it, label `merge-conflict`, notify once; the other PRs and the deploy continue (decision 48). |
 | Deploy fails | Keep the merge; open `pipeline-failure` issue; the next hourly run retries the deploy. |
 | A day is skipped completely | The archive shows a gap. No automatic backfill. Gorka may run `generate.yml` manually with a `date` input. |
 
@@ -1231,7 +1235,7 @@ Build in this order. Each milestone ends with tests passing and a short demo.
 | 30 | Sources (v1): Hacker News, Hugging Face, arXiv via `rss.arxiv.org`, publisher feeds, GDELT, Techmeme. Google News RSS, Reddit, and the arXiv API are excluded by `robots.txt`; The Guardian, Al Jazeera, and Bing News by their terms (§7). |
 | 31 | GDELT is best-effort: few broad queries, 12 s between requests, 90 s timeout, one retry. It rate-limits shared IPs hard (it answered 429 for hours during M4), and its failure alone never stops the pipeline. Revisit after observing it from GitHub runners (M6). |
 | 32 | AI calls use `--restricted --tools Read` in a throwaway workspace (§15.5); `--bare` is excluded because it bypasses the subscription login. The mode rule, storyline heat, and the critic pass rule are computed by code; Claude's scores feed them, and mismatches trigger one retry. |
-| 33 | Each day folder keeps `curate.json`, `storylines.json` (state after the day; input for the next day, then `knowledge/storylines.json` via open-pr), and `pr.md`. The Critic judges novelty from one contact sheet of recent stills (`recent.png`), not 14 separate images. |
+| 33 | Each day folder keeps `curate.json`, `storylines.json` (state after the day; input for the next day, decision 48), and `pr.md`. The Critic judges novelty from one contact sheet of recent stills (`recent.png`), not 14 separate images. |
 | 34 | `open-pr` re-verifies the AI job's folder (`npm run verify:sloppers`: schemas, sanitizer re-check, allowed file names, sizes) **before** the bot token is minted, and runs `npm ci --ignore-scripts`. Claude Code is a pinned dev dependency (lockfile integrity), not a global install. |
 | 35 | Publishing uses a `deployed` tag to deploy any undeployed `main` (retry on failure, code and takedown changes). `DRY_RUN` only stops slopper merges. One-time setup steps live in `docs/SETUP.md`. |
 | 36 | Phone notifications are **outbound only** (no endpoint): the bot requests the owner's review (GitHub Mobile push) and sends Telegram messages (`pipeline/ops/notify.ts`; failures and publications via `curl`). Gorka acts by labeling the PR in GitHub Mobile. Telegram buttons that act directly would need an always-on endpoint (a Cloudflare Worker holding a GitHub credential); not done. |
@@ -1246,6 +1250,8 @@ Build in this order. Each milestone ends with tests passing and a short demo.
 | 45 | **Casting rule:** people are human figures, AI is a robot (only for AI systems, or when the joke is that AI replaced someone); institutions are buildings, signs, or the people who run them; roles come from the situation, not costumes. Brief cast members carry a `kind` (`person` / `institution` / `ai` / `object`); Curate rejects a person or institution described as a robot; Art rejects a scene without a `human` when the cast has people; the critic scores coherence ≤ 2 for robots standing in for people. **Props stay improvised** raw shapes (no fixed prop components, no per-role figures: they would stereotype the actors): up to 5 raw shapes of 12 KB per scene. The Cop checks that paraphrases keep the nature of an accusation. Reason: Sloppers #1 and #2 drew AI leaders, researchers, and regulators as robots (9 robots vs 2 humans in the first 6 scenes). |
 | 46 | Workflows run on **`ubuntu-24.04`** instead of `ubuntu-latest`, which GitHub moves to Ubuntu 26 from 2026-10-19. Playwright's Chromium system dependencies and the font rendering of the art can change with the OS, so the upgrade will be a deliberate change tested with a dry run. |
 | 47 | **Keep every attempt; no regeneration limit.** Each attempt gets its own branch (`slopper/<date>`, `-2`, `-3`…); `regenerate` closes the PR but keeps the branch; publishing closes sibling attempts (branches kept); one slopper per date (an approved attempt wins, then the newest). Reason: on 2026-10-08 the 4th regeneration was refused by the old limit (2) and the earlier attempts could not be reopened because the shared branch had been recreated. |
+| 48 | **Daily PRs contain only their own day folder**, so several can be open at the same time and be approved in any order. `open-pr` no longer updates `knowledge/storylines.json`: it is only the seed for an empty archive, and Curate reads the snapshot in the most recent day folder (up to 90 days back). The publisher skips a PR it cannot merge instead of stopping. Reason: between 2026-12-20 and 2026-12-26 one conflict in that shared file (PR #172) blocked every publication and deploy and sent one or more failure emails per hour. |
+
 ## Appendix A — Voice candidates (reviewed)
 
 Reviewed by Gorka. **A** (approved) lines go into `knowledge/voice.md` as good examples. **D** (denied) lines go in as rejected examples (no reason given; treat them as "not the Slopper voice").
