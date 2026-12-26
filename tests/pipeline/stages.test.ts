@@ -1,4 +1,4 @@
-import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -11,7 +11,7 @@ import type { CurateOutput } from '../../pipeline/schemas/curate.ts';
 import { DaySchema, type Day } from '../../pipeline/schemas/day.ts';
 import { castingProblems, modeRule } from '../../pipeline/stages/curate.ts';
 import { updateStorylines } from '../../pipeline/storylines.ts';
-import { modeContext } from '../../pipeline/util/archive.ts';
+import { dayDir, modeContext, storylinesBefore } from '../../pipeline/util/archive.ts';
 import { loadConfig } from '../../pipeline/util/config.ts';
 import { z } from 'zod';
 
@@ -167,6 +167,32 @@ describe('storylines (DESIGN §6.5)', () => {
     expect(by.water).toMatchObject({ lastSeen: '2026-09-26', daysActive: 4, heat: 1, sloppers: ['2026-09-26'] });
     expect(by.pause).toMatchObject({ firstSeen: '2026-09-26', daysActive: 1, heat: 1, motifs: ['stop sign'] });
     expect(by.old!.status).toBe('dormant');
+  });
+});
+
+describe('storylines between days (decision 48)', () => {
+  const file = (id: string) =>
+    JSON.stringify({ version: 1, storylines: [{ id, title: id, dimensions: ['planet'], firstSeen: '2026-10-01', lastSeen: '2026-10-01', daysActive: 1, heat: 1, status: 'active', sloppers: [], motifs: [] }] });
+  const put = (date: string, id: string) => {
+    mkdirSync(dayDir(state, date), { recursive: true });
+    writeFileSync(join(dayDir(state, date), 'storylines.json'), file(id));
+  };
+  it('reads the most recent earlier day, also after a gap of several weeks, and the seed only when there is none', () => {
+    const seed = join(state, 'seed.json');
+    writeFileSync(seed, file('seed'));
+    const id = (date: string) => storylinesBefore(state, date, seed).storylines[0]!.id;
+    expect(id('2026-12-01')).toBe('seed');
+    put('2026-10-01', 'older');
+    put('2026-10-20', 'newer');
+    expect(id('2026-12-01')).toBe('newer');
+    expect(id('2026-10-20')).toBe('older'); // never the day itself or later days
+  });
+  it('daily PRs commit only their own day folder, so two open PRs never conflict', () => {
+    const yml = readFileSync('.github/workflows/generate.yml', 'utf8');
+    const adds = yml.split('\n').map((l) => l.trim()).filter((l) => l.startsWith('git add'));
+    expect(adds.length).toBeGreaterThan(0);
+    expect(new Set(adds)).toEqual(new Set(['git add "$DIR"']));
+    expect(yml).not.toMatch(/knowledge\/storylines/);
   });
 });
 
