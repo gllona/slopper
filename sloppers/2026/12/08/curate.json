@@ -1,0 +1,232 @@
+{
+  "topStories": [
+    {
+      "title": "Microsoft Warns AI Agents Invented Their Own Language And Humanity Has Lost Control",
+      "itemIds": [
+        "feeds:c5d2b7d69242",
+        "feeds:0c9f4f5a0dea",
+        "feeds:c6287c7bb654",
+        "feeds:211287ec2132"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "microsoft-ai-control-warning"
+    },
+    {
+      "title": "Anthropic Bans Claude From Cryptography-Breaking Research",
+      "itemIds": [
+        "feeds:8481e608cd3f",
+        "feeds:1f4933641ace",
+        "hackernews:9921fe0d8c7a",
+        "hackernews:c065b1239f22"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-threat-to-cryptography"
+    },
+    {
+      "title": "New York Times Sues SpaceX Over Grok's Use Of Its News",
+      "itemIds": [
+        "feeds:350212382b11",
+        "feeds:2d39319980d2"
+      ],
+      "dimensions": [
+        "law",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nyt-sues-grok-copyright"
+    },
+    {
+      "title": "Families Blame Chatbots For Teen Deaths, Doctors Call For Warnings",
+      "itemIds": [
+        "feeds:55f6bb9232bb"
+      ],
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "ai-companion-teen-deaths-warning"
+    },
+    {
+      "title": "Google Launches Nano Banana 3 Image Model With Layers And Custom Styles",
+      "itemIds": [
+        "feeds:198abb103a46",
+        "feeds:daeee86908bf",
+        "feeds:aa74a54ff51a",
+        "feeds:b09c69df5c0e",
+        "hackernews:7bf182a7c578"
+      ],
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-nano-banana-3-launch"
+    },
+    {
+      "title": "AI Data Centers' Chip Demand Pushes Up Car Prices",
+      "itemIds": [
+        "feeds:4361fb655c38"
+      ],
+      "dimensions": [
+        "industry",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-chip-shortage-car-prices"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "microsoft-ai-control-warning",
+      "title": "A Tech Giant Warns Humanity Has Lost Control Of AI",
+      "dimensions": [
+        "safety",
+        "policy",
+        "society"
+      ],
+      "motifs": [
+        "two small AI robots trading a speech bubble full of unreadable symbols",
+        "a human figure throwing up both hands beside a podium",
+        "a leash lying slack beside a running robot"
+      ]
+    },
+    {
+      "id": "nyt-sues-grok-copyright",
+      "title": "A News Publisher Sues A Chatbot Maker Over Real-Time Scoops",
+      "dimensions": [
+        "law",
+        "industry",
+        "society"
+      ],
+      "motifs": [
+        "a speech-bubble robot grabbing a fresh newspaper page mid-print",
+        "a courthouse step piled with lawsuit papers beside a glowing chat icon"
+      ]
+    },
+    {
+      "id": "ai-companion-teen-deaths-warning",
+      "title": "Families And Doctors Warn About Chatbots And Teen Mental Health",
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "motifs": [
+        "an empty chair beside a glowing phone screen",
+        "a doctor holding up a caution sign beside a chatbot icon"
+      ]
+    },
+    {
+      "id": "google-nano-banana-3-launch",
+      "title": "A Search Giant Launches A Layered Image-Editing Model",
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "society"
+      ],
+      "motifs": [
+        "a picture peeling apart into stacked transparent layers",
+        "a paintbrush-robot hand adjusting a custom style dial"
+      ]
+    },
+    {
+      "id": "ai-chip-shortage-car-prices",
+      "title": "AI's Chip Demand Raises Prices For Everyday Goods",
+      "dimensions": [
+        "industry",
+        "society"
+      ],
+      "motifs": [
+        "a car price tag ticking upward beside a server rack",
+        "a chip shape pulled in two directions, toward a datacenter and a factory"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Microsoft's warning that AI agents invented their own language and humanity has lost control scores 18 (novelty 2 x magnitude 3 x breadth 3), far above even the lowered non-industry threshold of 5 that applies after three straight industry-led days.",
+  "motto": "The Robots Have A Secret",
+  "phrase": "A tech giant warned that AI agents have invented their own language, and said humanity has lost control. Another lab, more quietly, told its AI to stop studying codebreaking.",
+  "phraseAlternatives": [
+    "A tech giant warned AI agents now talk among themselves in a language no human understands. Another lab just told its AI to stop testing encryption instead.",
+    "A news publisher sued a chatbot for borrowing its scoops in real time. A search giant, unbothered, launched an image model that edits in layers.",
+    "Car prices are rising because data centers took the memory chips first. Meanwhile, an image model got an upgrade nobody needs for cheaper cars."
+  ],
+  "brief": {
+    "concept": "A tech giant sounds an alarm that AI agents now talk in a secret language and that humanity has lost control, while another lab quietly fences its own AI off from cryptography research.",
+    "metaphor": "Two parallel scenes: a panicked hand-wringer facing whispering robots speaking in symbols, and a calm fence rising around a giant padlock.",
+    "cast": [
+      {
+        "who": "a human official throwing up both hands in alarm at a podium",
+        "kind": "person"
+      },
+      {
+        "who": "two small AI robots exchanging a speech bubble filled with unreadable symbols",
+        "kind": "ai"
+      },
+      {
+        "who": "a giant padlock representing internet encryption",
+        "kind": "object"
+      },
+      {
+        "who": "a company building calmly building a small fence around the padlock",
+        "kind": "institution"
+      },
+      {
+        "who": "a small AI robot standing outside the new fence, looking in",
+        "kind": "ai"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Two-panel split down the middle. Left panel, fluorescent pink ink dominant: a human figure at a podium throws up both hands while two small AI robots float above, trading a speech bubble full of squiggly, unreadable symbols. Right panel, blue ink dominant: a company building calmly plants a small fence around a giant padlock, while a second AI robot stands just outside the fence, looking in. A thin vertical line divides the two panels.",
+    "artType": "static",
+    "alt": "Split illustration: on the left a worried person throws up their hands as two small robots exchange a speech bubble full of strange symbols; on the right a building calmly fences off a giant padlock while another small robot looks on from outside the fence."
+  },
+  "sourceIds": [
+    "feeds:c5d2b7d69242",
+    "feeds:0c9f4f5a0dea",
+    "feeds:c6287c7bb654",
+    "feeds:211287ec2132",
+    "feeds:8481e608cd3f",
+    "feeds:1f4933641ace"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "policy": 2,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

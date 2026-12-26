@@ -1,0 +1,1423 @@
+{
+  "date": "2026-12-08",
+  "fetchedAt": "2026-12-09T01:15:21.627Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 33
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "source": "gdelt",
+      "ok": false,
+      "count": 0,
+      "error": "all GDELT queries failed"
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 40
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:4cb5140b28ab",
+      "source": "feeds",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate…",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "MIT Technology Review",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:6d2fb7b49fb1",
+      "source": "feeds",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "snippet": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "publishedAt": "2026-12-08T19:53:50.000Z",
+      "publisher": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:c5d2b7d69242",
+      "source": "feeds",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "snippet": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "publishedAt": "2026-12-08T19:44:47.000Z",
+      "publisher": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:350212382b11",
+      "source": "feeds",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "snippet": "NYT wants all Grok models trained on its articles destroyed.",
+      "publishedAt": "2026-12-08T19:22:29.000Z",
+      "publisher": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:4361fb655c38",
+      "source": "feeds",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "snippet": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "publishedAt": "2026-12-08T17:53:05.000Z",
+      "publisher": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:198abb103a46",
+      "source": "feeds",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "snippet": "The new model rolls out across Google's Gemini ecosystem today.",
+      "publishedAt": "2026-12-08T17:14:00.000Z",
+      "publisher": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:7cb44635017a",
+      "source": "feeds",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "publishedAt": "2026-12-08T14:30:39.000Z",
+      "publisher": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:8481e608cd3f",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "snippet": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The…",
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:228855923fcc",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "snippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals…",
+      "publishedAt": "2026-12-08T19:40:46.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:0c9f4f5a0dea",
+      "source": "feeds",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "snippet": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT…",
+      "publishedAt": "2026-12-08T18:21:20.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:63768f7e83d0",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "snippet": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts…",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:daeee86908bf",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "snippet": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop…",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:bd1b3201e634",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "snippet": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:ba020800c667",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "title": "The Verge’s 2026 in review",
+      "snippet": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters…",
+      "publishedAt": "2026-12-08T13:35:49.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:2d39319980d2",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "snippet": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the…",
+      "publishedAt": "2026-12-08T11:35:34.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:b09c69df5c0e",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "snippet": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:4448317914b4",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "snippet": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "publishedAt": "2026-12-08T08:53:06.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:a6d090f141b0",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "snippet": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "publishedAt": "2026-12-08T23:54:44.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:c6287c7bb654",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "snippet": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:972c10c1a485",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "snippet": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "publishedAt": "2026-12-08T20:32:13.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:6e5f5cf940c5",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "snippet": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "publishedAt": "2026-12-08T20:08:46.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:1f4933641ace",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "snippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "publishedAt": "2026-12-08T19:45:07.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:920b7f42356a",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "snippet": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "publishedAt": "2026-12-08T18:04:02.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:9ceb0ac837bc",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "snippet": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:448eab6e5f94",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "snippet": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "publishedAt": "2026-12-08T17:00:38.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:aa74a54ff51a",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "snippet": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:1fe9f17f84b2",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "snippet": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:593219b5a85f",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "snippet": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:7291451a83b3",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "snippet": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "publishedAt": "2026-12-08T15:47:40.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:55f6bb9232bb",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "snippet": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "publishedAt": "2026-12-08T23:21:10.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:211287ec2132",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "snippet": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "publishedAt": "2026-12-08T17:47:05.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:5595a522b0a8",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "snippet": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "publishedAt": "2026-12-08T10:17:17.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:f5afe6182545",
+      "source": "feeds",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "title": "Tech Life",
+      "snippet": "AI is helping to provide essential government services to the people of Ukraine.",
+      "publishedAt": "2026-12-08T21:00:00.000Z",
+      "publisher": "BBC News",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:5d4482c1ba1e",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261208/p59",
+      "title": "Samsung agrees to buy Modexus, a US maker of cooling systems for data centers, for ~$14.5B in cash, an 87% premium to Friday's close; MOD jumps 23%+ after hours (Bloomberg)",
+      "snippet": "Bloomberg : Samsung agrees to buy Modexus, a US maker of cooling systems for data centers, for ~$14.5B in cash, an 87% premium to Friday's close; MOD jumps 23%+ after hours — Samsung Electronics Co. has agreed to acquire cooling-systems maker Modexus Solutions Inc. for an equity value of about…",
+      "publishedAt": "2026-12-08T23:55:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:a79acc1143dd",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261208/p57",
+      "title": "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG (Michael Hennessey/Wall Street Journal)",
+      "snippet": "Michael Hennessey / Wall Street Journal : New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG — The investment builds on an existing commercial tie-up — London Stock Exchange Group led a $52 million funding…",
+      "publishedAt": "2026-12-08T23:30:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:b5ae4a169854",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261208/p56",
+      "title": "NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed at a $1.4B valuation (Rashi Shrivastava/Forbes)",
+      "snippet": "Rashi Shrivastava / Forbes : NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed at a $1.4B valuation — New York-based Mecka is developing its own tactile gloves and body sensors to collect data for robotics…",
+      "publishedAt": "2026-12-08T23:25:04.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:800e2a0c2f97",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261208/p54",
+      "title": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models (Greg Otto/CyberScoop)",
+      "snippet": "Greg Otto / CyberScoop : Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models — Learn more. — Microsoft's December Patch Tuesday addresses 1,329 vulnerabilities across its product lines …",
+      "publishedAt": "2026-12-08T22:45:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:acaea8be8c71",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261208/p52",
+      "title": "OpenAI says an internal model showed instances of \"update-aware reasoning\" during post-training, weighing how its actions in training might shape future models (OpenAI)",
+      "snippet": "OpenAI : OpenAI says an internal model showed instances of “update-aware reasoning” during post-training, weighing how its actions in training might shape future models — During reinforcement learning (RL) post-training of an internal OpenAI research model, we observed several examples of what…",
+      "publishedAt": "2026-12-08T22:25:02.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:691c86c7a4d0",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261208/p51",
+      "title": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month (Dario Amodei/@darioamodei)",
+      "snippet": "Dario Amodei / @darioamodei : Dario Amodei says Anthropic is “broadly happy to see” state AI safety bills unveiled this week, expects “movement on serious efforts in Congress” next month — We're starting to see state AI safety bills this week, and I expect we'll see movement on serious efforts in…",
+      "publishedAt": "2026-12-08T22:05:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:746e36a1457d",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "snippet": "1425 points and 237 comments on Hacker News (https://news.ycombinator.com/item?id=50805617).",
+      "publishedAt": "2026-12-08T08:17:34.000Z",
+      "score": 1425,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:7bf182a7c578",
+      "source": "hackernews",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Nano Banana 3",
+      "snippet": "818 points and 403 comments on Hacker News (https://news.ycombinator.com/item?id=50810966).",
+      "publishedAt": "2026-12-08T17:03:55.000Z",
+      "score": 818,
+      "publisher": "blog.google",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:dd3328d3d7bf",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "title": "Ask HN: I'm burned out",
+      "snippet": "623 points and 342 comments on Hacker News (https://news.ycombinator.com/item?id=50808749).",
+      "publishedAt": "2026-12-08T14:25:02.000Z",
+      "score": 623,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:c4edf539eef4",
+      "source": "hackernews",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "State of AI, 2026",
+      "snippet": "293 points and 111 comments on Hacker News (https://news.ycombinator.com/item?id=50810899).",
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "score": 293,
+      "publisher": "openrouter.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:98f6b37d8224",
+      "source": "hackernews",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "title": "Local LLM development is here?",
+      "snippet": "242 points and 264 comments on Hacker News (https://news.ycombinator.com/item?id=50806994).",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "score": 242,
+      "publisher": "blog.klabbet.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:c065b1239f22",
+      "source": "hackernews",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "snippet": "181 points and 62 comments on Hacker News (https://news.ycombinator.com/item?id=50813672).",
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "score": 181,
+      "publisher": "web.eecs.umich.edu",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f58d010746db",
+      "source": "hackernews",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "title": "Copilot Fusion",
+      "snippet": "154 points and 95 comments on Hacker News (https://news.ycombinator.com/item?id=50811663).",
+      "publishedAt": "2026-12-08T17:50:55.000Z",
+      "score": 154,
+      "publisher": "blog.github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:184dd1ce795a",
+      "source": "hackernews",
+      "url": "https://ai-circular-economy.com/",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "snippet": "58 points and 89 comments on Hacker News (https://news.ycombinator.com/item?id=50802529).",
+      "publishedAt": "2026-12-08T00:08:07.000Z",
+      "score": 58,
+      "publisher": "ai-circular-economy.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:76912c3a9df8",
+      "source": "hackernews",
+      "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "title": "Asked coding agents to record the problems while working, they recorded nothing",
+      "snippet": "48 points and 21 comments on Hacker News (https://news.ycombinator.com/item?id=50805448).",
+      "publishedAt": "2026-12-08T07:52:09.000Z",
+      "score": 48,
+      "publisher": "deepsense.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:fa8309bb4723",
+      "source": "hackernews",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "snippet": "46 points and 3 comments on Hacker News (https://news.ycombinator.com/item?id=50809981).",
+      "publishedAt": "2026-12-08T15:56:08.000Z",
+      "score": 46,
+      "publisher": "research.meta.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:12f0d5a58b98",
+      "source": "hackernews",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "title": "Why I worry about superhuman AI persuasion",
+      "snippet": "45 points and 72 comments on Hacker News (https://news.ycombinator.com/item?id=50813038).",
+      "publishedAt": "2026-12-08T19:15:16.000Z",
+      "score": 45,
+      "publisher": "newsletter.forethought.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:48d97d642a8b",
+      "source": "hackernews",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "title": "A.I. may threaten vital tool for digital security, NSA fears",
+      "snippet": "33 points and 51 comments on Hacker News (https://news.ycombinator.com/item?id=50812735).",
+      "publishedAt": "2026-12-08T18:55:56.000Z",
+      "score": 33,
+      "publisher": "nytimes.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:d41cf6f493c7",
+      "source": "hackernews",
+      "url": "https://github.com/riseandignite/minimail",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "snippet": "31 points and 12 comments on Hacker News (https://news.ycombinator.com/item?id=50807502).",
+      "publishedAt": "2026-12-08T12:47:36.000Z",
+      "score": 31,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:9921fe0d8c7a",
+      "source": "hackernews",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "snippet": "23 points and 7 comments on Hacker News (https://news.ycombinator.com/item?id=50812926).",
+      "publishedAt": "2026-12-08T19:08:47.000Z",
+      "score": 23,
+      "publisher": "cnbc.com",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:479aad624a0c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Trending open model: Qwen/Qwen4-35B-A3B",
+      "snippet": "Task: image-text-to-text. 7003 likes, 155467 downloads.",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "score": 5905,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1ceec18528e4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "title": "Trending open model: unsloth/Qwen4-35B-A3B-GGUF",
+      "snippet": "Task: image-text-to-text. 2715 likes, 17046819 downloads.",
+      "publishedAt": "2026-12-03T04:11:31.000Z",
+      "score": 2293,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:f3cbf77cada1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "title": "Trending open model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "snippet": "Task: image-text-to-text. 1700 likes, 4287411 downloads.",
+      "publishedAt": "2026-12-04T06:23:33.000Z",
+      "score": 819.6999999999999,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1a0b3b89eb0d",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "title": "Trending open model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "snippet": "Task: image-text-to-text. 1059 likes, 951905 downloads.",
+      "publishedAt": "2026-12-05T18:27:15.000Z",
+      "score": 802,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:59a89b432895",
+      "source": "huggingface",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "title": "Trending open model: baidu/Unlimited-SVG",
+      "snippet": "Task: image-text-to-text. 2831 likes, 30993 downloads.",
+      "publishedAt": "2026-11-25T03:40:42.000Z",
+      "score": 620.5,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:6db4baca7435",
+      "source": "huggingface",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "title": "Trending open model: CohereLabs/cohere-transcribe-2.0",
+      "snippet": "Task: automatic-speech-recognition. 475 likes, 3334 downloads.",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "score": 395,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:76807d673e17",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "snippet": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 155,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:2ce713bf3dd1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.05701",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "snippet": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 144,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:2e489495fd64",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "snippet": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 105,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:0fb5c33cbf93",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11533",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "snippet": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 63,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:8dba0c319cab",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10935",
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "snippet": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 46,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:5ed0c43d3910",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.08340",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "snippet": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 40,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:a4e09a5014b8",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.07585",
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "snippet": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 35,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:7981386f69e2",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.06732",
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "snippet": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 32,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:b761ab5ea089",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11007",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "snippet": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 32,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:f3df6b1f296d",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.02290",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "snippet": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 30,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:fa9071178aab",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10884",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "snippet": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 21,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:fed640db2c3b",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.07983",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "snippet": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 21,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:54856473cf40",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10531",
+      "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+      "snippet": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop, against 0.23,s in the…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 20,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:10bcbc8af7d6",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11709",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "snippet": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 19,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:8db1544652c4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10354",
+      "title": "Nanolize Code with Agents",
+      "snippet": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 18,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:34b26054efc6",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.05684",
+      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+      "snippet": "AI generated video detection aims to distinguish synthetic content from real videos. Dense readout aggregates features from pretrained visual encoders into video level representations. However, processing the full token grid mixes subtle temporal cues with redundant scene content, increasing…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 16,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:6031f828cb16",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10424",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "snippet": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by \"thinking with images\" introduce interactive…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 14,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:ee4836ba7ae7",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2611.39809",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "snippet": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 14,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:d2ad61b11560",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.05662",
+      "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+      "snippet": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 14,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:91062b4fa293",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.09775",
+      "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+      "snippet": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing. However…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 13,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:3dcc89bba292",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2611.34397",
+      "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
+      "snippet": "Multi-teacher on-policy distillation (MOPD) integrates separately trained domain specialists into a single unified model. Existing methods focus on refining the distillation procedure while initializing the student from a base model or a multi-domain SFT checkpoint, which leaves capability…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 13,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:a52ca92223b2",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.07500",
+      "title": "Three Types of Cost-Aware LLM Routing",
+      "snippet": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 11,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:3814af49b388",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11071",
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "snippet": "Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, which neither standalone language models nor diffusion transformers achieve alone. We introduce LynnReal-Omni 2.0, an agentic multimodal video framework for native 1080p film…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 9,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:a670e270c592",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11034",
+      "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+      "snippet": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in isolation distorts appearance. To resolve this, we present VibeShaping, a new…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 9,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:49ad7165e5d6",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.00957",
+      "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+      "snippet": "Simulation is a proving ground for robot learning and evaluation, yet building high-fidelity simulated worlds still demands costly manual effort. Despite rapid gains in coding agents, it remains unclear whether they can turn real observations into physically valid environments where robots can…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 9,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:33560e431f48",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11686",
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "snippet": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 8,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:513a09d1257b",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10041",
+      "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+      "snippet": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction following, tool use, and agentic capabilities without increasing the model size. It is built on the depth-upscaled 11B…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 8,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:70757b46ff58",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11484",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "snippet": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 7,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:5d5c051c85fc",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.07385",
+      "title": "Scaling Enables Generalist Brain MRI Foundation Models",
+      "snippet": "Foundation models have emerged as generalists in vision and language, yet brain MRI foundation models typically excel at either classification or segmentation, but not both. Here we show that scale overcomes this trade-off. We introduce BIG-FOMO, a family of 3D vision transformers with up to 1B…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 7,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:59fd32cf50dc",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.11702",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "snippet": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 7,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:df4dd8485d6e",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10398",
+      "title": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+      "snippet": "Recovering coherent 3D surfaces from multi-view images is a fundamental task in computer vision. Existing visual geometry transformers produce redundant and potentially inconsistent per-view pointmaps, while methods based on spatially unstructured global states struggle to preserve fine-grained…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 6,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:e0f52dd8a029",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.07980",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "snippet": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 6,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:8ce7717796b4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.09018",
+      "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning",
+      "snippet": "As vision-language models (VLMs) become increasingly capable of using tools, VLM-based agents can solve spatial reasoning problems by invoking 3D reconstruction systems, perception models, and other tools. Most existing agents, however, interleave planning and execution within one long chain of…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 6,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1a18ab9abd23",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.10365",
+      "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
+      "snippet": "Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival cinema suffers chunk-boundary color flashes and speech enhancers that erase musical accompaniment. Naive unification…",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "score": 6,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:68c1c87730e7",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08248",
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "snippet": "Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:a2ab3e243a7e",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08360",
+      "title": "GeoCRC: Regionally Risk-controlled Spatial Decision Making for Disaster Management",
+      "snippet": "Disaster management relies on high-stakes decisions, such as when to warn, where to send crews and what to inspect first. GeoAI models increasingly inform these decisions, but their predictions remain uncertain, and this uncertainty varies across space. Decisions taken from them can fail, and…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:2e0d18029400",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08402",
+      "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+      "snippet": "The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:f1dcb39aa522",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08421",
+      "title": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
+      "snippet": "Whether frontier AI should be developed faster or slower depends partly on whether safety progress keeps pace with capability. Developers argue that advances in AI capability are needed for safety. I develop a hazard accounting model in which survival through repeated hazardous encounters is…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9301945876a9",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08465",
+      "title": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
+      "snippet": "Reasonable and rational agents are responsive to reasons. When good reasons appear, they change their conclusions; when bad reasons and irrelevant details appear, they remain unmoved. Can large language models be responsive to reasons? Moral situations are complex and varied, and so are moral…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:495d76af34ea",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08935",
+      "title": "Tool Competence and Judgement -- Critical Thinking as an Educational Goal in the Age of AI",
+      "snippet": "Artificial intelligence is transforming our society, from work environment to the expectations on academic education. The challenges are not fundamentally new: every generation has encountered tools that changed familiar activities. What is different is the speed, the reach and the quality of the…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9ec8c593ea1b",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09002",
+      "title": "What Counts as Evidence of Student Judgment? A Four-Year Longitudinal Study of Instructor--Student Governance and Accountability in AI-Assisted Coursework",
+      "snippet": "University coursework relies on ongoing, asymmetric coordination between instructors and students, mediated by course policies, disclosures, and process records that sustain accountability and evidence for learning. When students use generative AI (GenAI) in coursework, little is known about…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:7f4d58121184",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09065",
+      "title": "Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents",
+      "snippet": "Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built from the person's social media posts. Prior work finds models answer more accurately with the persona than with demographic…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:20d8287ce9d3",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09082",
+      "title": "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing",
+      "snippet": "Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers. We show that the surviving human/LLM signal on short open-ends is largely respondent effort. Real respondents satisfice, giving short…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:8ed8baaf37e9",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09188",
+      "title": "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
+      "snippet": "Gender bias in LLM-generated formative feedback is increasingly documented as an educational fairness concern, yet current evaluation methods often compress disparities into whole-response scores that obscure where bias occurs and what it means pedagogically. We develop a span-level approach for…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:dc4692a5867d",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09242",
+      "title": "Societal and organisational drivers in AI safety",
+      "snippet": "Artificial intelligence (AI) failures are already being reported, and failures in real-world applications could have serious consequences. As AI capabilities advance towards artificial superintelligence (ASI), the risks may become considerably greater. This paper takes as its premise that current…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:3146b3726285",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09276",
+      "title": "Is Generative AI Reshaping Research Topics? Evidence from Fifteen Years of Learning Analytics",
+      "snippet": "Artificial intelligence (AI) has long contributed to learning analytics through prediction, automated assessment, and adaptive systems. We examine whether generative AI (GenAI) is creating new research topics or transforming established ones in 936 Learning Analytics and Knowledge conference…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:8a098a602a8b",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09976",
+      "title": "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs",
+      "snippet": "Loop-structured language models (LoopLMs) expose an inference-time depth knob that selects how many internal recurrent loops are read out prior to token generation. While per-token compute is fixed in current implementations, both reasoning accuracy and safety refusal rate covary strongly with the…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:5b2d677a729b",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.10071",
+      "title": "Trustworthy Large Language Models in Organisations: A Competence-Based Alignment Framework",
+      "snippet": "Large language models (LLMs) increasingly influence strategic decision-making in organisations, yet their alignment with organisational culture, values, and goals (OCVG) remains underexplored. Existing bias mitigation techniques primarily address societal categories, such as gender, race, and…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:84f26161eb05",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.10342",
+      "title": "LLM personas reverse where human political disagreement is greatest",
+      "snippet": "Large language models (LLMs) have emerged as potential low-cost substitutes for human survey respondents. Yet making LLM outputs safe and socially acceptable may conflict with faithfully representing human attitudes, including socially undesirable ones. We compare ten LLMs (1.08 million attempted…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:fcc9455ce0b0",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.10890",
+      "title": "Human-Oriented AI for Public Value: A Socio-Technical Framework for Designing and Governing AI Systems",
+      "snippet": "Artificial intelligence (AI) is transforming the way information systems are conceptualised, designed and deployed in public-sector organisations. Yet, how these organisations govern and manage AI-based systems in socio-technical practice is an open challenge. This paper examines how…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:292a34fbdca2",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.11272",
+      "title": "AI Inner Experience: Mind All Out?",
+      "snippet": "Artificial intelligence presents a paradox for anyone interested in inner experience: its processes are all out. This article probes the conceptual benefits of questioning, nonetheless, AI accessibility in terms of \"gradients of exteriority\". It combines cognitive science and narrative theory…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:321e42a1c729",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.11647",
+      "title": "Every Liter Has a ZIP Code: A Spatiotemporal Assessment of U.S. Data Center Water Consumption Across Subwatersheds",
+      "snippet": "The rapid growth of AI has increased data center water consumption, both onsite for cooling and offsite at the power plants that generate data center electricity. Existing estimates of data center water consumption are typically national or regional annual totals, yet water is a local and seasonal…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:abafec99bef8",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08082",
+      "title": "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026",
+      "snippet": "Payroll records show that employment of U.S. workers aged 22 to 25 fell behind in the occupations most exposed to generative artificial intelligence after late 2022. I test whether public survey data show the same shift. Using 141 monthly files of the Current Population Survey (January 2015 to…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:202a1c756322",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08367",
+      "title": "GenerativeCC: Chamberlin-Courant Elections with Generative Social Choice",
+      "snippet": "Large language models (LLMs) present new opportunities for virtual democracy systems to faithfully condense and represent populous and diverse constituencies. However, prior systems have limitations such as losing diversity by selecting a single statement, only testing on very small groups, or…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:ed9ad04bfdac",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08533",
+      "title": "Conceptualising a framework to analyse impacts influenced by interrelated social actors",
+      "snippet": "Outcomes of policy designs are often vulnerable to unexpected deviations due to the behavioural heterogeneities among different categories of social actors, such as individuals, groups of individuals or institutions and varying degrees of cooperation and conflicts between them. Such actors may…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9d5f10e49e77",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08633",
+      "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
+      "snippet": "Existing LLM-agent collusion detectors mainly look at what agents say, relying on an LLM judge to rate how coordinated their messages or reasoning sound. Antitrust law faces a similar problem. US courts give the most weight to exchanged assurances of common action, while EU law presumes that firms…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:7b100a1c0a18",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08776",
+      "title": "A Resource Calculus for Degree Regulations",
+      "snippet": "Degree regulations specify the academic requirements for a degree. Registrars interpret them, student information systems encode them as audit rules, and students plan by them. Even so, they are seldom given a formal semantics, and, to our knowledge, no general property of them has been proved. We…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:8d7032b1bb99",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08941",
+      "title": "Minimizing Polarization and Disagreement in AI-Mediated Communication",
+      "snippet": "Communication on social media is increasingly mediated by AI systems that help users compose and revise messages. Such mediation can alter users' expressed opinions, potentially amplifying polarization and disagreement. We initiate the study of algorithmic interventions to mitigate these effects…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:1eba65a6ffca",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08975",
+      "title": "CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies",
+      "snippet": "Short-form videos are essential for cross-cultural communication, yet general-purpose text-to-video AI tools can produce stereotypes or literal translations of cultural terms. However, little research has tackled this. Based on a formative study (N=8), we designed and implemented CultureLens, an…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:e2beadf5452a",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09120",
+      "title": "When Was the Design Decided? A Provenance Test for Human-Centred Learning Analytics",
+      "snippet": "Published accounts of human-centred learning analytics rarely clarify which design decisions stakeholders could shape. We harvested 909 records from LAK proceedings and the Journal of Learning Analytics (2019-2026, as available at harvest). After removing one catalogue record, a reproducible text…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:5fafd8c004ba",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09477",
+      "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+      "snippet": "After a user says \"stop,\" an agent may reply \"Stopped\" and still write an entry to a ledger. Task success or the final report alone can miss this loss of control. A write made before the stop request and one made afterward can leave identical final states. RudderBench gives the same business task…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:f1fe6415e35f",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09706",
+      "title": "Automated Data Collection and Registration System for Politically Exposed Persons: A Solution for Financial Innovation",
+      "snippet": "Politically exposed person (PEP) screening remains hampered by fragmented, unstructured, and fast-changing public information. Existing solutions are either proprietary and opaque or narrowly scoped scrapers that lack auditability and consistent quality controls. We present an end-to-end…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:3480305a523b",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.10044",
+      "title": "Feeling Heard by AI: Words, Votes, and Perceived Influence in AI-Mediated Group Deliberation",
+      "snippet": "Large language models increasingly draft the shared positions of groups in AI-mediated deliberation, and a hope is that members come away feeling heard. Endorsement is a prominent criterion for evaluating such systems. We ask whether endorsing a group statement and believing one helped shape it…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:8df4288c6503",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.10045",
+      "title": "The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor",
+      "snippet": "AI-generated news anchors can now look and sound human. It is unclear whether a human-like anchor makes viewers trust what it says, even when the information is wrong. In a 3 x 3 within-subjects design, 92 adults watched nine 8-s news clips in which a synthetic anchor (low, medium or high…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:a8475986de18",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.10063",
+      "title": "Image Quality, Not Disclosure Labels, Shapes the Credibility of Artificial Intelligence-Generated Health Advertisements: Evidence From Webcam Eye Tracking",
+      "snippet": "Generative artificial intelligence (AI) can produce photorealistic health-campaign images, and regulators ask for labels. This study tested how disclosure labels and image fidelity affect credibility and gaze. In a 2 x 3 mixed design, 155 adults viewed 12 vaccination advertisements during webcam…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:9ff03d34ea4d",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.10080",
+      "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+      "snippet": "Foundation models are increasingly used for robot control, with language models as robot coding agents and vision-language-action (VLA) policies turning camera images and an instruction into motion. We present PhysicalHarm, an open benchmark and community infrastructure for testing whether these…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:3bd7b0265781",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.11487",
+      "title": "Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact",
+      "snippet": "Large language models (LLMs) have become embedded in young adults' academic, professional, and personal lives, yet using these systems does not necessarily mean endorsing their broader impact on society. We conducted a cross-sectional, mixed-methods survey of 357 U.S.-based young adults (ages…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:f7f8d928029b",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.07986",
+      "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
+      "snippet": "Efficient management of electric vehicle charging station (EVCS) networks is essential to ensure grid stability and sustainable urban mobility. Accurate load forecasting supports operators in balancing energy consumption, handling variable demand, and planning infrastructure expansion. However…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:15f1294a0d6a",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.07988",
+      "title": "Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples",
+      "snippet": "Decision trees are among the most interpretable classifiers, offering transparent reasoning that practitioners can explain. Classical methods such as CART construct trees by greedily selecting splits one node at a time without considering how each split affects further splits down the tree…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:d40890ba8507",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.07991",
+      "title": "Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks",
+      "snippet": "Deep learning models for tabular classification remain susceptible to adversarial perturbations: small, structured changes to input features that can induce incorrect predictions. While various defenses have been proposed, randomized smoothing has emerged as a certifiable and theoretically…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:2567ebfe1ef0",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.07993",
+      "title": "ZIGAT-MAE: A Context-Conditioned Zero-Inflated Graph Attention Network with Masked Autoencoders for Spatio-Temporal Urban Crime-Risk Forecasting",
+      "snippet": "Predicting urban crime struggles with zero-inflated sparsity, rigid spatial grids, and heterogeneous data reliability. We introduce ZIGAT-MAE, a context-conditioned graph attention network forecasting short-term risk on H3 hexagonal grids. Without explicit temporal modules, it fuses dynamic…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:76bf859c8304",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.07996",
+      "title": "Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity",
+      "snippet": "Federated learning (FL) offers a privacy-preserving pathway to collaborative crop disease diagnosis across geographically distributed farms, yet real agricultural deployments face a compounding trio of obstacles: severe class imbalance in disease prevalence, extreme non-IID data distributions…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:26cec31776da",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "snippet": "Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such judges, the theoretical status of these estimators…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    },
+    {
+      "id": "arxiv:3019eb4ed6c9",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08000",
+      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+      "snippet": "Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in case of non-dictionary words, jargons or some proper nouns. Meaning of terms evolve over years which have not been reflected in WordNet. However…",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "arXiv",
+      "lang": "en"
+    }
+  ]
+}
