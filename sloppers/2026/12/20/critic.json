@@ -1,0 +1,99 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"control-label\" (label) was moved 5 px, 0 px to stay inside the safe area",
+          "\"alliance-label\" (label) was moved -76 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The blueprint style is clean and the cast is correctly human, but the \"NEW ALLIANCE\" label clips into the official's head, both metaphor props (crate/stamp, flag table) are shrunk into illegible corner icons, and the composition repeats a divider-line-plus-tag-labels template seen in several recent sloppers — this doesn't clear the bar for publish.",
+        "revisionNotes": [
+          "Move \"alliance-label\" so it sits fully above the table, not overlapping the \"official\" human's head/shoulder; the lint warning (-76px shift) is masking a real collision.",
+          "Rebuild the \"gate\" raw shape — it currently reads as a trash can and turnstile, not a government building stamping a crate of chips; add a clearer crate silhouette and visible stamp arm.",
+          "Scale the \"table\" element up to ~1.4 and move it off the bottom corner; at its current size and position the round table of flags barely registers as a focal element.",
+          "Give \"official\" an actual pointing gesture toward the table/flag per its pose prop; right now it stands identically to \"onlooker\" with no visible point.",
+          "Both prop clusters are crammed into the bottom third while the top two-thirds of each panel is empty grid — raise gate and table anchors to balance the square.",
+          "Recent sloppers already used a center-divider-plus-two-figures-plus-oval-tag-label layout multiple times; vary the split (diagonal line, or stacked instead of side-by-side) for novelty."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The cast is correctly human and the blueprint style is consistent, but the two central props (the stamped chip crate and the round table's new flag) are either overlapping into unreadable clutter or shrunk and stranded in a corner, so the two-clubs joke doesn't read in 3 seconds. Not ready to publish.",
+        "revisionNotes": [
+          "Rebuild the gate/institution shape as a clear standalone border-gate+crate, scaled up and moved clear of the official figure; right now it's reduced to loose diagonal lines and a tiny grid overlapping the official's shoulder, unreadable as a building or stamp.",
+          "Move the yellow highlight off both human shirts and onto the stamp and the new flag at the table instead, per the brief's metaphor, so the two key beats (stamping, new flag) are the visual focus.",
+          "Scale up the round table + flags (currently ~0.3 scale, bottom-left corner) to at least 1.0 and bring the official closer to it so the 'placing a new flag' action is legible; right now the official is stranded near the gate instead.",
+          "Reposition the onlooker human away from the center divider toward the gate/doorway side (right of frame) so it reads as watching the gate scene, not floating between both panels.",
+          "Separate the gate raw shape and the official human component by at least one body-width; they currently overlap into one unreadable cluster of lines and limbs.",
+          "Consider straightening the divider closer to vertical so the two panels (gate vs. table) actually read as two distinct halves instead of crowding both humans into the same upper-right zone."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "The blueprint split-panel idea and cast are sound and fresh against recent work, but an arm crosses the dividing line, the round table is scaled far too small next to the human, the gate's \"stamp\" reads as a stray ball, and the top half of the frame sits empty — this needs a composition and polish pass before it's ready.",
+        "revisionNotes": [
+          "Official's point-pose arm crosses the center divider into the right panel — reposition official fully inside the left panel (anchor x~0.3) so no limb overlaps the dividing line.",
+          "Table reads as a toy next to the oversized official; scale table up to ~1.5-1.6 so the two panels feel proportionate.",
+          "Add the yellow accent color to one flag on the table to echo the yellow stamp on the crate — the brief calls for this shared highlight to visually rhyme the two panels, and it's currently missing.",
+          "The gate's yellow circle reads as a ball or sun resting on the crate, not a stamp pressing down; redesign as a round seal shape contacting the crate lid, maybe with a short motion line, so the CONTROL action is legible at a glance.",
+          "Top half of the frame is nearly empty grid while all action is crammed into the bottom third; raise the gate/building and table higher, or add a small skyline/cloud sketch up top to use the square.",
+          "Onlooker is floating free on the right edge, disconnected from 'looking on from the doorway' in the brief; move it adjacent to the building's door for a clearer read."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    }
+  ]
+}
