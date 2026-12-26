@@ -1,0 +1,103 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"flag\" (label) was moved -20 px, 0 px to stay inside the safe area",
+          "\"lab\" extends outside the safe area in the final frame (x 50…274, y 506…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The top-level joke (stock record vs. people quitting) reads, but overlapping box/leg geometry, an unreadable door and nearly invisible robot/window, and a lab that overflows the safe area keep this from publish-ready polish; average lands at 3.0, below the 3.5 bar.",
+        "revisionNotes": [
+          "Lab extends past the safe area per lint (x 50–274, y 506–842): scale 'lab' down to ~0.78 or shift it right ~20px so the whole datacenter silhouette clears the margin.",
+          "box1/box2 are offset into the humans' hips and read as fused skirts rather than carried boxes; move each box's offset to sit in front of the hands (e.g. x -45, y 10) so it overlaps the arm, not the legs.",
+          "The 'bot' and 'window' are nearly invisible against the rack stack, losing the 'AI keeps working, undisturbed' beat; give the window a darker fill than the cream backdrop and bump the robot to scale 0.35, nudged left so its silhouette clears the rack edge.",
+          "The open 'door' rect is indistinguishable from the rack unit; thicken its outline or fill it with r-accent so it reads as a doorway the researchers are stepping through.",
+          "The flag label was auto-clamped -20px to stay in the safe area; move the chart left ~20px instead so RECORD can sit at its intended spot without crowding the right edge.",
+          "This riso blue/cream palette plus rack+robot vignette repeats several recent sloppers; swap in a different building silhouette or accent color to stand apart from the pack."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"flag\" (label) was moved -5 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The cast and idea are right, but execution breaks the brief: the robot isn't behind its window so the \"undisturbed while others leave\" beat is lost, the door never reads as open, and everything is squeezed into a thin band with a wasted empty sky — this doesn't pass.",
+        "revisionNotes": [
+          "Render the 'window' rect around the robot so it reads as seated inside, separated from the two departing humans — right now bot stands directly in the lineup next to h1 with no frame, killing the 'ignoring each other' beat.",
+          "Show the open door on the lab building (the 'door' raw shape is missing from the render) so the exodus is legible as walking out through a doorway, not just standing near a rack.",
+          "Rescale the whole scene up (lab, humans, chart to ~1.1–1.3) and raise the horizon so props fill the square; currently ~55% of the frame above is empty beige void with everything else crammed into a thin bottom band.",
+          "Fix box1: it renders as a tall pink column overlapping the datacenter rack rather than a box held by h1 — pull it off the rack, shrink height, keep it clearly in his arms.",
+          "Add breathing room between bot, rack, and box1 on the left — the three overlap/clip into each other.",
+          "Composition and signage style (flat row of characters against a flat colored ground with a small text sign) repeats several recent tiles; try an asymmetric or layered framing (e.g. building silhouette behind the chart, or a diagonal ground line) to push novelty further."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"flag\" (label) was moved -3 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The palette and linework are polished, but overlapping box props, a barely-visible clipped robot, and an empty bottom half muddy the \"exodus vs. record\" joke enough that it doesn't read in 3 seconds; average score falls well below the 3.5 pass bar.",
+        "revisionNotes": [
+          "Boxes overlap into a confusing plaid shape between h1 and h2: move h1 to x~0.3 and h2 to x~0.56 so the two carried boxes don't collide, or shrink box2 to width 40.",
+          "No open-door shape reads in the final frame; the humans look parked next to the server racks rather than exiting a building. Make the door panel (component 'door') visibly dark and ajar, separate from the robot/window cluster.",
+          "The robot is squeezed and partially clipped between the rack and the window pane, nearly invisible at first glance. Scale 'bot' up to ~0.4 and widen the window offset so the robot sits clearly centered inside its own window, undisturbed.",
+          "Bottom half of the frame (below the horizon) is flat empty pink with no content, leaving the composition top-heavy. Add ground shadows or a sidewalk line under the figures, or lower the horizon/raise the main cluster to use that space.",
+          "The RECORD flag floats on a bare post disconnected from the chart's climax; attach the flag directly at the arrow's tip so the rising line and the record claim read as one beat.",
+          "Layout (building-left, cast-center, sign/chart-right) repeats several recent sloppers; stagger element heights or angle the chart diagonally for a fresher silhouette."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    }
+  ]
+}

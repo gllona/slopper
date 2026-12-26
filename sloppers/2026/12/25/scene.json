@@ -1,0 +1,173 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "sky-ground",
+    "horizon": 0.78,
+    "color": "bg",
+    "color2": "accent1"
+  },
+  "elements": [
+    {
+      "id": "lab",
+      "component": "datacenter",
+      "at": {
+        "x": 0.157,
+        "y": 0.78
+      },
+      "scale": 0.75,
+      "props": {
+        "racks": 2,
+        "lights": "busy",
+        "fans": true,
+        "steam": false
+      }
+    },
+    {
+      "id": "door",
+      "component": "raw",
+      "attachTo": "lab",
+      "side": "right",
+      "offset": [
+        -25,
+        150
+      ],
+      "scale": 1,
+      "props": {
+        "width": 70,
+        "height": 190
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"70\" height=\"190\" rx=\"10\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "window",
+      "component": "raw",
+      "attachTo": "lab",
+      "side": "right",
+      "offset": [
+        -25,
+        -110
+      ],
+      "scale": 1,
+      "props": {
+        "width": 100,
+        "height": 90
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"100\" height=\"90\" rx=\"8\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "attachTo": "lab",
+      "side": "right",
+      "offset": [
+        -35,
+        -100
+      ],
+      "scale": 0.35,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true,
+        "color": "accent"
+      }
+    },
+    {
+      "id": "h1",
+      "component": "human",
+      "at": {
+        "x": 0.346,
+        "y": 0.78
+      },
+      "scale": 0.75,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "box1",
+      "component": "raw",
+      "attachTo": "h1",
+      "side": "right",
+      "offset": [
+        -45,
+        10
+      ],
+      "scale": 1,
+      "props": {
+        "width": 55,
+        "height": 50
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"55\" height=\"50\" rx=\"6\" class=\"r-accent\"/><line x1=\"4\" y1=\"20\" x2=\"51\" y2=\"20\" class=\"r-thin\"/>"
+    },
+    {
+      "id": "h2",
+      "component": "human",
+      "at": {
+        "x": 0.522,
+        "y": 0.78
+      },
+      "scale": 0.7,
+      "props": {
+        "mood": "exhausted",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "box2",
+      "component": "raw",
+      "attachTo": "h2",
+      "side": "right",
+      "offset": [
+        -45,
+        10
+      ],
+      "scale": 1,
+      "props": {
+        "width": 50,
+        "height": 46
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"50\" height=\"46\" rx=\"6\" class=\"r-accent\"/><line x1=\"4\" y1=\"18\" x2=\"46\" y2=\"18\" class=\"r-thin\"/>"
+    },
+    {
+      "id": "chart",
+      "component": "chart",
+      "at": {
+        "x": 0.7701,
+        "y": 0.669
+      },
+      "scale": 0.8,
+      "props": {
+        "type": "line",
+        "values": [
+          0.08,
+          0.12,
+          0.18,
+          0.3,
+          0.5,
+          0.95
+        ],
+        "arrow": true,
+        "highlight": "last",
+        "frame": true
+      }
+    },
+    {
+      "id": "flag",
+      "component": "label",
+      "attachTo": "chart",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "RECORD",
+        "size": "lg",
+        "kind": "sign",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "Two researchers in worried, exhausted moods carry small boxes out of an open doorway in a plain lab building, while right beside it a steep chart arrow rises to a sign reading RECORD. A small pink robot still works, visible in a dark window on the building."
+}

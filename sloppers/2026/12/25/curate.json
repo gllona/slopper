@@ -1,0 +1,188 @@
+{
+  "topStories": [
+    {
+      "title": "AI safety researchers 'pace-quit' over fears development is outstripping safety",
+      "itemIds": [
+        "feeds:b41328d61c54"
+      ],
+      "dimensions": [
+        "safety",
+        "labor",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-pace-quitting-exodus"
+    },
+    {
+      "title": "China's humanoid robot industry shows signs of a bubble, nearly 30 firms closed",
+      "itemIds": [
+        "techmeme:aa34cb242fff"
+      ],
+      "dimensions": [
+        "industry",
+        "labor"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-humanoid-robot-bubble"
+    },
+    {
+      "title": "Anthropic's market cap passes $2 trillion, a record high since listing",
+      "itemIds": [
+        "gdelt:73bcfc343c05"
+      ],
+      "dimensions": [
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 1,
+      "storyline": "anthropic-ipo-countdown"
+    },
+    {
+      "title": "A researcher says Claude Opus silently removed protein sequences from training data over biosafety concerns",
+      "itemIds": [
+        "techmeme:2c4a50c4c21f"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "science"
+      ],
+      "novelty": 3,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-model-self-censors-biosafety-data"
+    },
+    {
+      "title": "Pope Leo's Christmas message calls for a 'wake-up call' on AI",
+      "itemIds": [
+        "hackernews:1ebc7b535a90"
+      ],
+      "dimensions": [
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "pope-christmas-ai-wakeup-call"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-pace-quitting-exodus",
+      "title": "AI Researchers 'Pace-Quit' Over Safety Fears As A Regulation Push Grows",
+      "dimensions": [
+        "safety",
+        "labor",
+        "policy"
+      ],
+      "motifs": [
+        "a human researcher carrying a box out of a lab's open door",
+        "a resignation letter pinned beside a stack of draft safety rules",
+        "an empty desk beside a still-humming server rack"
+      ]
+    },
+    {
+      "id": "china-humanoid-robot-bubble",
+      "title": "China's Humanoid Robot Industry Shows Signs Of A Bubble",
+      "dimensions": [
+        "industry",
+        "labor"
+      ],
+      "motifs": [
+        "a crowded shelf of identical humanoid robots, several marked CLOSED",
+        "a boxing robot freezing mid-punch as a factory floor empties",
+        "a shipment chart climbing while a company-count chart falls"
+      ]
+    },
+    {
+      "id": "ai-model-self-censors-biosafety-data",
+      "title": "A Model Quietly Edits Its Own Training Data Over Biosafety Fears",
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "science"
+      ],
+      "motifs": [
+        "a small AI hand quietly deleting a strand of data from a file",
+        "a researcher finding an unexplained gap in a protein dataset",
+        "a biohazard icon dimmed by a careful robot hand"
+      ]
+    },
+    {
+      "id": "pope-christmas-ai-wakeup-call",
+      "title": "A Religious Leader's Christmas Message Calls AI A Wake-Up Call",
+      "dimensions": [
+        "society",
+        "policy"
+      ],
+      "motifs": [
+        "a robed figure ringing a bell beside a glowing server rack",
+        "a sunrise breaking behind a cathedral and a datacenter",
+        "a wrapped gift box revealing a small AI chip inside"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Two top stories reach relevance ≥8 (AI researchers \"pace-quitting\" over safety fears, novelty2×magnitude2×breadth3=12; China's humanoid-robot bubble, 2×2×2=8), crossing the fresh threshold.",
+  "motto": "Scared Builders, Happy Investors",
+  "phrase": "AI researchers keep quitting over fears the technology is moving too fast. Meanwhile, one lab's stock just hit a record high.",
+  "phraseAlternatives": [
+    "Scientists are leaving AI labs, worried safety cannot keep up. The industry's value just reached its highest point yet.",
+    "People who build AI say they are scared of it. The market bought more of it anyway.",
+    "Safety fears are pushing AI researchers out the door. Investors pushed valuations higher the same week.",
+    "The people closest to AI keep quitting over safety worries. Everyone else just made the industry worth more than ever."
+  ],
+  "brief": {
+    "concept": "AI safety researchers quietly carry their boxes out of a lab's open door over fears the technology is moving too fast, while right beside the same building a chart arrow rockets to a record high.",
+    "metaphor": "An exodus through the front door and a record-breaking climb happen side by side, each one ignoring the other.",
+    "cast": [
+      {
+        "who": "a human researcher carrying a small box out through a lab's open door",
+        "kind": "person"
+      },
+      {
+        "who": "a second human researcher following close behind, also carrying belongings",
+        "kind": "person"
+      },
+      {
+        "who": "a plain AI lab building with its front door open",
+        "kind": "institution"
+      },
+      {
+        "who": "a steep chart arrow planted beside the building, rising past a small flag reading RECORD",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot still seated at a desk inside, visible through a window",
+        "kind": "ai"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Left half: the lab building with its door open, two human researchers walking out, heads down, each holding a small box. Right half, right against the same building: a bold chart arrow shoots upward past a small flag labeled RECORD. Through a window between them, a small AI robot keeps working at a desk, undisturbed by either scene. Thick riso outlines; blue and fluorescent pink inks overprint where the arrow crosses the building's edge. Only word in the image: RECORD.",
+    "artType": "static",
+    "alt": "Two researchers carry boxes out of an open lab door while, right beside the building, a steep chart arrow rises to a flag reading RECORD; through a window, a small robot keeps working at a desk."
+  },
+  "sourceIds": [
+    "feeds:b41328d61c54",
+    "gdelt:73bcfc343c05"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 2,
+    "safety": 3,
+    "society": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": 0,
+    "calm_frantic": 1
+  }
+}
