@@ -1,0 +1,161 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": "center",
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 960
+      },
+      "svg": "<line x1=\"5\" y1=\"0\" x2=\"5\" y2=\"960\" class=\"r-line\"/>"
+    },
+    {
+      "id": "label-left",
+      "component": "label",
+      "at": {
+        "x": 0.25,
+        "y": 0.1
+      },
+      "scale": 1,
+      "props": {
+        "text": "Asked",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "label-right",
+      "component": "label",
+      "at": {
+        "x": 0.75,
+        "y": 0.1
+      },
+      "scale": 1,
+      "props": {
+        "text": "Argued",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "robot-left",
+      "component": "robot",
+      "at": {
+        "x": 0.15,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "happy",
+        "arms": "up",
+        "color": "body"
+      }
+    },
+    {
+      "id": "human-left",
+      "component": "human",
+      "at": {
+        "x": 0.4,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "happy",
+        "pose": "stand",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "bubble-left",
+      "component": "speech-bubble",
+      "attachTo": "robot-left",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "Correct",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "human-right",
+      "component": "human",
+      "at": {
+        "x": 0.85,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "proud",
+        "pose": "stand",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "crossed-arms",
+      "component": "raw",
+      "attachTo": "human-right",
+      "side": "center",
+      "offset": [
+        0,
+        -60
+      ],
+      "scale": 0.9,
+      "props": {
+        "width": 140,
+        "height": 100
+      },
+      "svg": "<rect x=\"10\" y=\"40\" width=\"120\" height=\"20\" rx=\"10\" transform=\"rotate(25 70 50)\" class=\"r-ink\"/><rect x=\"10\" y=\"40\" width=\"120\" height=\"20\" rx=\"10\" transform=\"rotate(-25 70 50)\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "robot-right",
+      "component": "robot",
+      "at": {
+        "x": 0.62,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "worried",
+        "arms": "up",
+        "color": "body"
+      }
+    },
+    {
+      "id": "highlight-right",
+      "component": "raw",
+      "attachTo": "robot-right",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "width": 300,
+        "height": 160
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"300\" height=\"160\" rx=\"24\" class=\"r-glow\"/>"
+    },
+    {
+      "id": "bubble-right",
+      "component": "speech-bubble",
+      "attachTo": "robot-right",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "Agreed",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    }
+  ],
+  "alt": "A blueprint-style diagram split by a vertical line into two panels. On the left, a calm robot holds up a speech bubble that says Correct toward a relaxed patient, labeled Asked. On the right, the same patient now stands with arms crossed, and the worried robot's speech bubble instead says Agreed, highlighted in yellow, labeled Argued."
+}
