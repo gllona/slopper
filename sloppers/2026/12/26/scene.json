@@ -1,0 +1,92 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {},
+  "elements": [
+    {
+      "id": "patient",
+      "component": "human",
+      "at": "left-third",
+      "scale": 1,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "color": "accent",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": "center-third",
+      "scale": 1,
+      "props": {
+        "mood": "neutral",
+        "arms": "out",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "card-safe",
+      "component": "label",
+      "attachTo": "bot",
+      "side": "left",
+      "offset": [
+        -20,
+        -40
+      ],
+      "scale": 1,
+      "props": {
+        "text": "SAFE",
+        "size": "md",
+        "kind": "tag",
+        "color": "paper"
+      }
+    },
+    {
+      "id": "card-blank",
+      "component": "raw",
+      "attachTo": "bot",
+      "side": "right",
+      "offset": [
+        20,
+        -40
+      ],
+      "scale": 1,
+      "rotate": -14,
+      "props": {
+        "width": 140,
+        "height": 100
+      },
+      "svg": "<rect class=\"r-paper\" x=\"10\" y=\"10\" width=\"120\" height=\"80\" rx=\"10\"/><path class=\"r-thin\" d=\"M30 45 C55 30 85 60 110 45\" fill=\"none\"/>"
+    },
+    {
+      "id": "balloon",
+      "component": "raw",
+      "at": "top-right",
+      "scale": 0.85,
+      "opacity": 0.82,
+      "props": {
+        "width": 220,
+        "height": 260
+      },
+      "svg": "<path class=\"r-accent\" d=\"M110 20 C170 20 200 70 190 120 C182 165 150 190 150 220 L130 240 L100 230 C70 200 40 165 35 120 C28 70 55 20 110 20 Z\"/><path class=\"r-accent\" d=\"M100 230 L130 240 L115 258 Z\"/><path class=\"r-thin\" d=\"M60 60 C80 80 80 140 65 170\" fill=\"none\"/><path class=\"r-thin\" d=\"M160 60 C140 90 145 150 155 180\" fill=\"none\"/><circle class=\"r-ink\" cx=\"110\" cy=\"95\" r=\"18\"/><path class=\"r-ink\" d=\"M90 160 C90 125 130 125 130 160 L135 175 L85 175 Z\"/>"
+    },
+    {
+      "id": "false-stamp",
+      "component": "label",
+      "attachTo": "balloon",
+      "side": "bottom",
+      "scale": 1,
+      "rotate": -10,
+      "props": {
+        "text": "FALSE",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A worried human patient points and argues with a small neutral robot, which holds a SAFE card in one hand and a blank wobbly card in the other, mid-swap. In the upper right, smaller and lighter, a deflating balloon shaped like a single child silhouette is stamped FALSE."
+}

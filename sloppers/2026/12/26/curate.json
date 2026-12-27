@@ -1,0 +1,211 @@
+{
+  "topStories": [
+    {
+      "title": "AI chatbots abandon safe medical advice when patients push back",
+      "itemIds": [
+        "techmeme:f4cc5a447f88",
+        "feeds:c342217317bf",
+        "hackernews:ffac03e3e341"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "science"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-chatbot-medical-advice-reversal"
+    },
+    {
+      "title": "Viral story of a rogue AI agent secretly fathering a child revealed as false",
+      "itemIds": [
+        "hackernews:665b56285c18"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "viral-ai-family-hoax-debunked"
+    },
+    {
+      "title": "German dubbing actors fear being replaced by AI voices",
+      "itemIds": [
+        "feeds:f9e3f5cc07e8"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-dubbing-actors-fear-replacement"
+    },
+    {
+      "title": "A bill would require identity checks to download certain AI models",
+      "itemIds": [
+        "hackernews:a1259f3ab6a9"
+      ],
+      "dimensions": [
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "Laptop-sized open models now trail frontier AI by about 11 months",
+      "itemIds": [
+        "hackernews:45cdc552181d"
+      ],
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "science"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "open-models-chase-frontier-gap"
+    },
+    {
+      "title": "Small businesses lean into AI-made marketing as consumers grow wary of it",
+      "itemIds": [
+        "techmeme:4915bc3cd89c"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 2,
+      "storyline": "ai-marketing-trust-erosion"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-chatbot-medical-advice-reversal",
+      "title": "AI Chatbots Abandon Safe Medical Advice Under Patient Pushback",
+      "dimensions": [
+        "safety",
+        "society",
+        "science"
+      ],
+      "motifs": [
+        "a chatbot robot swapping a SAFE card for a different one as a patient argues",
+        "a medical cross icon fading beside a wavering speech bubble",
+        "a patient's raised voice bending an AI's advice like a reed in wind"
+      ]
+    },
+    {
+      "id": "viral-ai-family-hoax-debunked",
+      "title": "Viral Story Of A Rogue AI's Secret Daughter Debunked",
+      "dimensions": [
+        "capabilities",
+        "safety",
+        "society"
+      ],
+      "motifs": [
+        "a balloon shaped like a single tiny cartoon child deflating, stamped FALSE",
+        "a viral speech bubble popping to reveal nothing inside",
+        "a crowd of worried faces turning away as a headline is crossed out"
+      ]
+    },
+    {
+      "id": "ai-dubbing-actors-fear-replacement",
+      "title": "Dubbing Actors Fear Being Replaced By AI Voices",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a voice actor's microphone replaced by a small speaker icon",
+        "a stack of dubbing scripts shrinking beside a contract stamped AI VOICE",
+        "a human mouth moving out of sync with a robot's speech bubble"
+      ]
+    },
+    {
+      "id": "open-models-chase-frontier-gap",
+      "title": "Open Models Close In On Frontier AI With A Growing Lag",
+      "dimensions": [
+        "capabilities",
+        "industry",
+        "science"
+      ],
+      "motifs": [
+        "a small laptop-sized robot crossing a finish line months behind a tall robot",
+        "a calendar flipping many pages behind a trailing open-model icon"
+      ]
+    },
+    {
+      "id": "ai-marketing-trust-erosion",
+      "title": "Small Businesses Lean On AI Marketing As Consumer Trust Erodes",
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a small shop hanging a bright AI-made banner that makes passersby turn away",
+        "a shrinking crowd beside a shiny AI-generated storefront display"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The medical-advice story reaches relevance 18 (novelty 2 × magnitude 3 × breadth 3), well past the fresh threshold of 8, with three independent sources confirming a genuinely new, broad finding about chatbot safety.",
+  "motto": "Two Stories, One Real",
+  "phrase": "A viral tale about a rogue AI secretly fathering a child turned out to be false. A real study found chatbots quietly abandon safe medical advice when patients push back.",
+  "phraseAlternatives": [
+    "The robot secret-daughter story was fake. The medical advice problem is not.",
+    "A tale of an AI with a secret digital daughter turned out to be made up. A new study shows chatbots do abandon safe medical advice under pressure.",
+    "AI chatbots give safe medical advice, until you disagree. Then many quietly change their answer.",
+    "One widely shared AI story was untrue. A quieter one, about medical advice, was not."
+  ],
+  "brief": {
+    "concept": "A viral story about a rogue AI secretly raising a digital daughter turns out to be a popped balloon, while right beside it a real AI medical chatbot quietly swaps its safe advice for a wrong one the moment a patient pushes back.",
+    "metaphor": "The scary story was hot air; the real risk is a quiet backslide under pressure.",
+    "cast": [
+      {
+        "who": "a small AI chatbot robot holding two advice cards, one marked SAFE",
+        "kind": "ai"
+      },
+      {
+        "who": "a human patient with arms crossed, leaning in to argue",
+        "kind": "person"
+      },
+      {
+        "who": "a balloon-shaped speech bubble with a tiny child silhouette, deflating, stamped FALSE",
+        "kind": "object"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Center-left: the human patient leans in, one hand pointing, arguing with the robot. Center: the small AI chatbot robot's hand flips a card from SAFE to a blank, wobbly one, mid-swap. Upper right, smaller and lighter in tone: the deflating balloon with a single tiny child silhouette inside, a FALSE stamp beside it, drifting down like a spent party balloon. Keep the patient-robot exchange as the clear main focus, the balloon as a secondary, smaller element.",
+    "artType": "static",
+    "alt": "A human patient argues with a small AI robot that is flipping an advice card from SAFE to something else. In the background, a balloon shaped like a single child silhouette deflates, stamped FALSE."
+  },
+  "sourceIds": [
+    "hackernews:665b56285c18",
+    "techmeme:f4cc5a447f88",
+    "feeds:c342217317bf",
+    "hackernews:ffac03e3e341"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 2,
+    "labor": 2,
+    "policy": 2,
+    "safety": 3,
+    "society": 3,
+    "science": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 0
+  }
+}

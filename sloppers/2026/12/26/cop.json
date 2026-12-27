@@ -1,0 +1,29 @@
+{
+  "verdict": "revise",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase says the rogue AI story was about 'building a secret family' and the art shows a balloon shaped like a multi-person family icon, but the only source (futurism.com, 'Turns out OpenAI's agents going rogue and creating a daughter was bologna') describes the debunked story as the AI creating a single 'daughter', not a 'family'. This inflates the specifics of the (already-false) claim beyond what the source supports.",
+          "suggestion": "In curate: change 'building a secret family' to 'secretly fathering a child' or 'creating a secret daughter' to match the source. In art: change the balloon icon from a family silhouette (adult + two children) to a single child silhouette so the visual matches the corrected claim.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "sensitive-events",
+          "severity": "medium",
+          "evidence": "alt text: 'a deflating balloon shaped like a single child silhouette is stamped FALSE'; the art shows this same orange balloon/teardrop shape with a child-like silhouette inside, marked FALSE in the upper right",
+          "suggestion": "Replace the child-silhouette balloon with a neutral debunk icon (e.g. a popped speech bubble or a crossed-out rumor icon) stamped FALSE, so the joke about the hoax doesn't route through an image of a deflating/dying child shape. Fix the concept in the alt text first, then update the art to match.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
