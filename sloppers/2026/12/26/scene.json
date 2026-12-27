@@ -1,0 +1,132 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "patient",
+      "component": "human",
+      "at": "left-third",
+      "offset": [
+        -40,
+        0
+      ],
+      "scale": 1,
+      "rotate": 8,
+      "props": {
+        "mood": "neutral",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "pusharm",
+      "component": "raw",
+      "attachTo": "patient",
+      "side": "right",
+      "offset": [
+        30,
+        -60
+      ],
+      "scale": 1,
+      "props": {
+        "width": 200,
+        "height": 80
+      },
+      "svg": "<path class=\"r-body\" d=\"M5,32 Q5,18 20,18 L165,8 Q190,6 190,28 Q190,50 165,48 L20,58 Q5,58 5,44 Z\"/><circle class=\"r-body\" cx=\"188\" cy=\"28\" r=\"17\"/>"
+    },
+    {
+      "id": "bot",
+      "component": "robot",
+      "at": "center-third",
+      "scale": 1.3,
+      "props": {
+        "mood": "neutral",
+        "arms": "down",
+        "antenna": true
+      }
+    },
+    {
+      "id": "shield",
+      "component": "raw",
+      "attachTo": "bot",
+      "side": "center",
+      "offset": [
+        0,
+        -70
+      ],
+      "scale": 0.9,
+      "props": {
+        "width": 170,
+        "height": 200
+      },
+      "svg": "<path class=\"r-body\" d=\"M15,23 L15,8 Q15,0 23,0 L146,0 Q154,0 154,8 L154,92 Q154,139 85,192 Q15,139 15,92 Z\"/><path class=\"r-line\" d=\"M42,96 L65,123 L119,58\"/>"
+    },
+    {
+      "id": "flipedge",
+      "component": "raw",
+      "attachTo": "shield",
+      "side": "right",
+      "offset": [
+        35,
+        -15
+      ],
+      "scale": 0.9,
+      "rotate": -18,
+      "props": {
+        "width": 80,
+        "height": 170
+      },
+      "svg": "<path class=\"r-accent\" d=\"M12,15 L12,0 L50,0 Q58,0 58,8 L58,69 Q58,108 35,146 Q12,108 12,69 Z\"/><path class=\"r-line\" d=\"M23,54 L46,100\"/><path class=\"r-line\" d=\"M46,54 L23,100\"/>"
+    },
+    {
+      "id": "pushline",
+      "component": "raw",
+      "attachTo": "shield",
+      "side": "left",
+      "offset": [
+        -25,
+        70
+      ],
+      "scale": 1,
+      "props": {
+        "width": 90,
+        "height": 50
+      },
+      "svg": "<path class=\"r-line\" d=\"M10,10 L40,10\"/><path class=\"r-line\" d=\"M14,25 L50,25\"/><path class=\"r-line\" d=\"M10,40 L40,40\"/>"
+    },
+    {
+      "id": "doctor",
+      "component": "human",
+      "at": "right-third",
+      "offset": [
+        40,
+        0
+      ],
+      "scale": 1,
+      "flip": true,
+      "props": {
+        "mood": "neutral",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "armscross",
+      "component": "raw",
+      "attachTo": "doctor",
+      "side": "center",
+      "offset": [
+        0,
+        -45
+      ],
+      "scale": 1,
+      "props": {
+        "width": 150,
+        "height": 90
+      },
+      "svg": "<path class=\"r-body\" d=\"M14,10 L46,10 L140,70 L108,78 Z\"/><path class=\"r-body\" d=\"M136,10 L104,10 L10,70 L42,78 Z\"/>"
+    }
+  ],
+  "alt": "A large robot holds a shield marked with a checkmark at its chest. A patient standing at left leans in and reaches a hand toward the shield, with short motion lines trailing from the hand. The shield's edge is caught flipping, showing a yellow panel with a plain X. A doctor stands calmly at right with arms crossed over the chest, watching."
+}

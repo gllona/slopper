@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"shield\" (raw) was moved 0 px, 43 px to stay inside the artboard",
+          "\"bot\" extends outside the safe area in the final frame (x 282…798, y 53…540)",
+          "\"shield\" extends outside the safe area in the final frame (x 464…617, y 4…216)",
+          "\"flipedge\" extends outside the safe area in the final frame (x 639…737, y 28…197)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The central shield-flip metaphor is lost — the shield sits like a hat on the robot's head while its flip-edge floats disconnected near the top-right corner, and the two identical human figures read as shaking hands rather than one pushing the shield while the other (meant to be a calm, arms-crossed doctor) watches; this fails to publish today.",
+        "revisionNotes": [
+          "Reattach \"shield\" to bot's chest, not top+150px offset — it currently sits like a hat merging with the robot's head instead of held at chest height as the brief specifies.",
+          "Overlap \"flipedge\" directly onto the shield's turning edge so it reads as the same object mid-flip; right now it floats as a disconnected yellow kite near the top-right corner with no visual link to the shield.",
+          "Differentiate patient and doctor: give the doctor (right-third) an arms-crossed, calm pose and the patient a clear push toward the shield — both humans currently render as identical mirrored figures reaching for each other's hands.",
+          "Redirect the pushline/motion marks from patient's hand toward the shield, not toward the doctor; as drawn it looks like the two humans are interacting with each other, not with the robot's shield.",
+          "Pull bot, shield, and flipedge inside the safe margins — lint flags all three clipping past the frame edges at the top.",
+          "This blueprint-grid, blue/yellow palette closely echoes a very recent slopper in the set; consider a palette or ground-plane variation to read as fresh."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The blueprint style is polished, but the flip-shield joke doesn't land: the X face is clipped behind the doctor's arm, the doctor's crossed-arms gesture reads as stray speed-lines, and an unexplained baton shape dangles at the patient's hip — the central metaphor needs a closer look to parse at all. Fails the rubric.",
+        "revisionNotes": [
+          "Redraw the doctor's crossed arms at chest/waist height overlapping the torso; the current wavy lines sit beside the head and read as speed-lines or static, not 'arms crossed, calm'.",
+          "Pull the shield's flip edge (yellow X face) out from behind the doctor's arm with more offset/rotation — it's clipped to a thin sliver and the visual punchline barely registers.",
+          "Scale the robot up from 0.8 so it reads as the clear focal point; right now it's squeezed smaller than both flanking humans and gets lost between them.",
+          "Remove the stray black baton/cylinder shape hanging at the patient's hip — it isn't a described prop and reads as a rendering artifact.",
+          "Move the push motion-line component so it trails from the patient's reaching hand near the shield, not floating next to the doctor's head where it attaches to the wrong figure.",
+          "Give the patient a clear push pose (extended arm, forward lean) distinct from the doctor's stance; right now both humans mirror the same neutral standing pose, so it's unclear who is pushing and who is watching."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "Cast and style are right (humans for the patient/doctor, robot for the AI, clean blueprint linework), but the figures are jammed together with the patient's arm fusing into the robot's torso, the doctor's crossed arms reading as a sash, and the flip-edge X floating disconnected near the doctor's head — the push-and-flip mechanic doesn't read clearly, so this isn't ready to publish.",
+        "revisionNotes": [
+          "Patient's arm/torso fuses visually into the robot's body at center; pull patient back to true left-third with clear gap so the silhouette separates cleanly from the bot.",
+          "The yellow flip-edge (X panel) reads as a loose floating shape near the doctor's head rather than part of the shield; re-anchor it tight to the shield's right edge at the bot's chest height and scale it down so the flip motion is legible.",
+          "Doctor's 'arms crossed' prop renders as a single diagonal sash across the torso, not two arms; redraw as two forearm shapes crossing with a visible elbow bend.",
+          "Patient's push gesture and motion line are nearly invisible against the shield; add a visible hand plus 2-3 short motion lines reaching into the shield's left edge.",
+          "All three figures are pressed shoulder-to-shoulder with overlapping limbs; space them per the brief (left-third / center-third / right-third) so there's one clear focal point.",
+          "Dark blueprint grid + navy/yellow palette closely matches a recent slopper; vary grid scale or accent color to keep this one distinct."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}
