@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-27",
+  "fetchedAt": "2026-12-28T11:07:52.616Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "source": "gdelt",
+      "ok": false,
+      "count": 0,
+      "error": "all GDELT queries failed"
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:b6180c9f06c3",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "snippet": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:26270e551fd3",
+      "source": "feeds",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "snippet": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "publishedAt": "2026-12-27T10:30:00.000Z",
+      "publisher": "Wired",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:7f5263816587",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "snippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:20ffc8394e14",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:c35754e170ee",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "snippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:989c641d7ea7",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/261227/p14",
+      "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+      "snippet": "Albertina Torsoli / Bloomberg : Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories — Mistral AI suffered a “security incident” in November that impacted some of the French artificial…",
+      "publishedAt": "2026-12-27T23:05:00.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:49c29d4dcd65",
+      "source": "hackernews",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "snippet": "550 points and 273 comments on Hacker News (https://news.ycombinator.com/item?id=51072023).",
+      "publishedAt": "2026-12-27T09:16:39.000Z",
+      "score": 550,
+      "publisher": "nippon.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:460595537776",
+      "source": "hackernews",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "snippet": "407 points and 321 comments on Hacker News (https://news.ycombinator.com/item?id=51073598).",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "score": 407,
+      "publisher": "epoch.ai",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:97a6de335c60",
+      "source": "hackernews",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "title": "AI debt insurance cost surges to record level",
+      "snippet": "224 points and 157 comments on Hacker News (https://news.ycombinator.com/item?id=51077249).",
+      "publishedAt": "2026-12-27T19:28:49.000Z",
+      "score": 224,
+      "publisher": "ft.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:5df3baa90ab7",
+      "source": "hackernews",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "snippet": "145 points and 73 comments on Hacker News (https://news.ycombinator.com/item?id=51070459).",
+      "publishedAt": "2026-12-27T04:46:00.000Z",
+      "score": 145,
+      "publisher": "intel.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6a91f453d22c",
+      "source": "hackernews",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "title": "Things AI won't do in 2027",
+      "snippet": "114 points and 99 comments on Hacker News (https://news.ycombinator.com/item?id=51077159).",
+      "publishedAt": "2026-12-27T19:18:59.000Z",
+      "score": 114,
+      "publisher": "arnoldkling.substack.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:9617c12b55cd",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "title": "Ask HN: How Would AI Smell?",
+      "snippet": "78 points and 88 comments on Hacker News (https://news.ycombinator.com/item?id=51069669).",
+      "publishedAt": "2026-12-27T02:48:26.000Z",
+      "score": 78,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:8deab80e3cbd",
+      "source": "hackernews",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "snippet": "73 points and 81 comments on Hacker News (https://news.ycombinator.com/item?id=51078365).",
+      "publishedAt": "2026-12-27T21:24:28.000Z",
+      "score": 73,
+      "publisher": "apollo.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a0e3e3a7b37f",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "title": "Ask HN: What software is made by humans?",
+      "snippet": "59 points and 70 comments on Hacker News (https://news.ycombinator.com/item?id=51073954).",
+      "publishedAt": "2026-12-27T14:08:15.000Z",
+      "score": 59,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:c97dea778cc1",
+      "source": "hackernews",
+      "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "snippet": "38 points and 47 comments on Hacker News (https://news.ycombinator.com/item?id=51075762).",
+      "publishedAt": "2026-12-27T16:56:13.000Z",
+      "score": 38,
+      "publisher": "nytimes.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:16728aa60840",
+      "source": "hackernews",
+      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "title": "You Had No Taste Before AI",
+      "snippet": "34 points and 17 comments on Hacker News (https://news.ycombinator.com/item?id=51077529).",
+      "publishedAt": "2026-12-27T19:57:12.000Z",
+      "score": 34,
+      "publisher": "matthewsanabria.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:83c2fbd45356",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "snippet": "30 points and 25 comments on Hacker News (https://news.ycombinator.com/item?id=51076993).",
+      "publishedAt": "2026-12-27T19:03:14.000Z",
+      "score": 30,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:b9811cec4224",
+      "source": "hackernews",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "title": "Hater's Guide to the AI Bubble",
+      "snippet": "30 points and 17 comments on Hacker News (https://news.ycombinator.com/item?id=51069941).",
+      "publishedAt": "2026-12-27T03:27:47.000Z",
+      "score": 30,
+      "publisher": "wheresyoured.at",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:f88813cf3058",
+      "source": "hackernews",
+      "url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
+      "title": "China eliminates thousands of degrees, primarily in the arts and humanities",
+      "snippet": "30 points and 9 comments on Hacker News (https://news.ycombinator.com/item?id=51070001).",
+      "publishedAt": "2026-12-27T03:35:02.000Z",
+      "score": 30,
+      "publisher": "cnn.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:2c9b60875e03",
+      "source": "hackernews",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "title": "Rust's LLM policy doesn't work",
+      "snippet": "29 points and 66 comments on Hacker News (https://news.ycombinator.com/item?id=51074176).",
+      "publishedAt": "2026-12-27T14:29:52.000Z",
+      "score": 29,
+      "publisher": "txt.ltdk.xyz",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:424ef7018ff2",
+      "source": "hackernews",
+      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "title": "My framework for AI-free game dev",
+      "snippet": "27 points and 12 comments on Hacker News (https://news.ycombinator.com/item?id=51078967).",
+      "publishedAt": "2026-12-27T22:34:42.000Z",
+      "score": 27,
+      "publisher": "joelotter.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6fc8bcf54796",
+      "source": "hackernews",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "snippet": "26 points and 5 comments on Hacker News (https://news.ycombinator.com/item?id=51071978).",
+      "publishedAt": "2026-12-27T09:10:31.000Z",
+      "score": 26,
+      "publisher": "youtube.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a6fc9d3f4457",
+      "source": "hackernews",
+      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "snippet": "24 points and 23 comments on Hacker News (https://news.ycombinator.com/item?id=51069581).",
+      "publishedAt": "2026-12-27T02:36:47.000Z",
+      "score": 24,
+      "publisher": "momandpop.network",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:13659c3ea51d",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51076681",
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "snippet": "24 points and 29 comments on Hacker News (https://news.ycombinator.com/item?id=51076681).",
+      "publishedAt": "2026-12-27T18:26:01.000Z",
+      "score": 24,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a8ec81f741d7",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ykzg1h/seagate_destroyed_my_limited_edition_cyberpunk/",
+      "title": "Seagate Destroyed My Limited Edition Cyberpunk SSD, Refuse Any Compensation",
+      "snippet": "23 points and 7 comments on Hacker News (https://news.ycombinator.com/item?id=51069365).",
+      "publishedAt": "2026-12-27T02:07:54.000Z",
+      "score": 23,
+      "publisher": "reddit.com",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:ecfe77bc5040",
+      "source": "huggingface",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "Trending open model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "snippet": "Task: image-text-to-text. 2998 likes, 52407 downloads.",
+      "publishedAt": "2026-12-16T13:29:19.000Z",
+      "score": 657,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:3773e432f774",
+      "source": "huggingface",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "title": "Trending open model: TelegramMessenger/TinyASR",
+      "snippet": "Task: automatic-speech-recognition. 825 likes, 0 downloads.",
+      "publishedAt": "2026-12-17T03:48:21.000Z",
+      "score": 635,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:d40e14f8f813",
+      "source": "huggingface",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "title": "Trending open model: FermionResearch/Neutrino-2",
+      "snippet": "Task: text-generation. 655 likes, 12050 downloads.",
+      "publishedAt": "2026-12-23T13:48:21.000Z",
+      "score": 543,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:28ae8fee7971",
+      "source": "huggingface",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "title": "Trending open model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "snippet": "Task: text-generation. 1244 likes, 22136 downloads.",
+      "publishedAt": "2026-12-18T05:31:50.000Z",
+      "score": 405,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    }
+  ]
+}

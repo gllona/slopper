@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-27",
+  "number": 89,
+  "mode": "fresh",
+  "motto": "This Year's Word Is Replaced",
+  "phrase": "Japan's word of the year now means losing your job to AI. China just cut thousands of arts and humanities degrees for much the same reason.",
+  "phraseAlternatives": [
+    "Japan picked a new word this year for losing your job to AI. China picked something shorter: thousands of canceled arts and humanities degrees.",
+    "This year Japan named a word for being replaced by AI. China skipped the word and canceled the degrees instead.",
+    "A new word is spreading in Japan: it means your job went to AI. In China, many of the degrees that once led to those jobs are disappearing too.",
+    "Japan's word of the year describes losing work to AI. China found a shorter way to say the same thing: thousands of fewer degrees."
+  ],
+  "alt": "A paper-cutout scene split into two panels by a center divider line. Left panel: a worried worker stands apart as a smiling robot settles behind a desk, a speech bubble above reading REPLACED. Right panel: a student watches a diploma crack apart above their head, a paintbrush and theater mask tumbling loose beneath a small shadow.",
+  "artType": "static",
+  "style": "paper-cutout",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 2,
+    "society": 3,
+    "education": 2,
+    "planet": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "us-chip-export-taiwan-tensions",
+    "china-ai-degree-cuts",
+    "japan-word-of-year-ai-job-loss",
+    "ai-chips-consume-fab-capacity",
+    "gaming-platform-ai-training-optout",
+    "mistral-vibe-sandbox-breach"
+  ],
+  "topStories": [
+    {
+      "title": "Chip Export Bill Sparks Taiwan War Warning",
+      "itemIds": [
+        "feeds:7f5263816587"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "us-chip-export-taiwan-tensions"
+    },
+    {
+      "title": "China Eliminates Thousands Of Arts And Humanities Degrees In The AI Era",
+      "itemIds": [
+        "hackernews:f88813cf3058"
+      ],
+      "dimensions": [
+        "education",
+        "labor",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "china-ai-degree-cuts"
+    },
+    {
+      "title": "Japan's Word Of The Year Means Losing A Job To AI",
+      "itemIds": [
+        "hackernews:49c29d4dcd65"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "japan-word-of-year-ai-job-loss"
+    },
+    {
+      "title": "Nvidia's AI Chips Now Use Up To 9% Of World EUV Capacity",
+      "itemIds": [
+        "hackernews:460595537776"
+      ],
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-chips-consume-fab-capacity"
+    },
+    {
+      "title": "Gaming Platform Will Train AI On Player Data With No Opt-Out",
+      "itemIds": [
+        "hackernews:6fc8bcf54796"
+      ],
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "gaming-platform-ai-training-optout"
+    },
+    {
+      "title": "AI Coding Sandboxes Breached, Exposing Source Code And Sessions",
+      "itemIds": [
+        "techmeme:989c641d7ea7"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "mistral-vibe-sandbox-breach"
+    }
+  ],
+  "brief": {
+    "concept": "A worker steps back from a desk as a small AI robot takes the seat under a speech bubble naming the year's new word for being replaced, while beside them a diploma crumbles apart, scattering the arts symbols it once promised.",
+    "metaphor": "The year's new word for losing a job to AI sits next to a crumbling diploma, showing how AI is erasing both the work and the training that once led to it.",
+    "cast": [
+      {
+        "who": "a human office worker stepping back from a desk",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI chatbot robot settling into the same desk",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain speech bubble labeled with a short new word, floating above the desk",
+        "kind": "object"
+      },
+      {
+        "who": "a student watching a diploma crumble apart",
+        "kind": "person"
+      },
+      {
+        "who": "a crumbling diploma stamped with a paintbrush and a theater mask",
+        "kind": "object"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Two-panel split scene on one card. Left panel: a worker steps away from a desk as a small round AI robot settles into the seat, a plain speech bubble with one short word floating above. Right panel: a student watches a diploma break into pieces, a paintbrush and a theater mask tumbling loose from it. Keep each panel to two main shapes in flat cut-paper layers with soft shadows; no more than the one word of text on the bubble.",
+    "artType": "static",
+    "alt": "A two-panel paper-cutout illustration. On the left, a worker steps back from a desk as a small AI robot takes their place, with a speech bubble holding one word floating above. On the right, a student watches a diploma crumble apart, scattering a paintbrush and a theater mask."
+  },
+  "sources": [
+    {
+      "id": "hackernews:49c29d4dcd65",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "hackernews",
+      "publisher": "nippon.com",
+      "publishedAt": "2026-12-27T09:16:39.000Z"
+    },
+    {
+      "id": "hackernews:f88813cf3058",
+      "title": "China eliminates thousands of degrees, primarily in the arts and humanities",
+      "url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
+      "source": "hackernews",
+      "publisher": "cnn.com",
+      "publishedAt": "2026-12-27T03:35:02.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.43,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-28T11:27:34.034Z"
+}

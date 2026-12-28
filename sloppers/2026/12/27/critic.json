@@ -1,0 +1,100 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bubble\" (speech-bubble) was moved 0 px, 3 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 3,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "Fails: the brief's two-panel split and desk/seat replacement beat were dropped entirely in favor of a single group shot where the robot hugs the worker, undercutting the joke, while the crumbling diploma floats disconnected and illegible near the bot's antenna.",
+        "revisionNotes": [
+          "Rebuild as the brief's two-panel split: add a visible divider or background break between a left panel (worker/bot/desk) and right panel (student/diploma); right now it's one merged crowd shot with no panel structure.",
+          "Add the desk/seat the brief calls for — there's no desk at all, so the core beat 'worker steps back as bot takes the seat' never happens; place a simple desk at center-third under the bot.",
+          "Remove the robot's arm contact with the worker (reads as a hug/embrace, like a happy team photo) — have the bot face and settle into the seat instead of touching the human, so REPLACED doesn't contradict the body language.",
+          "Reposition the diploma directly over the student's head with a falling-motion cue (small shadow gap, trailing bits) — it currently floats disconnected near the bot's antenna and reads as an unrelated stray shape.",
+          "Scale up the paintbrush and mask tumbling from the diploma (currently near-unreadable at this size) to at least 1.0 so the 'arts' cue is legible.",
+          "Drop or explain the rolled white prop held by the worker — it isn't in the scene spec and adds an unresolved, confusing element; the worker's holds should stay 'none' per brief."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"worker\" extends outside the safe area in the final frame (x 53…228, y 437…799)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Left panel reads instantly, but the right panel's crumbling-diploma cluster is a vague floating jumble, the composition repeats a vertical-divider-plus-human/robot layout seen in several recent sloppers, and the worker clips the safe area — together these pull the average below pass.",
+        "revisionNotes": [
+          "Give the 'mask' component a true theater-mask silhouette (arched brow, exaggerated downturned mouth) instead of a plain sad-face circle, so it reads as an arts symbol, not a stray emoji.",
+          "Reshape the paintbrush prop with a visible bristle tip at the angled end (scale ~1.1) so it doesn't read as a flag or pin.",
+          "Reduce the gap between the diploma/mask/paintbrush cluster and the student: attachTo student with a smaller offset so it reads as breaking apart from above their head, not a separate pasted group.",
+          "Nudge 'worker' anchor from x 0.13 toward x 0.17 or drop scale to ~0.78 to clear the left safe-area margin (lint: extends to x 53).",
+          "Swap the center vertical-divider two-panel layout for a different split (staggered ground levels or a torn-paper seam) — several recent cards already use a straight divider with a human/robot pair on one side.",
+          "Add one more paper-texture detail (ribbon seal, printed lines) to the diploma shards at slightly larger scale so the object itself is legible as a diploma, not blank note cards."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The casting is right (human stays human, AI stays robot) and the paper-cutout texture is pleasant, but a missing desk muddies the 'robot takes the seat' beat, the two panels are unbalanced with crowded corners, and the vertical torn-seam split repeats a layout already used in recent sloppers — it falls short of publish-ready.",
+        "revisionNotes": [
+          "Desk component (id 'desk', raw rect under the bot at x=0.4) is not visible in the render — the robot appears to stand directly on the ground with no seat, breaking the 'takes the seat' beat; fix so the desk shape renders under worker/bot.",
+          "Composition is lopsided: worker+bot are bunched on the left of the seam with empty space before it, while the student sits far right with diploma debris crammed into the top-right corner — rebalance so each panel's shapes sit on a mirrored axis.",
+          "Move the theater-mask and paintbrush group down and slightly left, away from the top-right corner, so nothing crowds the safe-area edge.",
+          "This vertical torn-seam split-screen (robot vs. human, divided by a jagged line) closely repeats the layout of at least two recent sloppers ('AI SAFETY' and '479' panels); vary the panel device — horizontal split, diagonal tear, or a unified scene.",
+          "Diploma breakup reads as loose scraps rather than one diploma failing apart — keep one recognizable diploma silhouette (with seal/ribbon) cracking in two, with just the paintbrush and mask falling loose.",
+          "Robot's broad happy smile right under the word 'REPLACED' can read as gloating; dial mood to 'neutral' so the tone stays warm, not smug."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    }
+  ]
+}

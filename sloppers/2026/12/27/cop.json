@@ -1,0 +1,17 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase states \"China just cut thousands of arts and humanities degrees\" while the source title reads \"China eliminates thousands of degrees, primarily in the arts and humanities\" (implying most, not all, were arts/humanities).",
+          "suggestion": "Consider changing to \"China just cut thousands of degrees, mostly in arts and humanities\" for precision.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
