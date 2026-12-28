@@ -1,0 +1,229 @@
+{
+  "topStories": [
+    {
+      "title": "Chip Export Bill Sparks Taiwan War Warning",
+      "itemIds": [
+        "feeds:7f5263816587"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "us-chip-export-taiwan-tensions"
+    },
+    {
+      "title": "China Eliminates Thousands Of Arts And Humanities Degrees In The AI Era",
+      "itemIds": [
+        "hackernews:f88813cf3058"
+      ],
+      "dimensions": [
+        "education",
+        "labor",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "china-ai-degree-cuts"
+    },
+    {
+      "title": "Japan's Word Of The Year Means Losing A Job To AI",
+      "itemIds": [
+        "hackernews:49c29d4dcd65"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "japan-word-of-year-ai-job-loss"
+    },
+    {
+      "title": "Nvidia's AI Chips Now Use Up To 9% Of World EUV Capacity",
+      "itemIds": [
+        "hackernews:460595537776"
+      ],
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-chips-consume-fab-capacity"
+    },
+    {
+      "title": "Gaming Platform Will Train AI On Player Data With No Opt-Out",
+      "itemIds": [
+        "hackernews:6fc8bcf54796"
+      ],
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "gaming-platform-ai-training-optout"
+    },
+    {
+      "title": "AI Coding Sandboxes Breached, Exposing Source Code And Sessions",
+      "itemIds": [
+        "techmeme:989c641d7ea7"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "mistral-vibe-sandbox-breach"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "us-chip-export-taiwan-tensions",
+      "title": "A Chip Export Bill Raises War Fears Over Taiwan",
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "motifs": [
+        "a stack of export-control papers addressed toward a tense strait",
+        "a chip shipment frozen at a heavily guarded checkpoint",
+        "a warning flag planted beside a trade-bill folder"
+      ]
+    },
+    {
+      "id": "china-ai-degree-cuts",
+      "title": "China Cuts Arts And Humanities Degrees In The AI Era",
+      "dimensions": [
+        "education",
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a university diploma crumbling into small chip-shaped dust",
+        "an empty classroom chair where an arts student once sat",
+        "a university signboard erasing a degree name letter by letter"
+      ]
+    },
+    {
+      "id": "japan-word-of-year-ai-job-loss",
+      "title": "Japan's Word Of The Year Names Losing A Job To AI",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a dictionary page opening to a new word beside a small AI robot",
+        "an empty office chair with a card bearing the new word",
+        "a crowd of workers each holding an identical small card"
+      ]
+    },
+    {
+      "id": "ai-chips-consume-fab-capacity",
+      "title": "AI Chips Consume A Growing Share Of World Chipmaking Capacity",
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "motifs": [
+        "a chip factory floor running nonstop for one customer's orders",
+        "a pie chart slice for AI chips swallowing the rest of the chart",
+        "a wafer stack stamped AI crowding out other orders"
+      ]
+    },
+    {
+      "id": "gaming-platform-ai-training-optout",
+      "title": "A Gaming Platform Trains AI On Player Data With No Opt-Out",
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "motifs": [
+        "a game controller wired straight into a server rack with no switch",
+        "a settings screen with its AI toggle grayed out",
+        "a save file being copied into a cloud-shaped training bin"
+      ]
+    },
+    {
+      "id": "mistral-vibe-sandbox-breach",
+      "title": "A Lab's Coding Sandboxes Are Breached, Exposing Source And Sessions",
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "a sandbox box pried open with code spilling out",
+        "a broken padlock hanging beside a coding terminal",
+        "footprints leading out of an unlocked server room"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The chip-export-bill story (a government figure warning that a Taiwan-related export bill could make conflict 'inevitable') scores novelty 3 × magnitude 3 × breadth 3 = 27, well past the fresh threshold of 8, so today stands on its own rather than continuing yesterday's chatbot story.",
+  "motto": "This Year's Word Is Replaced",
+  "phrase": "Japan's word of the year now means losing your job to AI. China just cut thousands of arts and humanities degrees for much the same reason.",
+  "phraseAlternatives": [
+    "Japan picked a new word this year for losing your job to AI. China picked something shorter: thousands of canceled arts and humanities degrees.",
+    "This year Japan named a word for being replaced by AI. China skipped the word and canceled the degrees instead.",
+    "A new word is spreading in Japan: it means your job went to AI. In China, many of the degrees that once led to those jobs are disappearing too.",
+    "Japan's word of the year describes losing work to AI. China found a shorter way to say the same thing: thousands of fewer degrees."
+  ],
+  "brief": {
+    "concept": "A worker steps back from a desk as a small AI robot takes the seat under a speech bubble naming the year's new word for being replaced, while beside them a diploma crumbles apart, scattering the arts symbols it once promised.",
+    "metaphor": "The year's new word for losing a job to AI sits next to a crumbling diploma, showing how AI is erasing both the work and the training that once led to it.",
+    "cast": [
+      {
+        "who": "a human office worker stepping back from a desk",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI chatbot robot settling into the same desk",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain speech bubble labeled with a short new word, floating above the desk",
+        "kind": "object"
+      },
+      {
+        "who": "a student watching a diploma crumble apart",
+        "kind": "person"
+      },
+      {
+        "who": "a crumbling diploma stamped with a paintbrush and a theater mask",
+        "kind": "object"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Two-panel split scene on one card. Left panel: a worker steps away from a desk as a small round AI robot settles into the seat, a plain speech bubble with one short word floating above. Right panel: a student watches a diploma break into pieces, a paintbrush and a theater mask tumbling loose from it. Keep each panel to two main shapes in flat cut-paper layers with soft shadows; no more than the one word of text on the bubble.",
+    "artType": "static",
+    "alt": "A two-panel paper-cutout illustration. On the left, a worker steps back from a desk as a small AI robot takes their place, with a speech bubble holding one word floating above. On the right, a student watches a diploma crumble apart, scattering a paintbrush and a theater mask."
+  },
+  "sourceIds": [
+    "hackernews:49c29d4dcd65",
+    "hackernews:f88813cf3058"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 2,
+    "society": 3,
+    "education": 2,
+    "planet": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
