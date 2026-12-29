@@ -1,0 +1,21 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: \"AI scribes already add about $3,044 a year in surprise patient bills.\" Art label: \"$3,044\" floating over a robot handing a slip to one startled patient. Source (Techmeme/WaPo): \"one study links them to $3,044/year extra billing per doctor\" — a per-doctor annual aggregate, not the size of an individual patient's surprise bill (the source's own patient example is billed $700).",
+          "suggestion": "Rewrite the phrase to match the source's unit and certainty, e.g. \"AI scribes are linked to about $3,044 a year in extra billing per doctor\" and have the art label read something like \"+$3,044/yr per doctor\" rather than depicting it as one patient's slip, or change the visual to a doctor's office ledger instead of a single patient receipt.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

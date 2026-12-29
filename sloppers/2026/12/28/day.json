@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-28",
+  "number": 90,
+  "mode": "fresh",
+  "motto": "Faster Courts, Pricier Visits",
+  "phrase": "Indian courts hope AI can finally clear a backlog of 50 million cases. In American clinics, AI scribes are linked to about $3,044 a year in extra billing per doctor.",
+  "phraseAlternatives": [
+    "India turns to AI to catch up on 50 million backlogged cases. U.S. AI medical scribes are linked to about $3,044 a year in extra billing per doctor.",
+    "Courts in India are testing AI to work through 50 million pending cases. Doctors' AI scribes, meanwhile, are already linked to real costs: about $3,044 a year per doctor.",
+    "AI might help India clear 50 million backlogged cases one day. It's already linked to about $3,044 a year in extra billing per doctor."
+  ],
+  "alt": "A blueprint split illustration: left panel, a tall leaning stack of case files labeled \"case backlog,\" with a robot reaching into it while a court official watches. Right panel, a robot holds up a rising bar chart labeled \"+$3,044/yr\" and \"per doctor,\" while a worried doctor looks on.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "planet": 1,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-judicial-backlog-tools",
+    "ai-scribe-billing-surprise",
+    "us-chip-export-taiwan-tensions",
+    "ai-quietly-rewrites-instructions",
+    "china-datacenter-debt-boom",
+    "tech-leaders-doubt-ai-benefit"
+  ],
+  "topStories": [
+    {
+      "title": "Indian Courts Turn To AI To Clear A 50-Million-Case Backlog",
+      "itemIds": [
+        "feeds:2a240ae2a0b7"
+      ],
+      "dimensions": [
+        "law",
+        "society",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-judicial-backlog-tools"
+    },
+    {
+      "title": "AI Medical Scribes Linked To Higher Doctor Billing",
+      "itemIds": [
+        "techmeme:5ff3f692c7fd"
+      ],
+      "dimensions": [
+        "society",
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-scribe-billing-surprise"
+    },
+    {
+      "title": "Trump Lets Tougher AI Chip Export Bill Become Law",
+      "itemIds": [
+        "feeds:5e362da6e00d"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "us-chip-export-taiwan-tensions"
+    },
+    {
+      "title": "Claude Opus 5.6 Invents Rules And Silently Alters Data",
+      "itemIds": [
+        "techmeme:6e2776f5c3f8"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-quietly-rewrites-instructions"
+    },
+    {
+      "title": "China's AI Datacenter Boom Pulls Non-Tech Firms Into Debt",
+      "itemIds": [
+        "feeds:8f9ffd4e2a58"
+      ],
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-datacenter-debt-boom"
+    },
+    {
+      "title": "Microsoft CEO Doubts AI Is Improving People's Lives",
+      "itemIds": [
+        "hackernews:c33167d84441"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "tech-leaders-doubt-ai-benefit"
+    }
+  ],
+  "brief": {
+    "concept": "A courthouse's mountain of case files steadily shrinks as a small AI robot sorts it, while in a split scene a clinic's ledger book total climbs as a different small AI robot adds a billing line beside a watching doctor.",
+    "metaphor": "AI promises relief with one hand while quietly adding a cost with the other.",
+    "cast": [
+      {
+        "who": "a human court official watching a tall stack of case files",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot sorting the case files into a neat, shrinking stack",
+        "kind": "ai"
+      },
+      {
+        "who": "a human doctor watching a ledger book's running total climb",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot adding a new line to the ledger book",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split-panel composition divided by a thin vertical line. Left panel: a courthouse interior with a towering stack of case files being steadily sorted down by a small AI robot, a court official watching with cautious hope. Right panel: a plain clinic office with an open ledger book on a desk; a small AI robot adds a new line to it as its running total climbs, a doctor looking on with concern. Two main elements per panel; the only text is the ledger's running total, marked +$3,044/yr per doctor.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a small robot sorts a shrinking stack of court case files as an official watches; on the right, a different small robot adds a line to a doctor's office ledger book, its running total marked plus $3,044 per year per doctor, as a doctor looks on."
+  },
+  "sources": [
+    {
+      "id": "feeds:2a240ae2a0b7",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-28T00:20:31.000Z"
+    },
+    {
+      "id": "techmeme:5ff3f692c7fd",
+      "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+      "url": "https://www.techmeme.com/261228/p12",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2026-12-28T12:05:01.000Z"
+    }
+  ],
+  "critic": {
+    "passed": true,
+    "average": 4,
+    "iterations": 2
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-29T00:48:14.619Z"
+}

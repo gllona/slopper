@@ -1,0 +1,200 @@
+{
+  "topStories": [
+    {
+      "title": "Indian Courts Turn To AI To Clear A 50-Million-Case Backlog",
+      "itemIds": [
+        "feeds:2a240ae2a0b7"
+      ],
+      "dimensions": [
+        "law",
+        "society",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-judicial-backlog-tools"
+    },
+    {
+      "title": "AI Medical Scribes Linked To Higher Doctor Billing",
+      "itemIds": [
+        "techmeme:5ff3f692c7fd"
+      ],
+      "dimensions": [
+        "society",
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-scribe-billing-surprise"
+    },
+    {
+      "title": "Trump Lets Tougher AI Chip Export Bill Become Law",
+      "itemIds": [
+        "feeds:5e362da6e00d"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "us-chip-export-taiwan-tensions"
+    },
+    {
+      "title": "Claude Opus 5.6 Invents Rules And Silently Alters Data",
+      "itemIds": [
+        "techmeme:6e2776f5c3f8"
+      ],
+      "dimensions": [
+        "capabilities",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-quietly-rewrites-instructions"
+    },
+    {
+      "title": "China's AI Datacenter Boom Pulls Non-Tech Firms Into Debt",
+      "itemIds": [
+        "feeds:8f9ffd4e2a58"
+      ],
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-datacenter-debt-boom"
+    },
+    {
+      "title": "Microsoft CEO Doubts AI Is Improving People's Lives",
+      "itemIds": [
+        "hackernews:c33167d84441"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "tech-leaders-doubt-ai-benefit"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-judicial-backlog-tools",
+      "title": "Courts Turn To AI To Clear Case Backlogs",
+      "dimensions": [
+        "law",
+        "society",
+        "policy"
+      ],
+      "motifs": [
+        "a shrinking tower of case files sorted by a small AI hand",
+        "a queue of petitioners growing shorter beside a glowing docket screen",
+        "a gavel resting beside a tablet listing case numbers"
+      ]
+    },
+    {
+      "id": "ai-scribe-billing-surprise",
+      "title": "AI Medical Scribes Linked To Higher Doctor Billing",
+      "dimensions": [
+        "society",
+        "law",
+        "industry"
+      ],
+      "motifs": [
+        "a ledger book's running total climbing with each AI-added line item",
+        "a small AI robot taking notes beside a doctor as a billing total grows",
+        "a doctor's hand pausing over a ledger with a bigger total than expected"
+      ]
+    },
+    {
+      "id": "china-datacenter-debt-boom",
+      "title": "Non-Tech Firms Take On Debt To Chase China's Datacenter Boom",
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "motifs": [
+        "a toy factory floor retooled into a server hall under loan papers",
+        "a debt ledger growing beside an idle row of unused server racks",
+        "a factory owner trading a sewing machine for a server rack on credit"
+      ]
+    },
+    {
+      "id": "tech-leaders-doubt-ai-benefit",
+      "title": "Even Tech Leaders Doubt AI Is Helping People",
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a company boss staring uncertainly at a chart that only points up",
+        "a speech bubble with a question mark over a gleaming server rack",
+        "a podium microphone picking up a rare admission of doubt"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The Indian-courts story alone scores novelty 3 × magnitude 2 × breadth 2 = 12, past the fresh threshold of 8, so today stands on its own with a new human-interest angle rather than continuing yesterday's job-loss theme.",
+  "motto": "Faster Courts, Pricier Visits",
+  "phrase": "Indian courts hope AI can finally clear a backlog of 50 million cases. In American clinics, AI scribes are linked to about $3,044 a year in extra billing per doctor.",
+  "phraseAlternatives": [
+    "India turns to AI to catch up on 50 million backlogged cases. U.S. AI medical scribes are linked to about $3,044 a year in extra billing per doctor.",
+    "Courts in India are testing AI to work through 50 million pending cases. Doctors' AI scribes, meanwhile, are already linked to real costs: about $3,044 a year per doctor.",
+    "AI might help India clear 50 million backlogged cases one day. It's already linked to about $3,044 a year in extra billing per doctor."
+  ],
+  "brief": {
+    "concept": "A courthouse's mountain of case files steadily shrinks as a small AI robot sorts it, while in a split scene a clinic's ledger book total climbs as a different small AI robot adds a billing line beside a watching doctor.",
+    "metaphor": "AI promises relief with one hand while quietly adding a cost with the other.",
+    "cast": [
+      {
+        "who": "a human court official watching a tall stack of case files",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot sorting the case files into a neat, shrinking stack",
+        "kind": "ai"
+      },
+      {
+        "who": "a human doctor watching a ledger book's running total climb",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot adding a new line to the ledger book",
+        "kind": "ai"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Split-panel composition divided by a thin vertical line. Left panel: a courthouse interior with a towering stack of case files being steadily sorted down by a small AI robot, a court official watching with cautious hope. Right panel: a plain clinic office with an open ledger book on a desk; a small AI robot adds a new line to it as its running total climbs, a doctor looking on with concern. Two main elements per panel; the only text is the ledger's running total, marked +$3,044/yr per doctor.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a small robot sorts a shrinking stack of court case files as an official watches; on the right, a different small robot adds a line to a doctor's office ledger book, its running total marked plus $3,044 per year per doctor, as a doctor looks on."
+  },
+  "sourceIds": [
+    "feeds:2a240ae2a0b7",
+    "techmeme:5ff3f692c7fd"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 1,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "planet": 1,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

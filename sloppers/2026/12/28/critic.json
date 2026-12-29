@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 2,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "Fails: the split background and panel-specific props never render, leaving an unbalanced, hard-to-read composition that doesn't convey courts vs. clinic without the caption, and the layout closely repeats recent split-panel templates.",
+        "revisionNotes": [
+          "Render the specified split background (color 'bg' left, 'paper' right): right now the frame is one uniform navy color with no visual break between the courthouse and clinic halves, so the two settings never register.",
+          "Swap the filing-cabinet box for an actual tall stack of case-file papers (raw shape, scale ~1.3) so 'mountain of files shrinking' reads instead of looking like a generic cabinet.",
+          "Clinic-robot's arms are raised in empty air with no contact to the chart above; lower the chart to ~y=0.55 or give the robot an 'out' arm pose touching it so the 'adding a billing line' action is visible.",
+          "Upper-left quadrant is empty while upper-right is loaded with chart + two text labels; add a small plain-text chip (e.g. 'CASE BACKLOG') over the left panel at y~0.25 to balance the square.",
+          "Apply the blueprint style card for real: schematic/outline figures and a grid or technical linework on the backgrounds, not solid flat-color blocks, which currently reads as a generic flat-illustration house style instead of blueprint.",
+          "This split-panel-with-label-chip-and-robot-human-row layout repeats several recent sloppers (e.g. the '479/AI' and '$500 an hour' panels); vary the layout (diagonal split, stacked panels) or palette to stand out."
+        ]
+      },
+      "average": 2.57,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"right-panel\" (raw) was moved -4 px, 0 px to stay inside the artboard",
+          "\"right-panel\" extends outside the safe area in the final frame (x 536…1076, y 0…1080)",
+          "\"grid-lines\" extends outside the safe area in the final frame (x 0…1080, y 0…1080)",
+          "\"divider-line\" extends outside the safe area in the final frame (x 540…540, y 0…1080)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 4,
+          "coherence": 4,
+          "composition": 4,
+          "style": 5,
+          "polish": 4,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "A clear, kind, well-cast split-panel joke (AI clears a backlog on one side while quietly adding cost on the other) rendered cleanly in a consistent blueprint style — it passes, but the blueprint-grid/vertical-divider composition is becoming a crutch, repeating two recent pieces almost exactly.",
+        "revisionNotes": [
+          "Composition device (blueprint grid + hard vertical divider into two panels) closely repeats at least two recent pieces (the 'Asked/Argued' and 'SAFETY' blueprint splits); for the next brief, try a unified scene or a softer transition instead of a ruled divider line to stand apart.",
+          "Right panel: clinic-robot's raised/reaching arm and clinic-doctor's 'point' arm meet at the same spot on the doctor's shoulder and read as overlapping/held hands; re-aim the doctor's point gesture toward the chart instead, or add a small gap between the two arms.",
+          "Swap the stacking order of amount-label and perdoctor-label so '+$3,044/yr' sits above 'per doctor' — the dollar figure should lead, the qualifier trail, matching the brief's intended reading order.",
+          "Top ~20% of both panels is bare grid with no elements; raise case-files/court-official/court-robot and billing-chart/clinic-robot/clinic-doctor groups toward center, or bump case-files scale to ~1.5 and chart scale to ~1.0, to use the square's upper space and anchor a stronger focal point.",
+          "Nudge right-panel background rect and divider-line a few px inward (per lint) so they don't fall outside the safe area and risk being clipped by phone UI chrome.",
+          "Court-official's crossed-arm, neutral pose reads skeptical rather than the brief's 'cautious hope'; uncross the arms and set mood to a softer/hopeful expression to match the intended tone."
+        ]
+      },
+      "average": 4,
+      "passed": true
+    }
+  ]
+}

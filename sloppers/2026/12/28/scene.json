@@ -1,0 +1,183 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "right-panel",
+      "component": "raw",
+      "at": {
+        "x": 0.75,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 540,
+        "height": 1080
+      },
+      "svg": "<rect x=\"0\" y=\"0\" width=\"540\" height=\"1080\" class=\"r-paper\"/>"
+    },
+    {
+      "id": "grid-lines",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 1080,
+        "height": 1080
+      },
+      "svg": "<line x1=\"0\" y1=\"200\" x2=\"1080\" y2=\"200\" class=\"r-thin\"/><line x1=\"0\" y1=\"400\" x2=\"1080\" y2=\"400\" class=\"r-thin\"/><line x1=\"0\" y1=\"600\" x2=\"1080\" y2=\"600\" class=\"r-thin\"/><line x1=\"0\" y1=\"800\" x2=\"1080\" y2=\"800\" class=\"r-thin\"/><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"1080\" class=\"r-thin\"/><line x1=\"400\" y1=\"0\" x2=\"400\" y2=\"1080\" class=\"r-thin\"/><line x1=\"700\" y1=\"0\" x2=\"700\" y2=\"1080\" class=\"r-thin\"/><line x1=\"900\" y1=\"0\" x2=\"900\" y2=\"1080\" class=\"r-thin\"/>"
+    },
+    {
+      "id": "divider-line",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 1080
+      },
+      "svg": "<line x1=\"5\" y1=\"0\" x2=\"5\" y2=\"1080\" class=\"r-line\"/>"
+    },
+    {
+      "id": "court-official",
+      "component": "human",
+      "at": {
+        "x": 0.115,
+        "y": 0.8
+      },
+      "scale": 0.55,
+      "props": {
+        "mood": "neutral",
+        "pose": "stand",
+        "holds": "none",
+        "kind": "adult"
+      }
+    },
+    {
+      "id": "case-files",
+      "component": "raw",
+      "at": {
+        "x": 0.37,
+        "y": 0.61
+      },
+      "scale": 1.3,
+      "props": {
+        "width": 200,
+        "height": 320
+      },
+      "svg": "<rect x=\"15\" y=\"250\" width=\"170\" height=\"60\" rx=\"4\" class=\"r-line\"/><rect x=\"25\" y=\"195\" width=\"150\" height=\"58\" rx=\"4\" class=\"r-line\" transform=\"rotate(-2 100 224)\"/><rect x=\"20\" y=\"140\" width=\"155\" height=\"58\" rx=\"4\" class=\"r-line\" transform=\"rotate(2 100 169)\"/><rect x=\"30\" y=\"86\" width=\"135\" height=\"57\" rx=\"4\" class=\"r-line\" transform=\"rotate(-3 100 115)\"/><rect x=\"35\" y=\"33\" width=\"120\" height=\"56\" rx=\"4\" class=\"r-line\" transform=\"rotate(2 100 61)\"/><line x1=\"15\" y1=\"310\" x2=\"185\" y2=\"310\" class=\"r-thin\"/>"
+    },
+    {
+      "id": "case-backlog-label",
+      "component": "label",
+      "attachTo": "case-files",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "CASE BACKLOG",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "court-robot",
+      "component": "robot",
+      "at": {
+        "x": 0.22,
+        "y": 0.8
+      },
+      "scale": 0.55,
+      "props": {
+        "mood": "proud",
+        "arms": "out",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "clinic-robot",
+      "component": "robot",
+      "at": {
+        "x": 0.72,
+        "y": 0.8
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "neutral",
+        "arms": "up",
+        "color": "body",
+        "antenna": true
+      }
+    },
+    {
+      "id": "billing-chart",
+      "component": "chart",
+      "attachTo": "clinic-robot",
+      "side": "top",
+      "scale": 0.8,
+      "props": {
+        "type": "bar",
+        "values": [
+          0.15,
+          0.3,
+          0.45,
+          0.6,
+          0.85
+        ],
+        "highlight": "last",
+        "frame": true
+      }
+    },
+    {
+      "id": "amount-label",
+      "component": "label",
+      "attachTo": "billing-chart",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "+$3,044/yr",
+        "size": "lg",
+        "kind": "plain",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "perdoctor-label",
+      "component": "label",
+      "attachTo": "amount-label",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "per doctor",
+        "size": "md",
+        "kind": "plain",
+        "color": "text"
+      }
+    },
+    {
+      "id": "clinic-doctor",
+      "component": "human",
+      "at": {
+        "x": 0.87,
+        "y": 0.8
+      },
+      "scale": 0.5,
+      "flip": true,
+      "props": {
+        "mood": "worried",
+        "pose": "point",
+        "holds": "none",
+        "kind": "adult"
+      }
+    }
+  ],
+  "alt": "A blueprint split illustration: left panel, a tall leaning stack of case files labeled \"case backlog,\" with a robot reaching into it while a court official watches. Right panel, a robot holds up a rising bar chart labeled \"+$3,044/yr\" and \"per doctor,\" while a worried doctor looks on."
+}
