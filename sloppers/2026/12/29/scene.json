@@ -1,0 +1,165 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {},
+  "elements": [
+    {
+      "id": "podium",
+      "component": "raw",
+      "attachTo": "exec",
+      "side": "left",
+      "offset": [
+        -25,
+        0
+      ],
+      "scale": 0.85,
+      "props": {
+        "width": 140,
+        "height": 190
+      },
+      "svg": "<rect x=\"30\" y=\"80\" width=\"80\" height=\"100\" rx=\"10\" class=\"r-paper\"/><path d=\"M22 80 L118 80 L96 28 L44 28 Z\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "exec",
+      "component": "human",
+      "at": "left-third",
+      "scale": 1,
+      "props": {
+        "mood": "proud",
+        "pose": "point",
+        "color": "accent",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "robot",
+      "component": "robot",
+      "attachTo": "exec",
+      "side": "right",
+      "offset": [
+        15,
+        0
+      ],
+      "scale": 0.45,
+      "props": {
+        "mood": "happy",
+        "arms": "up",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "exec",
+      "side": "top",
+      "offset": [
+        55,
+        -10
+      ],
+      "scale": 1,
+      "props": {
+        "text": "Nobody will need to work",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "listener1",
+      "component": "human",
+      "at": {
+        "x": 0.08,
+        "y": 0.95
+      },
+      "scale": 0.3,
+      "props": {
+        "mood": "neutral",
+        "pose": "sit",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "listener2",
+      "component": "human",
+      "at": {
+        "x": 0.2,
+        "y": 0.97
+      },
+      "scale": 0.3,
+      "props": {
+        "mood": "happy",
+        "pose": "sit",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "hooded",
+      "component": "human",
+      "at": {
+        "x": 0.76,
+        "y": 0.86
+      },
+      "scale": 0.68,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "hood",
+      "component": "raw",
+      "attachTo": "hooded",
+      "side": "top",
+      "offset": [
+        0,
+        25
+      ],
+      "scale": 0.68,
+      "props": {
+        "width": 150,
+        "height": 150
+      },
+      "svg": "<path d=\"M12 150 L12 55 Q12 6 75 6 Q138 6 138 55 L138 150 Q75 95 12 150 Z\" class=\"r-ink\"/>"
+    },
+    {
+      "id": "tablet",
+      "component": "raw",
+      "attachTo": "hooded",
+      "side": "left",
+      "offset": [
+        -10,
+        20
+      ],
+      "scale": 0.4,
+      "props": {
+        "width": 90,
+        "height": 120
+      },
+      "svg": "<rect x=\"6\" y=\"6\" width=\"78\" height=\"108\" rx=\"12\" class=\"r-paper\"/><rect x=\"18\" y=\"20\" width=\"54\" height=\"80\" rx=\"6\" class=\"r-accent\"/><path d=\"M34 48 L22 64 L34 80 M56 48 L68 64 L56 80\" class=\"r-line\"/>"
+    },
+    {
+      "id": "vault",
+      "component": "raw",
+      "at": {
+        "x": 0.88,
+        "y": 0.8
+      },
+      "scale": 0.65,
+      "props": {
+        "width": 220,
+        "height": 220
+      },
+      "svg": "<rect x=\"15\" y=\"15\" width=\"130\" height=\"190\" rx=\"14\" class=\"r-ink\"/><path d=\"M145 35 L210 60 L210 170 L145 190 Z\" class=\"r-paper\"/><circle cx=\"178\" cy=\"115\" r=\"16\" class=\"r-ink\"/><line x1=\"178\" y1=\"99\" x2=\"178\" y2=\"131\" class=\"r-line\"/><line x1=\"162\" y1=\"115\" x2=\"194\" y2=\"115\" class=\"r-line\"/>"
+    }
+  ],
+  "alt": "An executive gestures proudly on a lit stage beside a small beaming robot, with two seated listeners nearby. In a separate dim corner of the room, a hooded human figure quietly walks away carrying a glowing tablet, with an open vault door behind them."
+}

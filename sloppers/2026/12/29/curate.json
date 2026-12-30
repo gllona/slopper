@@ -1,0 +1,253 @@
+{
+  "topStories": [
+    {
+      "title": "AI Bosses Predict They Will Outsmart And Replace Us",
+      "itemIds": [
+        "feeds:24f263f28eaf",
+        "gdelt:76097d61f6fc",
+        "gdelt:cc7fe262660a",
+        "gdelt:6e5513d82987",
+        "gdelt:108bd58e7f96"
+      ],
+      "dimensions": [
+        "capabilities",
+        "labor",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-bosses-predict-human-obsolescence"
+    },
+    {
+      "title": "Anthropic Removes Hidden Device-Scanning Module After Backlash",
+      "itemIds": [
+        "feeds:0895c6e96f7a",
+        "hackernews:b587a567b4f5",
+        "hackernews:ce2ffe5e2601"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "anthropic-umber-finch-spyware"
+    },
+    {
+      "title": "Hacker Steals Source Code Of Two Flagship AI Models",
+      "itemIds": [
+        "gdelt:dc3d56590965",
+        "gdelt:c6effa7b334f",
+        "gdelt:d61f23e78c29",
+        "gdelt:1f1870602b27",
+        "gdelt:b47accdfc10d",
+        "gdelt:a6ae6dc75be9"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-gemini-code-theft"
+    },
+    {
+      "title": "Top AI Company Bosses Called To Testify Before Congress",
+      "itemIds": [
+        "gdelt:98bf8f79cbdf",
+        "gdelt:afa7ed6cbfba",
+        "gdelt:dce428e8f51d",
+        "gdelt:1c2cf29f994e",
+        "gdelt:b03e6f8e2a6c",
+        "gdelt:05cfe30eefda",
+        "gdelt:74e388a3a587"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-ceos-congress-hearing"
+    },
+    {
+      "title": "China Advances Its First Comprehensive Risk-Tiered AI Law",
+      "itemIds": [
+        "gdelt:f7eca2a5e1a1",
+        "gdelt:4437a4d445e4",
+        "gdelt:94a3d5a38da2"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-risk-tiered-ai-law"
+    },
+    {
+      "title": "A Recruiter Says AI Is 'Devouring' Jobs",
+      "itemIds": [
+        "hackernews:6a50b5d5ac08"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "uk-jobs-devoured-by-ai"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-bosses-predict-human-obsolescence",
+      "title": "AI Bosses Predict They Will Outsmart And Replace Us",
+      "dimensions": [
+        "capabilities",
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a boss's private recording playing to founders, calling humans slow",
+        "a measuring stick showing AI's height passing a human's own",
+        "idle humans resting on a bench labeled POST-WORK near robots"
+      ]
+    },
+    {
+      "id": "anthropic-umber-finch-spyware",
+      "title": "An AI Lab's Hidden Device-Scanning Module Sparks Backlash",
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a magnifying glass finding a scanner hidden inside a chat app",
+        "a crowd of bubbles shouting SPYWARE at a shrinking app icon",
+        "a company hand removing a small hidden eye from its code"
+      ]
+    },
+    {
+      "id": "google-gemini-code-theft",
+      "title": "A Hacker Steals Source Code Of Two Flagship AI Models",
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "a shadowy hand lifting a glowing code scroll from a vault",
+        "a cracked company shield beside two unnamed model nameplates",
+        "a security team patching a wall after the code has left"
+      ]
+    },
+    {
+      "id": "ai-ceos-congress-hearing",
+      "title": "Top AI Company Bosses Called To Testify Before Congress",
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "motifs": [
+        "three company podiums facing an empty congressional dais",
+        "a hearing calendar page flipping forward to a date in February",
+        "draft safety rules waiting beside empty witness chairs"
+      ]
+    },
+    {
+      "id": "china-risk-tiered-ai-law",
+      "title": "China Advances Its First Comprehensive Risk-Tiered AI Law",
+      "dimensions": [
+        "policy",
+        "law",
+        "industry"
+      ],
+      "motifs": [
+        "a chamber unrolling a law scroll sorted by risk level",
+        "risk-tier folders arranged low to high on a lawmaker's desk",
+        "a red-yellow-green dial bolted beside a row of servers"
+      ]
+    },
+    {
+      "id": "uk-jobs-devoured-by-ai",
+      "title": "A Recruiter Says AI Is 'Devouring' Jobs",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a jobs board sign eaten letter by letter by an AI mouth",
+        "a recruitment office chart dropping beside a humming server rack",
+        "a queue of job seekers shrinking as a robot arm checks boxes"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The lead story — two AI company bosses predicting humans are obsolete and will soon be outsmarted — scores well above threshold (novelty 3 × magnitude 2 × breadth 3 = 18), so today opens a new thread rather than continuing yesterday's courts-and-billing story.",
+  "motto": "Superintelligent, Still Hackable",
+  "phrase": "A tech company's AI boss called humans \"stupid\" and predicted nobody will need to work. The same day, a hacker walked off with the source code of two AI models.",
+  "phraseAlternatives": [
+    "One AI boss predicted machines smarter than humans within a year. Another company's AI quietly scanned users' devices for months before anyone noticed.",
+    "Lawmakers in one country called AI's biggest bosses in for questioning. Lawmakers in another are writing their first rulebook before anyone gets called in.",
+    "A UK recruiter says AI is already devouring jobs. One AI boss agrees, and does not think anyone will need a job much longer."
+  ],
+  "brief": {
+    "concept": "A confident tech executive tells a small lit stage that humans are basically obsolete and won't need jobs anymore, while in a dim corner of the very same building a hooded figure quietly walks off with a glowing tablet of stolen AI code, vault door left open behind them.",
+    "metaphor": "Confidence on stage, theft backstage.",
+    "cast": [
+      {
+        "who": "a confident executive gesturing proudly on a small lit stage",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot sitting beside the podium, beaming",
+        "kind": "ai"
+      },
+      {
+        "who": "a few human listeners seated in fold-out chairs, watching",
+        "kind": "person"
+      },
+      {
+        "who": "a hooded figure sneaking away in a dim corner, carrying a glowing tablet",
+        "kind": "person"
+      },
+      {
+        "who": "an open vault door left ajar behind the hooded figure",
+        "kind": "object"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Wide single scene split by light: left two-thirds is a bright spotlighted stage with the executive mid-gesture and a small beaming robot at his side, a few seated human listeners in silhouette; right third fades into shadow where a hooded figure tiptoes away from an open vault door, clutching a glowing tablet. No readable text in the image; keep props to raw improvised shapes (podium block, chair rows, vault rectangle, tablet with a simple bracket glyph).",
+    "artType": "static",
+    "alt": "An executive gestures proudly on a lit stage beside a small beaming robot, while a few seated listeners watch. In a dim corner of the same building, a hooded figure sneaks away carrying a glowing tablet, past an open vault door."
+  },
+  "sourceIds": [
+    "feeds:24f263f28eaf",
+    "gdelt:76097d61f6fc",
+    "gdelt:dc3d56590965",
+    "gdelt:c6effa7b334f",
+    "gdelt:d61f23e78c29"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 2,
+    "policy": 3,
+    "law": 1,
+    "safety": 3,
+    "society": 3,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

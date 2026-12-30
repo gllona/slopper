@@ -1,0 +1,103 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"podium\" (raw) was moved 32 px, 0 px to stay inside the artboard",
+          "\"podium\" extends outside the safe area in the final frame (x 23…104, y 568…698)",
+          "\"listener1\" extends outside the safe area in the final frame (x 46…127, y 907…1026)",
+          "\"listener2\" extends outside the safe area in the final frame (x 176…256, y 929…1048)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 4
+        },
+        "verdict": "The flat uniform background drops the 'spotlight stage vs dim backstage' metaphor entirely, the tablet floats disconnected from the hooded figure so the theft doesn't register, the podium misreads as a house/mailbox, and both listeners are clipped at the bottom edge — not ready to publish.",
+        "revisionNotes": [
+          "Add a light/dark split across the background: warm bright wash over the left two-thirds (stage) and a cooler dim shade over the right third (corner) — right now the background is flat and the core 'spotlight vs shadow' metaphor never appears.",
+          "Move the 'tablet' raw shape into hooded's hand/grip so it visibly connects to the figure carrying it — currently it floats alone on the ground near the robot, so the theft beat doesn't read.",
+          "Redesign/rescale the 'podium' raw shape into a recognizable lectern (taller, narrower top wedge) and place exec directly behind/at it — right now it reads as a tiny house or mailbox and exec is pointing away from it, not using it.",
+          "Nudge listener1 and listener2 up and scale to ~0.25 so their feet clear the bottom safe-area edge; lint flags both clipped off-frame (y 907-1048).",
+          "Shorten exec's 'point' arm reach — it stretches unnaturally far right toward the robot, reading as a polish bug rather than a confident gesture.",
+          "Swap the 'hood' raw shape for one that drapes over hooded's shoulders instead of sitting like a stiff dome/cap on the head, and adjust pose toward 'sneak' to sell the stealth beat."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The \"nobody will need to work\" half of the joke reads instantly, but the hacker/theft half is nearly illegible — the tablet floats disconnected near the robot, the hood doesn't read as a cloak, and the vault is a blank box — so the dual-headline joke falls flat; fails the bar for publish-ready today.",
+        "revisionNotes": [
+          "Tablet is attached with a -90 y-offset that pushes it visually into the robot's space instead of the hooded figure's hand — reattach to hooded's hand at a smaller offset so it reads as carried, not floating.",
+          "Hood raw-shape isn't rendering as a visible cloak; scale it to ~0.7 and make sure it overlaps the hooded figure's head so the 'sneaking hooded person' silhouette is legible.",
+          "Vault prop at x=0.9 reads as a blank pale rectangle — scale up to ~0.55 and add an accent-color door swinging open so 'vault left ajar' is clear.",
+          "Composition wastes the top two-thirds as empty cream space while exec/robot/hooded/vault are all crammed below the 0.67 horizon — raise the stage/cast up or switch to the brief's left-bright/right-dim split instead of a top/bottom crop.",
+          "Listeners at scale 0.25 are nearly invisible; bump to ~0.35-0.4 and add simple fold-out chair raw shapes so the audience reads as watching.",
+          "Hooded figure's shrug pose with one arm out doesn't sell 'sneaking away' — angle the pose toward the vault/exit with the tablet visibly gripped, and rotate the body away from the stage."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"listener1\" extends outside the safe area in the final frame (x 56…149, y 758…896)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The executive-gloating half lands, but the hacker/heist half is nearly illegible — the hooded figure, tablet, and vault are crowded together, overlapping the robot's hand like a handshake, and the brief's bright-stage/dim-corner split never materializes, so the whole second punchline is lost. Does not pass.",
+        "revisionNotes": [
+          "The heist half of the joke is unreadable: the hooded figure's hand overlaps the robot's hand as if they're shaking hands/passing the tablet together — detach them, pull 'hooded' further right and down, angle the pose away from the group so it reads as fleeing, not socializing.",
+          "Realize the brief's light split: make the right third genuinely dim/shadowed (darker ink tone or vignette) behind 'hooded' and 'vault', versus a brightly lit left two-thirds for the stage — right now both halves share the same flat blue, so there's no 'backstage in shadow' at all.",
+          "Scale 'vault' up (currently 0.5 and pinned to the far edge) and move it closer to 'hooded' at x~0.8 so the open door and the fleeing figure read as one beat instead of two disconnected props.",
+          "Fix the hood prop: it reads as a detached crescent floating above the head rather than a hood — scale it down and nest it to actually wrap the head/shoulders.",
+          "Rescale 'exec' down (try 0.9) or bring listeners closer in scale (0.45–0.5); the current 1.1 vs 0.35 gap makes the executive look like a giant monster next to the crowd rather than just the focal point on a stage.",
+          "Nudge 'listener1' right/down a touch to clear the safe-area margin per the lint warning."
+        ]
+      },
+      "average": 2.57,
+      "passed": false
+    }
+  ]
+}

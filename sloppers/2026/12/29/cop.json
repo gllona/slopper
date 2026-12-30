@@ -1,0 +1,29 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "The right-hand figure walking off with the tablet is rendered with robot parts (antenna, square screen/visor head) overlapping a hooded human figure, blurring whether the code theft was committed by a person or an AI/robot.",
+          "suggestion": "Render the hacker as a single clearly human hooded figure (no antenna, visor, or screen-face parts) so the art doesn't imply an AI/robot committed the theft, since the sources describe a human hacker.",
+          "stage": "art"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Speech bubble text 'Nobody will need to work' is drawn as direct dialogue from the executive figure, but the sources only paraphrase the claim ('predicted a post-AI society where humans don't work'); no source gives this as a verbatim quote.",
+          "suggestion": "Keep the bubble text as reported/paraphrased speech (e.g. add a dash or caption-style box instead of a direct speech bubble) so it isn't read as a verbatim quotation attributed to the character.",
+          "stage": "art"
+        }
+      ]
+    }
+  ]
+}

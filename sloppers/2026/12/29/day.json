@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-29",
+  "number": 91,
+  "mode": "fresh",
+  "motto": "Superintelligent, Still Hackable",
+  "phrase": "A tech company's AI boss called humans \"stupid\" and predicted nobody will need to work. The same day, a hacker walked off with the source code of two AI models.",
+  "phraseAlternatives": [
+    "One AI boss predicted machines smarter than humans within a year. Another company's AI quietly scanned users' devices for months before anyone noticed.",
+    "Lawmakers in one country called AI's biggest bosses in for questioning. Lawmakers in another are writing their first rulebook before anyone gets called in.",
+    "A UK recruiter says AI is already devouring jobs. One AI boss agrees, and does not think anyone will need a job much longer."
+  ],
+  "alt": "An executive gestures proudly on a lit stage beside a small beaming robot, with two seated listeners nearby. In a separate dim corner of the room, a hooded human figure quietly walks away carrying a glowing tablet, with an open vault door behind them.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 2,
+    "policy": 3,
+    "law": 1,
+    "safety": 3,
+    "society": 3,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-bosses-predict-human-obsolescence",
+    "anthropic-umber-finch-spyware",
+    "google-gemini-code-theft",
+    "ai-ceos-congress-hearing",
+    "china-risk-tiered-ai-law",
+    "uk-jobs-devoured-by-ai"
+  ],
+  "topStories": [
+    {
+      "title": "AI Bosses Predict They Will Outsmart And Replace Us",
+      "itemIds": [
+        "feeds:24f263f28eaf",
+        "gdelt:76097d61f6fc",
+        "gdelt:cc7fe262660a",
+        "gdelt:6e5513d82987",
+        "gdelt:108bd58e7f96"
+      ],
+      "dimensions": [
+        "capabilities",
+        "labor",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-bosses-predict-human-obsolescence"
+    },
+    {
+      "title": "Anthropic Removes Hidden Device-Scanning Module After Backlash",
+      "itemIds": [
+        "feeds:0895c6e96f7a",
+        "hackernews:b587a567b4f5",
+        "hackernews:ce2ffe5e2601"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "anthropic-umber-finch-spyware"
+    },
+    {
+      "title": "Hacker Steals Source Code Of Two Flagship AI Models",
+      "itemIds": [
+        "gdelt:dc3d56590965",
+        "gdelt:c6effa7b334f",
+        "gdelt:d61f23e78c29",
+        "gdelt:1f1870602b27",
+        "gdelt:b47accdfc10d",
+        "gdelt:a6ae6dc75be9"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-gemini-code-theft"
+    },
+    {
+      "title": "Top AI Company Bosses Called To Testify Before Congress",
+      "itemIds": [
+        "gdelt:98bf8f79cbdf",
+        "gdelt:afa7ed6cbfba",
+        "gdelt:dce428e8f51d",
+        "gdelt:1c2cf29f994e",
+        "gdelt:b03e6f8e2a6c",
+        "gdelt:05cfe30eefda",
+        "gdelt:74e388a3a587"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-ceos-congress-hearing"
+    },
+    {
+      "title": "China Advances Its First Comprehensive Risk-Tiered AI Law",
+      "itemIds": [
+        "gdelt:f7eca2a5e1a1",
+        "gdelt:4437a4d445e4",
+        "gdelt:94a3d5a38da2"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-risk-tiered-ai-law"
+    },
+    {
+      "title": "A Recruiter Says AI Is 'Devouring' Jobs",
+      "itemIds": [
+        "hackernews:6a50b5d5ac08"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "uk-jobs-devoured-by-ai"
+    }
+  ],
+  "brief": {
+    "concept": "A confident tech executive tells a small lit stage that humans are basically obsolete and won't need jobs anymore, while in a dim corner of the very same building a hooded figure quietly walks off with a glowing tablet of stolen AI code, vault door left open behind them.",
+    "metaphor": "Confidence on stage, theft backstage.",
+    "cast": [
+      {
+        "who": "a confident executive gesturing proudly on a small lit stage",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot sitting beside the podium, beaming",
+        "kind": "ai"
+      },
+      {
+        "who": "a few human listeners seated in fold-out chairs, watching",
+        "kind": "person"
+      },
+      {
+        "who": "a hooded figure sneaking away in a dim corner, carrying a glowing tablet",
+        "kind": "person"
+      },
+      {
+        "who": "an open vault door left ajar behind the hooded figure",
+        "kind": "object"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Wide single scene split by light: left two-thirds is a bright spotlighted stage with the executive mid-gesture and a small beaming robot at his side, a few seated human listeners in silhouette; right third fades into shadow where a hooded figure tiptoes away from an open vault door, clutching a glowing tablet. No readable text in the image; keep props to raw improvised shapes (podium block, chair rows, vault rectangle, tablet with a simple bracket glyph).",
+    "artType": "static",
+    "alt": "An executive gestures proudly on a lit stage beside a small beaming robot, while a few seated listeners watch. In a dim corner of the same building, a hooded figure sneaks away carrying a glowing tablet, past an open vault door."
+  },
+  "sources": [
+    {
+      "id": "feeds:24f263f28eaf",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-29T22:44:41.000Z"
+    },
+    {
+      "id": "gdelt:76097d61f6fc",
+      "title": "En retiro privado , jefe de Meta AI llama retrasado a los humanos y afirma que la IA los reemplazará",
+      "url": "https://diario.mx/internacional/2026/dec/29/en-retiro-privado-jefe-de-meta-ai-llama-retrasados-a-los-humanos-y-afirma-que-la-ia-los-reemplazara-1155141.html",
+      "source": "gdelt",
+      "publisher": "diario.mx",
+      "publishedAt": "2026-12-29T23:45:00.000Z"
+    },
+    {
+      "id": "gdelt:dc3d56590965",
+      "title": "Google : Χάκερ έκλεψε τον κώδικα του Gemini",
+      "url": "https://www.euro2day.gr/news/world/article/2386901/google-haker-eklepse-ton-kodika-toy-gemini.html",
+      "source": "gdelt",
+      "publisher": "euro2day.gr",
+      "publishedAt": "2026-12-29T17:45:00.000Z"
+    },
+    {
+      "id": "gdelt:c6effa7b334f",
+      "title": "Хакер украо код два Гуглова модела вештачке интелигенције",
+      "url": "https://www.politika.rs/scc/clanak/815495/haker-ukrao-kod-dva-guglova-modela-vestacke-inteligencije",
+      "source": "gdelt",
+      "publisher": "politika.rs",
+      "publishedAt": "2026-12-29T17:45:00.000Z"
+    },
+    {
+      "id": "gdelt:d61f23e78c29",
+      "title": "Google potvrdio hakerski napad , ukraden kod dvaju modela Gemini",
+      "url": "https://www.index.hr/vijesti/clanak/haker-upao-u-googleov-sustav-i-ukrao-kod-ai-modela/2874027.aspx",
+      "source": "gdelt",
+      "publisher": "index.hr",
+      "publishedAt": "2026-12-29T16:30:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-30T16:48:37.502Z"
+}
