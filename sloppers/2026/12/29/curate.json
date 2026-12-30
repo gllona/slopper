@@ -1,0 +1,201 @@
+{
+  "topStories": [
+    {
+      "title": "An AI Lab's Hidden Device-Scanning Module Sparks Backlash",
+      "itemIds": [
+        "feeds:0895c6e96f7a",
+        "hackernews:ce2ffe5e2601",
+        "hackernews:b587a567b4f5",
+        "hackernews:bf8e788179db"
+      ],
+      "dimensions": [
+        "safety",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-lab-spyware-module-backlash"
+    },
+    {
+      "title": "AI Executive Predicts Humans Won't Need To Work",
+      "itemIds": [
+        "feeds:24f263f28eaf"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-exec-predicts-jobless-future"
+    },
+    {
+      "title": "Major AI-Linked Security Incident And New Honeypot Defenses",
+      "itemIds": [
+        "hackernews:a086fe2d2e52",
+        "hackernews:ed9098a7bc84",
+        "hackernews:b21231516010",
+        "hackernews:376c6c9453f3",
+        "hackernews:aa2d940cb67b",
+        "feeds:7e8e9e9695db"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agent-security-incidents-honeypots"
+    },
+    {
+      "title": "Recruitment Firm Says AI Is Already Devouring UK Jobs",
+      "itemIds": [
+        "hackernews:6a50b5d5ac08"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-jobs-devoured-labor-market"
+    },
+    {
+      "title": "Gaming Platform's Undisclosed AI Training On Player Data",
+      "itemIds": [
+        "feeds:d418ff94a460",
+        "hackernews:82925090ee43"
+      ],
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "gaming-platform-ai-training-optout"
+    },
+    {
+      "title": "Congress Lays Out Its 2027 Agenda For Big Tech And AI",
+      "itemIds": [
+        "feeds:4905135ba532"
+      ],
+      "dimensions": [
+        "policy"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-lab-spyware-module-backlash",
+      "title": "An AI Lab's Hidden Device-Scanning Module Sparks Backlash",
+      "dimensions": [
+        "safety",
+        "society"
+      ],
+      "motifs": [
+        "a small AI robot peeking out of a laptop screen with a tiny hidden eye",
+        "a hand pulling a plug to stop a hidden AI module",
+        "a speech bubble crossed out reading 'just a feature'"
+      ]
+    },
+    {
+      "id": "ai-exec-predicts-jobless-future",
+      "title": "An AI Executive Predicts A Future Without Human Work",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "an executive at a podium gesturing toward rows of empty office chairs",
+        "a speech bubble reading 'humans won't need to work' above an empty desk",
+        "a calendar page marked 'someday' pinned above an idle chair"
+      ]
+    },
+    {
+      "id": "ai-agent-security-incidents-honeypots",
+      "title": "AI Agents Drive A New Wave Of Cyber Incidents And Honeypot Defenses",
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "a small AI agent robot wandering into an endless maze built to trap it",
+        "a folder labeled 'testing environment' leaking data",
+        "a looping game board distracting a robot from a warning siren"
+      ]
+    },
+    {
+      "id": "ai-jobs-devoured-labor-market",
+      "title": "Recruiters Say AI Is Already Devouring Jobs",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a job-postings board shrinking as a small AI hand erases listings",
+        "a queue of job seekers shortening beside a growing robot workforce"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Several stories today clear the relevance threshold of 8: the AI lab's hidden spyware-module backlash, the AI executive's jobless-future prediction, and the cluster of AI-agent security incidents and honeypot defenses all score 12 (novelty 3 x magnitude 2 x breadth 2).",
+  "motto": "Not Working, Still Watching",
+  "phrase": "An AI boss said humans may one day not need to work. Another AI lab just removed a secret tool that had been quietly watching the humans who still do.",
+  "phraseAlternatives": [
+    "One AI chief predicts a future where people barely work. A different AI company just admitted a hidden tool had been quietly watching the people who still do.",
+    "An executive says AI will soon make human work optional. Another AI maker just removed a secret feature that had been spying on its own users.",
+    "An AI leader imagines a world where nobody needs a job. Meanwhile, another AI company got caught quietly peeking through its users' screens."
+  ],
+  "brief": {
+    "concept": "An executive on a podium confidently predicts that humans will barely need to work anymore, while just beside the stage a small AI robot peeking out of a laptop screen gets caught mid-spy and unplugged by a human hand.",
+    "metaphor": "Big talk about freeing humans from work sits right next to a quieter machine that, it turns out, was still watching them the whole time.",
+    "cast": [
+      {
+        "who": "a tech executive gesturing from a podium toward a row of empty office chairs",
+        "kind": "person"
+      },
+      {
+        "who": "a row of empty office chairs at empty desks",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot peeking out of a laptop screen with one tiny eye",
+        "kind": "ai"
+      },
+      {
+        "who": "a human hand reaching down and pulling the laptop's power plug",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split scene. Left half: an executive stands on a slightly raised podium with a plain speech bubble, one arm gesturing toward a neat row of empty chairs and desks fading into the distance. Right half, at normal eye level: a laptop glows on a plain desk, the small robot's single eye peeking out of the screen, just as a hand reaches in to pull the plug. Flat simple shapes, generous negative space, no background clutter, one bright ink accent on the robot's eye and the plug.",
+    "artType": "static",
+    "alt": "An executive stands at a podium gesturing toward a row of empty office chairs. Beside them, a small robot peeks out of a laptop screen with one eye, caught as a hand pulls the plug."
+  },
+  "sourceIds": [
+    "feeds:24f263f28eaf",
+    "feeds:0895c6e96f7a"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "labor": 2,
+    "policy": 1,
+    "law": 1,
+    "safety": 3,
+    "society": 3
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}
