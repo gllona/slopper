@@ -1,0 +1,104 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"exec\" (human) was moved 29 px, 0 px to stay inside the artboard",
+          "\"bubble\" (speech-bubble) was moved 31 px, 0 px to stay inside the safe area",
+          "\"plug\" extends outside the safe area in the final frame (x 983…1027, y 742…890)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "The split scene is stylish and on-voice, but the punchline's key action—a hand pulling the plug—is entirely missing, and the row of empty chairs is scaled so small it's unreadable, so the joke only half-lands. Fails: average 3.43 is below the 3.5 threshold.",
+        "revisionNotes": [
+          "Add the human hand pulling the plug — the scene has no hand component at all, so the 'Caught' beat has no visible action causing it; place a hand anchored at the plug's cord reaching toward the robot.",
+          "Scale the chairs component up (currently ~15–25px tall, unreadable even at full size) to at least 1.6x and move it slightly forward so 'empty desks fading into the distance' actually reads.",
+          "The podium shape is too pale and close in value to the background wash — give it a stronger outline or a distinct fill so it reads as a stage, not a smudge under the exec's feet.",
+          "Move the plug left/up so it sits fully inside the safe area; the lint flags it extending to x 983-1027, y 742-890 in the final frame.",
+          "Consider thickening or color-popping the 'Caught' label's connection to the action (e.g. tail or placement nearer the plug) so it reads as the result of being unplugged, not a floating caption."
+        ]
+      },
+      "average": 3.43,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bubble\" (speech-bubble) was moved 27 px, 0 px to stay inside the safe area",
+          "\"caught\" (speech-bubble) was moved -81 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The left half (executive on podium) reads clearly, but the right half fails the joke: the robot stands as a free-floating full figure beside a blank laptop rather than peeking from the screen, and the \"catching hand with plug\" prop renders as an unreadable blob, so the punchline of being caught mid-spy doesn't land without reading the brief.",
+        "revisionNotes": [
+          "Rebuild the \"unplug\" prop: right now the hand-and-plug shape beside the laptop reads as an unrecognizable blob, not a hand gripping a plug. Redraw as a simple raw hand/cord shape, scale ~1.2, overlapping the laptop's power cord so the \"catching\" action is visible.",
+          "Attach the robot so it peeks out of the laptop screen (top of laptop, small scale ~0.35, only head/eye visible over the screen edge) instead of standing as a free full-body robot on the ground beside the laptop — this is what sells the \"spying\" half of the joke.",
+          "Right side is crowded at the bottom (3 chairs + laptop + robot + bubble) while the top-right quadrant is empty; shift the cluster upward and tighten spacing so it balances the left half instead of leaving dead space above.",
+          "The \"Caught\" bubble's tail overlaps the robot's arm awkwardly; reposition the bubble so its tail clearly points at the hand/plug, the actual source of the \"catching\".",
+          "Split left-human/right-robot layouts (with chairs or props in between) appear in several recent sloppers (Asked/Argued, Chips, AI 479, Halt); try a diagonal or layered composition to stand out.",
+          "Give the robot a single visible eye peeking over the screen edge per the brief, rather than a two-eyed, antenna'd, fully-bodied robot standing independently — reinforces the \"caught mid-spy\" idea."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"caught\" (speech-bubble) was moved -36 px, 0 px to stay inside the safe area"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "The exec/podium/speech-bubble half reads fine, but the punchline half fails: the peeking-robot eye looks like a stray badge icon and the hand-pulling-the-plug is an illegible blob, so the 'caught, still watching' twist doesn't land, and the cluttered bottom-right against an empty top sinks composition too.",
+        "revisionNotes": [
+          "The unplug prop (fist + plug) right of the laptop renders as an illegible blob that reads like a face with a red bowtie; redesign as a closed fist gripping a plug with two visible prongs, scale ~0.9, and move it closer to the cord so the 'pulling' action is legible.",
+          "The peek prop (robot eye over the laptop lid) reads as a small badge/shield icon, not a robot head; scale it to ~0.8 and widen the head silhouette with one larger, clearly circular eye so it reads as a robot peeking over the screen.",
+          "Top half of the canvas is empty while the laptop+peek+unplug+caught cluster in the bottom-right overlap each other; raise the laptop group to y~0.5 and add spacing between unplug and caught so the punchline cluster isn't cramped.",
+          "Exec's pointing arm extends toward empty mid-canvas space instead of the chairs; angle the arm/gesture toward the chair row (or move chairs to x~0.45) so the point connects to 'empty desks.'",
+          "Chairs are tiny (scale 1, y 0.84) and recede into the background; scale to ~1.2 and raise to y~0.75 so the 'row of empty office chairs' reads clearly rather than as background clutter.",
+          "Once unplug/peek shapes are redesigned, reconfirm the 'Caught' bubble tail still points at the hand and not at empty space, since the whole cluster will shift."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    }
+  ]
+}

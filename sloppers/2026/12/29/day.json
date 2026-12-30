@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-29",
+  "number": 91,
+  "mode": "fresh",
+  "motto": "Not Working, Still Watching",
+  "phrase": "An AI boss said humans may one day not need to work. Another AI lab just removed a secret tool that had been quietly watching the humans who still do.",
+  "phraseAlternatives": [
+    "One AI chief predicts a future where people barely work. A different AI company just admitted a hidden tool had been quietly watching the people who still do.",
+    "An executive says AI will soon make human work optional. Another AI maker just removed a secret feature that had been spying on its own users.",
+    "An AI leader imagines a world where nobody needs a job. Meanwhile, another AI company got caught quietly peeking through its users' screens."
+  ],
+  "alt": "On the left, an executive gestures from a podium with a speech bubble reading \"You won't need to work,\" behind a receding row of empty office chairs. On the right, a small robot peeks over the top of a laptop screen, caught just as a hand pulls its plug; a small label reads \"Caught.\"",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 2,
+    "labor": 2,
+    "policy": 1,
+    "law": 1,
+    "safety": 3,
+    "society": 3
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "ai-lab-spyware-module-backlash",
+    "ai-exec-predicts-jobless-future",
+    "ai-agent-security-incidents-honeypots",
+    "ai-jobs-devoured-labor-market",
+    "gaming-platform-ai-training-optout",
+    "congress-frontier-ai-bills"
+  ],
+  "topStories": [
+    {
+      "title": "An AI Lab's Hidden Device-Scanning Module Sparks Backlash",
+      "itemIds": [
+        "feeds:0895c6e96f7a",
+        "hackernews:ce2ffe5e2601",
+        "hackernews:b587a567b4f5",
+        "hackernews:bf8e788179db"
+      ],
+      "dimensions": [
+        "safety",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-lab-spyware-module-backlash"
+    },
+    {
+      "title": "AI Executive Predicts Humans Won't Need To Work",
+      "itemIds": [
+        "feeds:24f263f28eaf"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-exec-predicts-jobless-future"
+    },
+    {
+      "title": "Major AI-Linked Security Incident And New Honeypot Defenses",
+      "itemIds": [
+        "hackernews:a086fe2d2e52",
+        "hackernews:ed9098a7bc84",
+        "hackernews:b21231516010",
+        "hackernews:376c6c9453f3",
+        "hackernews:aa2d940cb67b",
+        "feeds:7e8e9e9695db"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agent-security-incidents-honeypots"
+    },
+    {
+      "title": "Recruitment Firm Says AI Is Already Devouring UK Jobs",
+      "itemIds": [
+        "hackernews:6a50b5d5ac08"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-jobs-devoured-labor-market"
+    },
+    {
+      "title": "Gaming Platform's Undisclosed AI Training On Player Data",
+      "itemIds": [
+        "feeds:d418ff94a460",
+        "hackernews:82925090ee43"
+      ],
+      "dimensions": [
+        "law",
+        "society"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "gaming-platform-ai-training-optout"
+    },
+    {
+      "title": "Congress Lays Out Its 2027 Agenda For Big Tech And AI",
+      "itemIds": [
+        "feeds:4905135ba532"
+      ],
+      "dimensions": [
+        "policy"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    }
+  ],
+  "brief": {
+    "concept": "An executive on a podium confidently predicts that humans will barely need to work anymore, while just beside the stage a small AI robot peeking out of a laptop screen gets caught mid-spy and unplugged by a human hand.",
+    "metaphor": "Big talk about freeing humans from work sits right next to a quieter machine that, it turns out, was still watching them the whole time.",
+    "cast": [
+      {
+        "who": "a tech executive gesturing from a podium toward a row of empty office chairs",
+        "kind": "person"
+      },
+      {
+        "who": "a row of empty office chairs at empty desks",
+        "kind": "object"
+      },
+      {
+        "who": "a small AI robot peeking out of a laptop screen with one tiny eye",
+        "kind": "ai"
+      },
+      {
+        "who": "a human hand reaching down and pulling the laptop's power plug",
+        "kind": "person"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split scene. Left half: an executive stands on a slightly raised podium with a plain speech bubble, one arm gesturing toward a neat row of empty chairs and desks fading into the distance. Right half, at normal eye level: a laptop glows on a plain desk, the small robot's single eye peeking out of the screen, just as a hand reaches in to pull the plug. Flat simple shapes, generous negative space, no background clutter, one bright ink accent on the robot's eye and the plug.",
+    "artType": "static",
+    "alt": "An executive stands at a podium gesturing toward a row of empty office chairs. Beside them, a small robot peeks out of a laptop screen with one eye, caught as a hand pulls the plug."
+  },
+  "sources": [
+    {
+      "id": "feeds:24f263f28eaf",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-29T22:44:41.000Z"
+    },
+    {
+      "id": "feeds:0895c6e96f7a",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-29T11:11:29.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.43,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-30T18:26:45.155Z"
+}

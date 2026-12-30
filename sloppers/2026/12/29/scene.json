@@ -1,0 +1,123 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "split",
+    "horizon": 0.5,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "podium",
+      "component": "raw",
+      "at": {
+        "x": 0.19,
+        "y": 0.78
+      },
+      "scale": 1,
+      "props": {
+        "width": 150,
+        "height": 140
+      },
+      "svg": "<path class=\"r-body\" d=\"M15,140 L135,140 L110,15 L40,15 Z\"/><line class=\"r-line\" x1=\"55\" y1=\"55\" x2=\"95\" y2=\"55\"/>"
+    },
+    {
+      "id": "exec",
+      "component": "human",
+      "attachTo": "podium",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "mood": "proud",
+        "pose": "point",
+        "holds": "none",
+        "color": "body"
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "exec",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "You won't need to work",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "md"
+      }
+    },
+    {
+      "id": "chairs",
+      "component": "raw",
+      "at": {
+        "x": 0.41,
+        "y": 0.8
+      },
+      "scale": 1,
+      "props": {
+        "width": 220,
+        "height": 160
+      },
+      "svg": "<g transform=\"translate(10,110) scale(1)\"><rect class=\"r-line\" x=\"0\" y=\"0\" width=\"6\" height=\"30\"/><rect class=\"r-body-alt\" x=\"0\" y=\"28\" width=\"26\" height=\"6\"/><line class=\"r-line\" x1=\"4\" y1=\"34\" x2=\"4\" y2=\"40\"/><line class=\"r-line\" x1=\"22\" y1=\"34\" x2=\"22\" y2=\"40\"/></g><g transform=\"translate(90,118) scale(0.8)\"><rect class=\"r-line\" x=\"0\" y=\"0\" width=\"6\" height=\"30\"/><rect class=\"r-body-alt\" x=\"0\" y=\"28\" width=\"26\" height=\"6\"/><line class=\"r-line\" x1=\"4\" y1=\"34\" x2=\"4\" y2=\"40\"/><line class=\"r-line\" x1=\"22\" y1=\"34\" x2=\"22\" y2=\"40\"/></g><g transform=\"translate(155,125.2) scale(0.62)\"><rect class=\"r-line\" x=\"0\" y=\"0\" width=\"6\" height=\"30\"/><rect class=\"r-body-alt\" x=\"0\" y=\"28\" width=\"26\" height=\"6\"/><line class=\"r-line\" x1=\"4\" y1=\"34\" x2=\"4\" y2=\"40\"/><line class=\"r-line\" x1=\"22\" y1=\"34\" x2=\"22\" y2=\"40\"/></g>"
+    },
+    {
+      "id": "laptop",
+      "component": "raw",
+      "at": {
+        "x": 0.705,
+        "y": 0.78
+      },
+      "scale": 1,
+      "props": {
+        "width": 300,
+        "height": 200
+      },
+      "svg": "<rect class=\"r-body\" x=\"30\" y=\"172\" width=\"240\" height=\"22\" rx=\"8\"/><rect class=\"r-body-alt\" x=\"55\" y=\"20\" width=\"190\" height=\"150\" rx=\"14\"/>"
+    },
+    {
+      "id": "robot",
+      "component": "robot",
+      "attachTo": "laptop",
+      "side": "top",
+      "scale": 0.55,
+      "props": {
+        "mood": "surprised",
+        "arms": "down",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "plug",
+      "component": "raw",
+      "attachTo": "laptop",
+      "side": "right",
+      "offset": [
+        15,
+        -15
+      ],
+      "scale": 1,
+      "props": {
+        "width": 130,
+        "height": 190
+      },
+      "svg": "<line class=\"r-line\" x1=\"65\" y1=\"10\" x2=\"65\" y2=\"115\"/><circle class=\"r-body\" cx=\"65\" cy=\"58\" r=\"22\"/><rect class=\"r-body\" x=\"52\" y=\"38\" width=\"12\" height=\"20\" rx=\"6\"/><rect class=\"r-body-alt\" x=\"45\" y=\"115\" width=\"40\" height=\"28\" rx=\"6\"/><line class=\"r-accent\" x1=\"55\" y1=\"143\" x2=\"55\" y2=\"158\"/><line class=\"r-accent\" x1=\"75\" y1=\"143\" x2=\"75\" y2=\"158\"/>"
+    },
+    {
+      "id": "caught",
+      "component": "label",
+      "attachTo": "robot",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "Caught",
+        "size": "md",
+        "kind": "plain",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "On the left, an executive gestures from a podium with a speech bubble reading \"You won't need to work,\" behind a receding row of empty office chairs. On the right, a small robot peeks over the top of a laptop screen, caught just as a hand pulls its plug; a small label reads \"Caught.\""
+}
