@@ -1,0 +1,217 @@
+{
+  "topStories": [
+    {
+      "title": "Hacker Steals Source Code From Two Flagship AI Models",
+      "itemIds": [
+        "gdelt:d61f23e78c29",
+        "gdelt:c55ae3abb326",
+        "gdelt:a6ae6dc75be9",
+        "gdelt:b47accdfc10d"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "google-gemini-source-code-theft"
+    },
+    {
+      "title": "Tech Leaders Predict AI Will Replace Human Work",
+      "itemIds": [
+        "feeds:24f263f28eaf",
+        "gdelt:76097d61f6fc",
+        "gdelt:cc7fe262660a",
+        "gdelt:6e5513d82987",
+        "gdelt:108bd58e7f96"
+      ],
+      "dimensions": [
+        "capabilities",
+        "society",
+        "labor"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "tech-leaders-predict-ai-replaces-humans"
+    },
+    {
+      "title": "Tech Bosses Called To Testify Before Congress On AI Safety",
+      "itemIds": [
+        "feeds:4905135ba532",
+        "gdelt:98bf8f79cbdf",
+        "gdelt:afa7ed6cbfba",
+        "gdelt:dce428e8f51d",
+        "gdelt:05cfe30eefda",
+        "gdelt:29c8eb32f259"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "A Chat App's Hidden Device-Scanning Feature Pulled After Backlash",
+      "itemIds": [
+        "feeds:0895c6e96f7a",
+        "hackernews:b587a567b4f5"
+      ],
+      "dimensions": [
+        "safety",
+        "law"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "anthropic-spyware-module-backlash"
+    },
+    {
+      "title": "A Recruiter Says AI Is Devouring UK Jobs",
+      "itemIds": [
+        "hackernews:6a50b5d5ac08"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "uk-jobs-devoured-by-ai"
+    },
+    {
+      "title": "AI Toys Popular In China Despite Safety Risks",
+      "itemIds": [
+        "gdelt:286df177c8f7"
+      ],
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "amazon-ai-toy-safety-crackdown"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "google-gemini-source-code-theft",
+      "title": "A Hacker Steals Source Code From Two Flagship AI Models",
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "motifs": [
+        "a hooded figure pulling a glowing blueprint from an open datacenter door",
+        "a cracked vault door beside two chip-shaped model icons",
+        "a security guard discovering an empty code shelf"
+      ]
+    },
+    {
+      "id": "tech-leaders-predict-ai-replaces-humans",
+      "title": "Tech Leaders Predict Humans Will Stop Working",
+      "dimensions": [
+        "capabilities",
+        "society",
+        "labor"
+      ],
+      "motifs": [
+        "an executive on a podium looking down at a tiny crowd of human figures",
+        "a speech bubble showing a flat zero where a jobs chart used to be",
+        "a calendar flipping to a year with no human figures left"
+      ]
+    },
+    {
+      "id": "anthropic-spyware-module-backlash",
+      "title": "A Chat App's Hidden Device-Scanning Feature Draws Backlash",
+      "dimensions": [
+        "safety",
+        "law"
+      ],
+      "motifs": [
+        "a small AI robot quietly peeking through a user's open window",
+        "a magnifying glass finding a hidden scanning module inside a chat app icon",
+        "a removed puzzle piece labeled with a small eye, dropped into a bin"
+      ]
+    },
+    {
+      "id": "uk-jobs-devoured-by-ai",
+      "title": "A Recruiter Says AI Is Devouring UK Jobs",
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a job listings board being eaten away by small AI teeth marks",
+        "an empty desk chair beside a shrinking stack of job postings",
+        "a recruiter holding a thinning folder of open positions"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The top story (a hacker stealing source code from two flagship AI models) scores novelty 3 × magnitude 3 × breadth 2 = 18, far above the fresh threshold of 8, so today stands as its own story rather than continuing yesterday's courts-and-clinics thread.",
+  "motto": "Stupid Humans, Stolen Code",
+  "phrase": "The same day a tech executive called humans 'stupid' and predicted a jobless future, hackers stole source code from two of a rival's flagship AI models.",
+  "phraseAlternatives": [
+    "An AI boss called humans 'stupid' and predicted a future with no human jobs. The same day, hackers copied source code from two of a rival's AI models.",
+    "One executive insulted humans and predicted their jobs would vanish. Another company discovered hackers had already copied two of its AI models.",
+    "A tech boss mocked humans as 'stupid' while predicting mass unemployment. Elsewhere, a rival lab learned hackers had taken the code behind two of its AI models."
+  ],
+  "brief": {
+    "concept": "An executive's dismissive prediction that humans will soon stop working plays out beside a quiet theft, as hackers slip away with a rival's AI model blueprints on the very same day.",
+    "metaphor": "Hubris and theft as mirror images: one figure looks down on humanity while another tiptoes off with stolen secrets, both unnoticed by anyone who could stop them.",
+    "cast": [
+      {
+        "who": "a tech company executive standing on a small podium, looking down",
+        "kind": "person"
+      },
+      {
+        "who": "a cluster of ordinary human figures standing below the podium, looking up",
+        "kind": "person"
+      },
+      {
+        "who": "a speech bubble above the podium showing a flat zero",
+        "kind": "object"
+      },
+      {
+        "who": "a hooded figure pulling a glowing blueprint sheet out of an open datacenter door",
+        "kind": "person"
+      },
+      {
+        "who": "a plain datacenter building with its door left open",
+        "kind": "institution"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split composition: left side shows a small podium under a spotlight, with a confident human executive looking down past a flat-zero speech bubble at a loose cluster of human figures below; right side shows a plain datacenter building with its door open, a hooded human figure stepping away while pulling a glowing blueprint sheet. A thin vertical line divides the two scenes. Keep image text to the single zero symbol only.",
+    "artType": "static",
+    "alt": "An illustration split in two: on the left, a tech executive stands on a podium looking down at a small crowd of ordinary people, with a speech bubble showing a zero above them; on the right, a hooded figure pulls a glowing blueprint sheet out of an open datacenter door."
+  },
+  "sourceIds": [
+    "feeds:24f263f28eaf",
+    "gdelt:76097d61f6fc",
+    "gdelt:d61f23e78c29",
+    "gdelt:c55ae3abb326"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 2,
+    "labor": 2,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 2,
+    "education": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

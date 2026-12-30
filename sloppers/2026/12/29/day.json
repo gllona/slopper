@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-29",
+  "number": 91,
+  "mode": "fresh",
+  "motto": "Stupid Humans, Stolen Code",
+  "phrase": "The same day a tech executive called humans 'stupid' and predicted a jobless future, hackers stole source code from two of a rival's flagship AI models.",
+  "phraseAlternatives": [
+    "An AI boss called humans 'stupid' and predicted a future with no human jobs. The same day, hackers copied source code from two of a rival's AI models.",
+    "One executive insulted humans and predicted their jobs would vanish. Another company discovered hackers had already copied two of its AI models.",
+    "A tech boss mocked humans as 'stupid' while predicting mass unemployment. Elsewhere, a rival lab learned hackers had taken the code behind two of its AI models."
+  ],
+  "alt": "A continuous scene with no dividing line: on the left, a confident pink-clad executive stands on a podium above a small blue crowd looking up at him, with a speech bubble showing a flat zero; on the right, a nervous hooded figure in blue clutches a glowing pink blueprint sheet while quietly leaving a server datacenter behind him.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 2,
+    "labor": 2,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 2,
+    "education": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "google-gemini-source-code-theft",
+    "tech-leaders-predict-ai-replaces-humans",
+    "congress-frontier-ai-bills",
+    "anthropic-spyware-module-backlash",
+    "uk-jobs-devoured-by-ai",
+    "amazon-ai-toy-safety-crackdown"
+  ],
+  "topStories": [
+    {
+      "title": "Hacker Steals Source Code From Two Flagship AI Models",
+      "itemIds": [
+        "gdelt:d61f23e78c29",
+        "gdelt:c55ae3abb326",
+        "gdelt:a6ae6dc75be9",
+        "gdelt:b47accdfc10d"
+      ],
+      "dimensions": [
+        "safety",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "google-gemini-source-code-theft"
+    },
+    {
+      "title": "Tech Leaders Predict AI Will Replace Human Work",
+      "itemIds": [
+        "feeds:24f263f28eaf",
+        "gdelt:76097d61f6fc",
+        "gdelt:cc7fe262660a",
+        "gdelt:6e5513d82987",
+        "gdelt:108bd58e7f96"
+      ],
+      "dimensions": [
+        "capabilities",
+        "society",
+        "labor"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "tech-leaders-predict-ai-replaces-humans"
+    },
+    {
+      "title": "Tech Bosses Called To Testify Before Congress On AI Safety",
+      "itemIds": [
+        "feeds:4905135ba532",
+        "gdelt:98bf8f79cbdf",
+        "gdelt:afa7ed6cbfba",
+        "gdelt:dce428e8f51d",
+        "gdelt:05cfe30eefda",
+        "gdelt:29c8eb32f259"
+      ],
+      "dimensions": [
+        "policy",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "congress-frontier-ai-bills"
+    },
+    {
+      "title": "A Chat App's Hidden Device-Scanning Feature Pulled After Backlash",
+      "itemIds": [
+        "feeds:0895c6e96f7a",
+        "hackernews:b587a567b4f5"
+      ],
+      "dimensions": [
+        "safety",
+        "law"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "anthropic-spyware-module-backlash"
+    },
+    {
+      "title": "A Recruiter Says AI Is Devouring UK Jobs",
+      "itemIds": [
+        "hackernews:6a50b5d5ac08"
+      ],
+      "dimensions": [
+        "labor",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "uk-jobs-devoured-by-ai"
+    },
+    {
+      "title": "AI Toys Popular In China Despite Safety Risks",
+      "itemIds": [
+        "gdelt:286df177c8f7"
+      ],
+      "dimensions": [
+        "society",
+        "safety",
+        "education"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "amazon-ai-toy-safety-crackdown"
+    }
+  ],
+  "brief": {
+    "concept": "An executive's dismissive prediction that humans will soon stop working plays out beside a quiet theft, as hackers slip away with a rival's AI model blueprints on the very same day.",
+    "metaphor": "Hubris and theft as mirror images: one figure looks down on humanity while another tiptoes off with stolen secrets, both unnoticed by anyone who could stop them.",
+    "cast": [
+      {
+        "who": "a tech company executive standing on a small podium, looking down",
+        "kind": "person"
+      },
+      {
+        "who": "a cluster of ordinary human figures standing below the podium, looking up",
+        "kind": "person"
+      },
+      {
+        "who": "a speech bubble above the podium showing a flat zero",
+        "kind": "object"
+      },
+      {
+        "who": "a hooded figure pulling a glowing blueprint sheet out of an open datacenter door",
+        "kind": "person"
+      },
+      {
+        "who": "a plain datacenter building with its door left open",
+        "kind": "institution"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split composition: left side shows a small podium under a spotlight, with a confident human executive looking down past a flat-zero speech bubble at a loose cluster of human figures below; right side shows a plain datacenter building with its door open, a hooded human figure stepping away while pulling a glowing blueprint sheet. A thin vertical line divides the two scenes. Keep image text to the single zero symbol only.",
+    "artType": "static",
+    "alt": "An illustration split in two: on the left, a tech executive stands on a podium looking down at a small crowd of ordinary people, with a speech bubble showing a zero above them; on the right, a hooded figure pulls a glowing blueprint sheet out of an open datacenter door."
+  },
+  "sources": [
+    {
+      "id": "feeds:24f263f28eaf",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2026-12-29T22:44:41.000Z"
+    },
+    {
+      "id": "gdelt:76097d61f6fc",
+      "title": "En retiro privado , jefe de Meta AI llama retrasado a los humanos y afirma que la IA los reemplazará",
+      "url": "https://diario.mx/internacional/2026/dec/29/en-retiro-privado-jefe-de-meta-ai-llama-retrasados-a-los-humanos-y-afirma-que-la-ia-los-reemplazara-1155141.html",
+      "source": "gdelt",
+      "publisher": "diario.mx",
+      "publishedAt": "2026-12-29T23:45:00.000Z"
+    },
+    {
+      "id": "gdelt:d61f23e78c29",
+      "title": "Google potvrdio hakerski napad , ukraden kod dvaju modela Gemini",
+      "url": "https://www.index.hr/vijesti/clanak/haker-upao-u-googleov-sustav-i-ukrao-kod-ai-modela/2874027.aspx",
+      "source": "gdelt",
+      "publisher": "index.hr",
+      "publishedAt": "2026-12-29T16:30:00.000Z"
+    },
+    {
+      "id": "gdelt:c55ae3abb326",
+      "title": "Haker upao u Google , ukraden kod veštačke inteligencije : Na udaru Gemini 4",
+      "url": "https://www.telegraf.rs/vesti/svet/4460373-haker-upao-u-google-ukraden-kod-vestacke-inteligencije-na-udaru-gemini-4",
+      "source": "gdelt",
+      "publisher": "telegraf.rs",
+      "publishedAt": "2026-12-29T19:30:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.14,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-30T11:33:27.333Z"
+}

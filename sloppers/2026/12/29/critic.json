@@ -1,0 +1,102 @@
+{
+  "passed": false,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"exec\" (human) was moved 14 px, 0 px to stay inside the artboard",
+          "\"crowd1\" extends outside the safe area in the final frame (x 9…271, y 565…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 1,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "The concept (exec's hollow \"zero\" prediction mirrored by a quiet theft) is sound and the cast is correctly human, but execution is broken: a crowd figure is clipped off-frame, the blueprint and thief's body collapse into one indistinct red blob, the hood is invisible, and the podium merges with the crowd's legs — this needs rework before publishing.",
+        "revisionNotes": [
+          "\"crowd1\" is clipped outside the safe area (lint: x 9…271, y 565…842) — shift it right and rescale to ~0.55 so the whole figure sits inside the frame.",
+          "The glowing blueprint prop and the thief's \"accent\" body color read as the same red value, fusing sheet and torso into one blob — recolor the blueprint glow to a lighter paper/accent2 tone and offset it further right so it visibly separates from the body.",
+          "The hood raw-shape (thin arc, width 130/height 90) is nearly invisible against the head — scale it to ~1.4 and thicken the ink stroke so the hooded silhouette actually reads.",
+          "The podium trapezoid and the crowd figures' legs overlap into an unreadable tangle — raise the podium's y anchor or widen the gap between podium base and crowd1/crowd2 so each shape stays distinct.",
+          "The brief calls for a thin vertical line splitting the two vignettes; none is visible in the final render — add a centered vertical rule component so the \"same day, two events\" structure of the joke is legible.",
+          "The datacenter door panel blends into the rack face — give it a lighter fill or an offset outline so \"open door\" is distinguishable from the server body."
+        ]
+      },
+      "average": 2.57,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Left half (executive/crowd/zero) reads cleanly, but the right half's hood and blueprint render as disconnected, flat shapes that don't communicate theft or stealth, and the split-with-divider layout repeats recent compositions — average score is well below the passing bar.",
+        "revisionNotes": [
+          "The hood shape doesn't sit on the thief's head — it renders as a free-floating arch above the datacenter, reading as a machine part, not a hooded figure. Shrink scale to ~1.0-1.1 and tighten the top offset so it drapes visibly over the thief's head.",
+          "The blueprint sheet is flat and pale, blending into the thief's red shirt instead of reading as a glowing stolen document. Push the accent-2 color for stronger contrast and scale it up (1.2) so it's clearly a separate held object.",
+          "Thief's pose/mood ('stand'/'neutral') reads as a person standing next to server racks, not someone tiptoeing away unnoticed. Use a walking pose or a backward glance and a sneakier mood to sell the getaway.",
+          "Right half is visually busier (racks, arch, window grid, extra box shape) than the sparse left half, unbalancing the split composition. Drop or simplify one prop (e.g. the window grid near the edge) to match the left side's open space.",
+          "The vertical-divider split composition is repeated across several recent sloppers; try a different layout (diagonal split, overlapping frames) to stand out.",
+          "Consider a slightly worried or smug detail on the executive's face plus clearer eye-lines from the crowd toward the podium, since right now the left scene reads fine but the right scene's weak thief rendering drags the whole joke below a 3-second read."
+        ]
+      },
+      "average": 2.71,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"spotlight\" (raw) was moved 7 px, 0 px to stay inside the artboard",
+          "\"spotlight\" extends outside the safe area in the final frame (x 12…316, y 590…878)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 4,
+          "kindness": 4
+        },
+        "verdict": "The executive/zero-bubble half reads instantly, but the heist half falls apart: the hood renders as a stray floating shape, the blueprint's glow bleeds into the datacenter racks, there's no door to sell the theft, and the spotlight clips the safe area — composition and polish drag the average below pass.",
+        "revisionNotes": [
+          "Spotlight ellipse clips the left canvas edge (lint-flagged safe-area violation) — shrink to scale ~1.3 and shift x to ~0.18 so the glow sits fully inside the frame.",
+          "The 'hood' raw shape reads as a stray white hook/comma floating beside the thief's head rather than a hood — redraw it as a rounded cowl that drapes directly over and behind the head, centered on the skull, not offset to the side.",
+          "Blueprint's glow ellipse overlaps the datacenter racks, merging thief, paper, and server lights into one muddy cluster — pull the thief+blueprint group left by ~0.05x or reduce the glow radius so the sheet reads as a separate object being carried away.",
+          "The datacenter has no door, so the 'quietly slipping away with stolen secrets' beat reads as a person standing near server racks, not a heist — add a dark open-doorway rectangle behind the thief that the blueprint is being pulled out of.",
+          "Composition drops the brief's thin vertical divider between the podium scene and the heist scene, losing the 'mirror images' framing — reinstate a hairline vertical rule at roughly x=0.5 or widen the ground gap between the two halves.",
+          "Crowd reads as only two figures, thin for 'a cluster of ordinary human figures' — add one more small worried/surprised human near crowd1/crowd2 to sell the jobless-future group without crowding the frame."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    }
+  ]
+}

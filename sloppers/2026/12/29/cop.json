@@ -1,0 +1,17 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "\"hackers stole source code from two of a rival's flagship AI models\" is sourced only to two foreign-language tabloid outlets (index.hr, telegraf.rs) with no English/authoritative corroboration in the source list, though the index.hr headline does say Google confirmed the breach.",
+          "suggestion": "If available, add a higher-authority source (e.g. an English-language outlet or Google's own statement) confirming the Gemini code theft to strengthen support for this factual claim.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "sky-ground",
+    "horizon": 0.78,
+    "color": "bg",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "spotlight",
+      "component": "raw",
+      "at": {
+        "x": 0.145,
+        "y": 0.68
+      },
+      "scale": 1.6,
+      "props": {
+        "width": 200,
+        "height": 200
+      },
+      "svg": "<ellipse class=\"r-glow\" cx=\"100\" cy=\"100\" rx=\"95\" ry=\"90\"/>"
+    },
+    {
+      "id": "podium",
+      "component": "raw",
+      "at": {
+        "x": 0.145,
+        "y": 0.71
+      },
+      "scale": 1,
+      "props": {
+        "width": 110,
+        "height": 150
+      },
+      "svg": "<path class=\"r-body-alt\" d=\"M10 150 L100 150 L82 20 L28 20 Z\"/><rect class=\"r-ink\" x=\"18\" y=\"5\" width=\"74\" height=\"18\" rx=\"4\"/>"
+    },
+    {
+      "id": "exec",
+      "component": "human",
+      "at": {
+        "x": 0.145,
+        "y": 0.6407
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "proud",
+        "pose": "stand",
+        "color": "accent",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "zero-bubble",
+      "component": "speech-bubble",
+      "attachTo": "exec",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "0",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "lg"
+      }
+    },
+    {
+      "id": "crowd1",
+      "component": "human",
+      "at": {
+        "x": 0.3,
+        "y": 0.78
+      },
+      "scale": 0.5,
+      "flip": true,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "crowd2",
+      "component": "human",
+      "at": {
+        "x": 0.415,
+        "y": 0.78
+      },
+      "scale": 0.5,
+      "flip": true,
+      "props": {
+        "mood": "surprised",
+        "pose": "stand",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "dc",
+      "component": "datacenter",
+      "at": {
+        "x": 0.845,
+        "y": 0.78
+      },
+      "scale": 0.74,
+      "props": {
+        "racks": 2,
+        "lights": "busy",
+        "steam": false,
+        "fans": true
+      }
+    },
+    {
+      "id": "thief",
+      "component": "human",
+      "at": {
+        "x": 0.58,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "rotate": -6,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "color": "body",
+        "kind": "adult",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "hood",
+      "component": "raw",
+      "attachTo": "thief",
+      "side": "top",
+      "offset": [
+        0,
+        30
+      ],
+      "scale": 1.05,
+      "props": {
+        "width": 160,
+        "height": 110
+      },
+      "svg": "<path class=\"r-body-alt\" d=\"M15 105 Q80 -25 145 105 L115 105 Q80 25 45 105 Z\"/>"
+    },
+    {
+      "id": "blueprint",
+      "component": "raw",
+      "attachTo": "thief",
+      "side": "right",
+      "offset": [
+        0,
+        -25
+      ],
+      "scale": 1.15,
+      "rotate": -10,
+      "props": {
+        "width": 140,
+        "height": 170
+      },
+      "svg": "<ellipse class=\"r-glow\" cx=\"70\" cy=\"85\" rx=\"78\" ry=\"95\"/><rect class=\"r-paper\" x=\"20\" y=\"15\" width=\"100\" height=\"140\" rx=\"10\"/><rect class=\"r-accent\" x=\"20\" y=\"15\" width=\"100\" height=\"26\" rx=\"10\"/><path class=\"r-thin\" d=\"M35 70 H105 M35 95 H105 M35 120 H105 M70 55 V140\"/>"
+    }
+  ],
+  "alt": "A continuous scene with no dividing line: on the left, a confident pink-clad executive stands on a podium above a small blue crowd looking up at him, with a speech bubble showing a flat zero; on the right, a nervous hooded figure in blue clutches a glowing pink blueprint sheet while quietly leaving a server datacenter behind him."
+}
