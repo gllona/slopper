@@ -1,0 +1,123 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {
+    "type": "split",
+    "horizon": 0.78,
+    "color": "paper",
+    "color2": "accent2"
+  },
+  "elements": [
+    {
+      "id": "exec",
+      "component": "human",
+      "at": {
+        "x": 0.2,
+        "y": 0.78
+      },
+      "scale": 1,
+      "props": {
+        "mood": "worried",
+        "pose": "shrug",
+        "color": "body"
+      }
+    },
+    {
+      "id": "bubble",
+      "component": "speech-bubble",
+      "attachTo": "exec",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "SORRY",
+        "kind": "speech",
+        "tail": "bottom",
+        "size": "lg"
+      }
+    },
+    {
+      "id": "worker",
+      "component": "human",
+      "at": {
+        "x": 0.408,
+        "y": 0.78
+      },
+      "scale": 0.85,
+      "props": {
+        "mood": "neutral",
+        "pose": "stand",
+        "color": "body"
+      }
+    },
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 8,
+        "height": 900
+      },
+      "svg": "<path class='r-line' d='M4 0 L4 900'/>"
+    },
+    {
+      "id": "official",
+      "component": "human",
+      "at": {
+        "x": 0.593,
+        "y": 0.78
+      },
+      "scale": 0.75,
+      "props": {
+        "mood": "proud",
+        "pose": "stand",
+        "color": "body"
+      }
+    },
+    {
+      "id": "padlock",
+      "component": "raw",
+      "attachTo": "official",
+      "side": "right",
+      "scale": 1,
+      "props": {
+        "width": 130,
+        "height": 160
+      },
+      "svg": "<g><path class='r-line' d='M40 70 V40 A25 25 0 0 1 90 40 V70' fill='none'/><rect class='r-body' x='30' y='70' width='70' height='70' rx='14'/><circle class='r-ink' cx='65' cy='100' r='9'/><rect class='r-ink' x='61' y='106' width='8' height='18' rx='3'/></g>"
+    },
+    {
+      "id": "tag",
+      "component": "label",
+      "attachTo": "padlock",
+      "side": "top",
+      "scale": 1,
+      "props": {
+        "text": "UPGRADED",
+        "size": "md",
+        "kind": "tag",
+        "color": "text"
+      }
+    },
+    {
+      "id": "robot",
+      "component": "robot",
+      "at": {
+        "x": 0.879,
+        "y": 0.78
+      },
+      "scale": 0.4,
+      "rotate": -10,
+      "props": {
+        "mood": "surprised",
+        "arms": "out",
+        "color": "accent",
+        "antenna": true
+      }
+    }
+  ],
+  "alt": "A riso-print illustration split in two: on the left, a worried executive holds a flipped pink SORRY speech bubble while a calm office worker looks on unimpressed; on the right, a proud official stands beside a big padlock tagged UPGRADED while a small pink robot leans in, its hand just missing the keyhole."
+}

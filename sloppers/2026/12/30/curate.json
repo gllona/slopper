@@ -1,0 +1,224 @@
+{
+  "topStories": [
+    {
+      "title": "An AI Company's Chief Calls Humans Replaceable In Leaked Audio, Then Apologizes",
+      "itemIds": [
+        "feeds:d49398c2822e",
+        "hackernews:0d562a004deb",
+        "hackernews:24f263f28eaf",
+        "feeds:307960b2b700",
+        "techmeme:41cc4f74ed08",
+        "hackernews:01931fc7f7eb"
+      ],
+      "dimensions": [
+        "society",
+        "labor",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "meta-ai-chief-slur-backlash"
+    },
+    {
+      "title": "FBI Investigates Theft Of Unreleased AI Model Code From A Christmas Hack",
+      "itemIds": [
+        "feeds:db46be93d487",
+        "feeds:47d99cf8aac4",
+        "feeds:d3cf9ec9b015"
+      ],
+      "dimensions": [
+        "industry",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-gemini-code-breach-fbi"
+    },
+    {
+      "title": "NSA Flags Cryptographic Algorithms Vulnerable To AI-Assisted Attacks, Urges Faster Shift To Post-Quantum Standards",
+      "itemIds": [
+        "techmeme:9ace873b74d5"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "science"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "nsa-pqc-crypto-warning"
+    },
+    {
+      "title": "Nvidia-Funded AI Cloud Startups Face A Rocky Year As Support Fades",
+      "itemIds": [
+        "feeds:990b5c8c6014"
+      ],
+      "dimensions": [
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "nvidia-neocloud-financing-risk"
+    },
+    {
+      "title": "AI Forecasting Tested As An Early-Warning Tool For Glacier Disasters In The Himalayas",
+      "itemIds": [
+        "feeds:bde47f0af93a"
+      ],
+      "dimensions": [
+        "planet",
+        "society",
+        "science"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-glacier-disaster-warning"
+    },
+    {
+      "title": "AI Agents Open New Holes In Personal Privacy, Report Warns",
+      "itemIds": [
+        "feeds:101f373eec4a"
+      ],
+      "dimensions": [
+        "society",
+        "safety"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-agent-privacy-leaks"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "meta-ai-chief-slur-backlash",
+      "title": "An AI Company's Chief Calls Humans Replaceable, Then Apologizes",
+      "dimensions": [
+        "labor",
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "an executive's speech bubble flipping from an insult into a hasty apology",
+        "a polished company podium cracking under a leaked recording",
+        "a crowd of workers standing unmoved by an apology bubble"
+      ]
+    },
+    {
+      "id": "google-gemini-code-breach-fbi",
+      "title": "Federal Investigators Join The Hunt For Stolen Unreleased AI Model Code",
+      "dimensions": [
+        "industry",
+        "safety"
+      ],
+      "motifs": [
+        "a vault door forced open to reveal a half-built AI robot missing pieces",
+        "a federal badge inspecting a cracked server rack labeled UNRELEASED"
+      ]
+    },
+    {
+      "id": "nsa-pqc-crypto-warning",
+      "title": "A Spy Agency Warns AI Could Soon Crack Today's Encryption",
+      "dimensions": [
+        "safety",
+        "policy",
+        "science"
+      ],
+      "motifs": [
+        "a government hand swapping a giant padlock for a bigger one on a digital vault",
+        "a small AI hand reaching toward an old lock's keyhole just a beat too late"
+      ]
+    },
+    {
+      "id": "nvidia-neocloud-financing-risk",
+      "title": "Nvidia-Backed AI Cloud Startups Face A Shaky Year Ahead",
+      "dimensions": [
+        "industry"
+      ],
+      "motifs": [
+        "a chipmaker's hand letting go of a tower of rented server racks",
+        "a stack of loan papers propping up a cloud-shaped data hall"
+      ]
+    },
+    {
+      "id": "ai-glacier-disaster-warning",
+      "title": "AI Forecasting Aims To Give Mountain Communities More Warning Time",
+      "dimensions": [
+        "planet",
+        "society",
+        "science"
+      ],
+      "motifs": [
+        "a glowing sensor net strung across a cracking glacier",
+        "a stopwatch ticking down beside a tumbling wall of ice"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The leaked audio of an AI lab's chief calling humans replaceable (score 27) and the NSA's new warning that AI threatens today's encryption (score 12) are both genuinely new, wide-reaching stories well above the relevance threshold, so today starts a fresh thread rather than continuing Dec 28's courts-and-billing slopper.",
+  "motto": "Replaceable, Apparently",
+  "phrase": "An AI executive called humans replaceable, then apologized to the humans reading his message. The same day, a spy agency warned AI could soon crack the codes protecting today's internet.",
+  "phraseAlternatives": [
+    "A top AI executive said humans are replaceable, then apologized to them. Meanwhile, a spy agency is quietly swapping the locks AI might soon pick.",
+    "An AI lab's own chief called humans replaceable in private, then apologized in public. Meanwhile, a government agency says AI could soon crack the codes guarding everyone's secrets.",
+    "One AI boss said humans were replaceable and had to say sorry to them. Another agency is more worried about AI cracking the locks on the internet itself.",
+    "A leaked recording had an AI executive calling humans replaceable; a public apology followed within hours. A separate warning said AI might soon outsmart the internet's oldest locks."
+  ],
+  "brief": {
+    "concept": "An AI company's chief privately calls humans replaceable, then has to apologize to the same humans in public, while across town a government agency quietly swaps the locks on the whole internet before AI can pick them.",
+    "metaphor": "An insult flipping mid-air into a hasty apology, mirrored by an old padlock being swapped for a bigger one just ahead of a reaching robot hand.",
+    "cast": [
+      {
+        "who": "a human AI-company executive holding a speech bubble that flips to read SORRY",
+        "kind": "person"
+      },
+      {
+        "who": "a cluster of human office workers standing with arms crossed, unimpressed",
+        "kind": "person"
+      },
+      {
+        "who": "a human government official swapping a giant old padlock on a vault door for a bigger new one",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI robot reaching one hand toward the old padlock's keyhole, just missing it",
+        "kind": "ai"
+      },
+      {
+        "who": "a plain government building with a small flag, built around the vault door",
+        "kind": "institution"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Two side-by-side panels split by a thin line. Left: a human executive at a small podium holds a speech bubble that has visibly flipped (crossed-out insult, SORRY written over it) while a few human workers stand arms-crossed nearby, unmoved. Right: in front of a plain government building, a human official swaps a giant old padlock for a bigger new one on a vault door, while a small AI robot's hand reaches for the old lock's keyhole a beat too late. Keep each panel to 2-3 shapes; reserve the fluorescent pink ink for the SORRY bubble and the AI robot's reaching hand, blue for everything else.",
+    "artType": "static",
+    "alt": "A split illustration in blue-and-pink risograph style: on the left, an executive holds a speech bubble that has flipped to read SORRY while unimpressed workers cross their arms; on the right, a government official swaps a giant padlock for a bigger one on a vault door while a small AI robot reaches for the old lock a moment too late."
+  },
+  "sourceIds": [
+    "feeds:d49398c2822e",
+    "hackernews:0d562a004deb",
+    "hackernews:24f263f28eaf",
+    "techmeme:41cc4f74ed08",
+    "techmeme:9ace873b74d5"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 2,
+    "policy": 2,
+    "law": 1,
+    "safety": 3,
+    "society": 3,
+    "planet": 1,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

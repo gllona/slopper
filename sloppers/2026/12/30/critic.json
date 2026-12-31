@@ -1,0 +1,106 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"tag\" (label) was moved -93 px, 0 px to stay inside the safe area",
+          "\"robot\" (robot) was moved -2 px, 0 px to stay inside the artboard",
+          "\"robot\" extends outside the safe area in the final frame (x 819…1077, y 599…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 2,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "The entire right-half of the brief — the padlock swap, vault door, government building, and robot reaching for the keyhole — is missing, leaving a confusing lineup of linked figures and an orphaned \"UPGRADED\" label with nothing to tag; this fails to tell half the joke and does not pass.",
+        "revisionNotes": [
+          "Add the padlock: attach a raw padlock shape (130x160) to the official and attach the UPGRADED tag to that padlock, not floating loose as a bare speech bubble.",
+          "Give the robot a target: reposition its arm/hand to reach toward the padlock's keyhole so it visibly 'just misses' per the brief, instead of standing apart with arms out.",
+          "Reinstate the two-panel split with a vertical divider around x=0.5 so the exec/workers group and the official/padlock/robot group read as two separate locations, per the brief's composition.",
+          "Fix the arm overlap: exec's and official's arms currently touch the smaller worker, making the three read as one linked family; add a 40px+ gap between each figure's limb span.",
+          "Move the robot anchor from x:0.88 to about x:0.82-0.84 and/or reduce scale slightly so it sits fully inside the safe area (lint shows it clipped at x819-1077).",
+          "Scale the worker up from 0.75 to about 0.85-0.9 so it reads as an adult office worker, not a child, and consider adding a second worker for the 'cluster' described in the brief."
+        ]
+      },
+      "average": 2.43,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"exec\" extends outside the safe area in the final frame (x 15…417, y 416…842)",
+          "\"robot\" extends outside the safe area in the final frame (x 814…1051, y 633…860)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The split-panel gag reads at a glance but drops key beats from the brief (no vault door, no visible lock swap, no crossed-out insult, robot not reaching for the keyhole) and has confirmed clipping on the exec and robot; average falls below the bar, so it's not ready to publish.",
+        "revisionNotes": [
+          "Lint flags \"exec\" and \"robot\" extending past the safe area; pull exec's anchor in from x=0.2 or scale to 0.9, and pull robot in from x=0.879 or scale to 0.35 so both sit inside the frame.",
+          "Add the vault door + small flagged building behind \"official\"/\"padlock\" and show the old lock coming off as the new, bigger one goes on — right now there's just one static padlock, so the 'swap the locks' beat from the brief is missing.",
+          "Give \"robot\" a reach pose toward the padlock's keyhole and move it closer to the lock (it's currently arms-out and a full prop-width away), so the 'just missing it' punchline is staged, not just a confused-looking bot standing nearby.",
+          "Show the insult crossing out under the SORRY bubble (e.g. strikethrough text revealed behind it) so the 'flip mid-air' beat reads, instead of only showing the final apology.",
+          "Restyle the \"UPGRADED\" tag as a smaller ribbon/flag shape rather than a rounded speech-bubble, so it doesn't visually rhyme with the SORRY bubble and read as a second line of dialogue.",
+          "The vertical-divider split panel plus lock icon and bubble+tag combo closely echoes several recent sloppers; vary the panel break or prop silhettes for more novelty."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"official\" (human) was moved -4 px, 0 px to stay inside the artboard",
+          "\"official\" extends outside the safe area in the final frame (x 849…1069, y 553…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "The apology-to-workers beat mostly reads, but the padlock-swap/spy-agency half is illegible — the old and new locks blur together, the robot's cheering pose reads as triumph not a near-miss, and REPLACEABLE is nearly erased by the bubble; this needs another pass before publishing.",
+        "revisionNotes": [
+          "The REPLACEABLE label is almost entirely hidden behind the SORRY bubble, with no visible strikethrough — shift the bubble right or scale it down to 0.85 so REPLACEABLE reads in full with its strike line crossing it, or raise the bubble to leave the label clear below.",
+          "There is no visible divider line between the two story beats; add the thin vertical 'raw' line called for in the brief so the apology scene and the padlock-swap scene read as two distinct panels instead of one crowded group.",
+          "The old and new padlocks overlap into one illegible blob on the building — separate them: scale newpadlock to 1.1 and move it to offset [50, 60], keep oldpadlock at opacity 0.55 but offset further left/up (e.g. [-90, 20]) so both silhouettes are distinguishable.",
+          "Robot's 'arms up, surprised' pose reads as cheering, not as 'reaching and just missing the keyhole' — change props to one arm reaching toward oldpadlock's keyhole position, the other arm down, to sell the near-miss beat.",
+          "Official's pointing arm clips the safe area/edge (per lint) and points at empty space — shorten the arm or rotate the pose toward the building/padlock so the gesture has a target and stays inside the safe area.",
+          "Robot is colored maroon/red, not the fluorescent pink the style brief reserves for the SORRY bubble and the robot's reaching hand — recolor the robot body to accent (pink) per the style spec."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    }
+  ]
+}

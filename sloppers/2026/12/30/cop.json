@@ -1,0 +1,17 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase: \"An AI executive called humans replaceable\" — sources quote him calling humans \"stupid\"/using a slur (BBC, Verge) and predicting \"tech will replace them\" (The Times headline), but no source has him using the word \"replaceable\" directly about humans.",
+          "suggestion": "Consider tightening to stay closer to source wording, e.g. 'called humans stupid, then said tech will replace them,' so the claim tracks the quoted material more precisely. Low risk since this paraphrase softens rather than escalates the original claim.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}
