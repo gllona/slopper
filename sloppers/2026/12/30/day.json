@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-30",
+  "number": 92,
+  "mode": "fresh",
+  "motto": "Mocking Words, Warning Signs",
+  "phrase": "A tech boss called people stupid in a leaked recording, then apologized. Elsewhere, AI sensors are learning to warn mountain villages before a glacier collapses.",
+  "phraseAlternatives": [
+    "A tech executive got caught calling humans stupid, then apologized. Elsewhere, AI is quietly learning to warn mountain villages before glaciers collapse.",
+    "One AI company's boss apologized after leaked audio caught him calling people stupid. Another AI system is learning to warn mountain villages minutes before a glacier collapses.",
+    "A tech boss privately called people stupid, then said sorry for the leaked recording. Meanwhile, AI sensors are being tested to warn mountain villages before a glacier collapses."
+  ],
+  "alt": "Split scene. Left: a smiling spokesperson stands behind a lectern beside a small SORRY sign, while a jagged speech bubble reading STUPID hovers above two people wincing in their seats, its tail trailing back toward the lectern. A thin vertical line divides it from the right side, where a small robot sensor on a mountain ridge rings a bell above sleeping rooftops on open ground below.",
+  "artType": "static",
+  "style": "riso-duotone",
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 1,
+    "law": 1,
+    "safety": 2,
+    "society": 3,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 0
+  },
+  "storylines": [
+    "meta-ai-chief-leaked-comments",
+    "google-gemini-code-theft-fbi",
+    "ai-glacier-disaster-warning",
+    "nvidia-neocloud-financing-squeeze",
+    "ai-music-listener-crash"
+  ],
+  "topStories": [
+    {
+      "title": "A Tech Company's AI Chief Privately Doubts The Hype, Leaked Insults Surface",
+      "itemIds": [
+        "feeds:d49398c2822e",
+        "feeds:307960b2b700",
+        "hackernews:24f263f28eaf",
+        "hackernews:0d562a004deb"
+      ],
+      "dimensions": [
+        "society",
+        "labor",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "meta-ai-chief-leaked-comments"
+    },
+    {
+      "title": "A Model Maker's Code Is Stolen; FBI Investigates The Breach",
+      "itemIds": [
+        "feeds:db46be93d487",
+        "feeds:47d99cf8aac4"
+      ],
+      "dimensions": [
+        "safety",
+        "industry",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-gemini-code-theft-fbi"
+    },
+    {
+      "title": "AI Joins The Race To Warn Mountain Villages Before Glaciers Collapse",
+      "itemIds": [
+        "feeds:bde47f0af93a"
+      ],
+      "dimensions": [
+        "planet",
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-glacier-disaster-warning"
+    },
+    {
+      "title": "A Chipmaker's Financing Boom Leaves AI Cloud Startups On Shaky Ground",
+      "itemIds": [
+        "feeds:990b5c8c6014"
+      ],
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "nvidia-neocloud-financing-squeeze"
+    },
+    {
+      "title": "Streaming's Biggest AI Music Acts Lose Most Of Their Listeners",
+      "itemIds": [
+        "hackernews:ff4476206bc5"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-music-listener-crash"
+    }
+  ],
+  "brief": {
+    "concept": "A split scene contrasts a smiling company spokesperson whose podium leaks a cruel word at a row of wincing people with a small AI sensor on a mountain ridge ringing a bell to wake a sleeping village before disaster.",
+    "metaphor": "The same technology that lets a company leak an insult through its own polished PR can also ring a warning bell in time to save a village.",
+    "cast": [
+      {
+        "who": "a company spokesperson standing at a podium, smiling",
+        "kind": "person"
+      },
+      {
+        "who": "a jagged speech bubble leaking out from behind the podium, aimed at a row of seated humans",
+        "kind": "object"
+      },
+      {
+        "who": "a row of human figures wincing in their seats",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI sensor blinking on a mountain ridge, ringing a bell above a sleeping village",
+        "kind": "ai"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split scene divided by a thin vertical line. Left half: a smiling spokesperson at a podium with a small sign reading SORRY nearby, a jagged speech bubble sneaking out from behind to needle a row of wincing seated humans. Right half: a quiet mountain ridge with a small blinking AI sensor and a bell, a sleeping village of simple rooftop shapes below. Keep each half to 2 main shapes, thick duotone outlines, minimal text.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a smiling spokesperson at a podium with a jagged speech bubble insulting a row of wincing people, beside a small sign reading SORRY. On the right, a small AI sensor on a mountain ridge rings a bell above a quiet sleeping village."
+  },
+  "sources": [
+    {
+      "id": "feeds:d49398c2822e",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "feeds",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-30T15:32:19.000Z"
+    },
+    {
+      "id": "hackernews:24f263f28eaf",
+      "title": "Meta's AI chief called humans 'stupid'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "hackernews",
+      "publisher": "theverge.com",
+      "publishedAt": "2026-12-30T00:15:49.000Z"
+    },
+    {
+      "id": "hackernews:0d562a004deb",
+      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "source": "hackernews",
+      "publisher": "thetimes.com",
+      "publishedAt": "2026-12-30T22:32:15.000Z"
+    },
+    {
+      "id": "feeds:307960b2b700",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "feeds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "id": "feeds:bde47f0af93a",
+      "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+      "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "source": "feeds",
+      "publisher": "Rest of World",
+      "publishedAt": "2026-12-30T11:00:00.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.29,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2026-12-31T15:42:19.525Z"
+}

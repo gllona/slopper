@@ -1,0 +1,99 @@
+{
+  "passed": false,
+  "bestIteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"insult-bubble\" (speech-bubble) was moved 6 px, 0 px to stay inside the safe area",
+          "\"spokesperson\" extends outside the safe area in the final frame (x 48…254, y 416…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Fails: the cast and palette are consistent, but a missing SORRY sign, an unreadable podium, a safe-area overflow, a floating bell, and a composition that barely separates the two halves push this below the bar, and it leans on the same blue/cream split-panel look as recent sloppers.",
+        "revisionNotes": [
+          "Add the 'SORRY' sign called for in the brief near the podium — it's missing entirely, so the apology half of the joke doesn't read.",
+          "Re-anchor 'spokesperson' upward/scale to ~0.9 so it sits fully inside the safe margin; lint flags it extending to y=842, risking crop on some displays.",
+          "Redraw the podium as a lectern the figure stands behind (front panel at chest height), not a pedestal/riser the figure stands on top of — currently reads as a stool.",
+          "Reposition 'insult-bubble' so its tail visibly leaks from behind the podium toward the wincing person, and add a second seated 'wincing' human so it reads as the brief's 'row of people', not a one-on-one chat.",
+          "Attach 'bell' flush to the robot's antenna (no floating gap) and strengthen the left/right separation (a visible thin vertical rule) so the insult scene and mountain scene don't read as one continuous backdrop.",
+          "Scale 'village' up and move it fully onto open ground beside the mountain, not crammed into the bottom-right corner — the rooftops are too small to register as a sleeping village."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "Fails: the metaphor is undercut by a missing bell prop, an oversized robot that reads as a mascot rather than a small warning sensor, and a podium that visually merges into the spokesperson's body like a robe — average lands below the 3.5 bar even though no single score is below 2.",
+        "revisionNotes": [
+          "Rebuild the bell prop near the mountain top: it's absent from the render entirely, leaving a gap where the 'warning' beat should be — give it a visible ink outline so it reads against the background.",
+          "Rescale ai-sensor down (it's currently rendering far larger than the spokesperson and dominating the right panel) to around 0.5-0.6 so it reads as a small sensor on the ridge, not a giant mascot floating above the mountain.",
+          "Detach the podium from the spokesperson: the white trapezoid currently merges into the figure's body like a robe/cassock, miscasting them as clergy or a judge instead of a PR spokesperson at a lectern — offset it clearly in front of the legs as its own furniture shape.",
+          "Re-anchor the STUPID speech-bubble tail toward the podium/spokesperson's mouth; right now it points into empty space to the lower-left and reads as disconnected from any speaker.",
+          "Give the AI sensor a more alert/urgent expression or glowing antenna instead of the same happy smile as the spokesperson, so the two halves' moods contrast instead of mirroring each other.",
+          "The straight vertical-divider split is a repeated composition in recent sloppers; try an offset divider or diagonal seam next time for freshness."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 4,
+          "polish": 3,
+          "novelty": 2,
+          "kindness": 4
+        },
+        "verdict": "Fails: the cast and palette are solid and kind, but the top two-thirds of the square sit empty while every element crowds the bottom edge, the insult bubble doesn't aim at the wincing row, the SORRY sign text clips, and the split-divider human-vs-robot layout repeats too many recent compositions.",
+        "revisionNotes": [
+          "Fill the large empty top two-thirds of the canvas: raise spokesperson/podium/wincing-people group's y anchor from 0.8 toward ~0.55-0.6 and increase scale slightly so the left half doesn't read as empty.",
+          "Aim the insult-bubble at the wincing row: currently it floats above-left of the spokesperson with its tail pointing away from everyone. Reposition tail toward wincing-person-1/2 (bottom-right of bubble) so the 'STUPID' is clearly hurled at them, matching the brief's 'needling' beat.",
+          "Fix the SORRY sign: its text clips against the sign border/bullet at scale 0.55. Bump sign scale to ~0.7 and adjust offset so 'SORRY' reads cleanly.",
+          "Scale up wincing-person-1 and wincing-person-2 from 0.35 to ~0.45-0.5; at the current size their worried expressions are nearly illegible and they read as background props rather than cast.",
+          "Right half also crowds the bottom-right corner (mountain, robot, bell, village); raise the mountain-ridge group's y anchor and scale it up ~1.1 to better occupy the right half and balance against the left.",
+          "The straight diagonal divider + human-vs-robot split is a recurring template in recent sloppers; next pass try a different compositional seam (arc, blended single scene, or off-center split) to keep novelty fresh."
+        ]
+      },
+      "average": 3.14,
+      "passed": false
+    }
+  ]
+}

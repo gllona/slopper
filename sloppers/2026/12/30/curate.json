@@ -1,0 +1,205 @@
+{
+  "topStories": [
+    {
+      "title": "A Tech Company's AI Chief Privately Doubts The Hype, Leaked Insults Surface",
+      "itemIds": [
+        "feeds:d49398c2822e",
+        "feeds:307960b2b700",
+        "hackernews:24f263f28eaf",
+        "hackernews:0d562a004deb"
+      ],
+      "dimensions": [
+        "society",
+        "labor",
+        "industry"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "meta-ai-chief-leaked-comments"
+    },
+    {
+      "title": "A Model Maker's Code Is Stolen; FBI Investigates The Breach",
+      "itemIds": [
+        "feeds:db46be93d487",
+        "feeds:47d99cf8aac4"
+      ],
+      "dimensions": [
+        "safety",
+        "industry",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "google-gemini-code-theft-fbi"
+    },
+    {
+      "title": "AI Joins The Race To Warn Mountain Villages Before Glaciers Collapse",
+      "itemIds": [
+        "feeds:bde47f0af93a"
+      ],
+      "dimensions": [
+        "planet",
+        "society",
+        "policy"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-glacier-disaster-warning"
+    },
+    {
+      "title": "A Chipmaker's Financing Boom Leaves AI Cloud Startups On Shaky Ground",
+      "itemIds": [
+        "feeds:990b5c8c6014"
+      ],
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 1,
+      "storyline": "nvidia-neocloud-financing-squeeze"
+    },
+    {
+      "title": "Streaming's Biggest AI Music Acts Lose Most Of Their Listeners",
+      "itemIds": [
+        "hackernews:ff4476206bc5"
+      ],
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 1,
+      "breadth": 1,
+      "storyline": "ai-music-listener-crash"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "meta-ai-chief-leaked-comments",
+      "title": "A Tech Company's AI Chief Privately Doubts The Hype, Leaked Insults Surface",
+      "dimensions": [
+        "society",
+        "labor",
+        "industry"
+      ],
+      "motifs": [
+        "a spokesperson smiling while a hidden speech bubble tells another story",
+        "a leaked recording spilling from a sealed envelope onto a tidy press release",
+        "a row of seated humans wincing as a cruel word echoes above them"
+      ]
+    },
+    {
+      "id": "google-gemini-code-theft-fbi",
+      "title": "A Model Maker's Code Is Stolen; Investigators Are Called In",
+      "dimensions": [
+        "safety",
+        "industry",
+        "policy"
+      ],
+      "motifs": [
+        "a cracked vault door with model code spilling out like scattered cards",
+        "a magnifying glass hovering over an empty server slot",
+        "a calendar with a holiday ornament beside a broken padlock"
+      ]
+    },
+    {
+      "id": "ai-glacier-disaster-warning",
+      "title": "AI Joins The Race To Warn Mountain Villages Before Glaciers Collapse",
+      "dimensions": [
+        "planet",
+        "society",
+        "policy"
+      ],
+      "motifs": [
+        "a small AI sensor blinking on a mountainside above a sleeping village",
+        "a warning bell ringing before a wall of meltwater reaches a valley",
+        "an elder's hand and a glowing sensor screen pointing at the same ridge"
+      ]
+    },
+    {
+      "id": "nvidia-neocloud-financing-squeeze",
+      "title": "A Chipmaker's Financing Boom Leaves AI Cloud Startups On Shaky Ground",
+      "dimensions": [
+        "industry",
+        "planet"
+      ],
+      "motifs": [
+        "a tall chip tower holding up smaller buildings on one thin cable",
+        "a row of server racks standing on a financial tightrope"
+      ]
+    },
+    {
+      "id": "ai-music-listener-crash",
+      "title": "Streaming's Biggest AI Music Acts Lose Most Of Their Listeners",
+      "dimensions": [
+        "society",
+        "industry"
+      ],
+      "motifs": [
+        "a music chart bar shrinking beside a small robot musician with a guitar",
+        "an audience of empty seats facing a glowing robot microphone"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The leaked-comments story scores novelty 3 × magnitude 2 × breadth 2 = 12, clearing the fresh threshold of 8, so today's slopper stands on its own rather than following up on Dec 28's courts-and-clinics theme.",
+  "motto": "Mocking Words, Warning Signs",
+  "phrase": "A tech boss called people stupid in a leaked recording, then apologized. Elsewhere, AI sensors are learning to warn mountain villages before a glacier collapses.",
+  "phraseAlternatives": [
+    "A tech executive got caught calling humans stupid, then apologized. Elsewhere, AI is quietly learning to warn mountain villages before glaciers collapse.",
+    "One AI company's boss apologized after leaked audio caught him calling people stupid. Another AI system is learning to warn mountain villages minutes before a glacier collapses.",
+    "A tech boss privately called people stupid, then said sorry for the leaked recording. Meanwhile, AI sensors are being tested to warn mountain villages before a glacier collapses."
+  ],
+  "brief": {
+    "concept": "A split scene contrasts a smiling company spokesperson whose podium leaks a cruel word at a row of wincing people with a small AI sensor on a mountain ridge ringing a bell to wake a sleeping village before disaster.",
+    "metaphor": "The same technology that lets a company leak an insult through its own polished PR can also ring a warning bell in time to save a village.",
+    "cast": [
+      {
+        "who": "a company spokesperson standing at a podium, smiling",
+        "kind": "person"
+      },
+      {
+        "who": "a jagged speech bubble leaking out from behind the podium, aimed at a row of seated humans",
+        "kind": "object"
+      },
+      {
+        "who": "a row of human figures wincing in their seats",
+        "kind": "person"
+      },
+      {
+        "who": "a small AI sensor blinking on a mountain ridge, ringing a bell above a sleeping village",
+        "kind": "ai"
+      }
+    ],
+    "style": "riso-duotone",
+    "composition": "Split scene divided by a thin vertical line. Left half: a smiling spokesperson at a podium with a small sign reading SORRY nearby, a jagged speech bubble sneaking out from behind to needle a row of wincing seated humans. Right half: a quiet mountain ridge with a small blinking AI sensor and a bell, a sleeping village of simple rooftop shapes below. Keep each half to 2 main shapes, thick duotone outlines, minimal text.",
+    "artType": "static",
+    "alt": "A split illustration: on the left, a smiling spokesperson at a podium with a jagged speech bubble insulting a row of wincing people, beside a small sign reading SORRY. On the right, a small AI sensor on a mountain ridge rings a bell above a quiet sleeping village."
+  },
+  "sourceIds": [
+    "feeds:d49398c2822e",
+    "hackernews:24f263f28eaf",
+    "hackernews:0d562a004deb",
+    "feeds:307960b2b700",
+    "feeds:bde47f0af93a"
+  ],
+  "dimensions": {
+    "capabilities": 1,
+    "industry": 3,
+    "labor": 1,
+    "policy": 1,
+    "law": 1,
+    "safety": 2,
+    "society": 3,
+    "planet": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 0
+  }
+}
