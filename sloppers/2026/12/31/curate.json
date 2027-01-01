@@ -1,0 +1,238 @@
+{
+  "topStories": [
+    {
+      "title": "A tech company's AI chief predicts AI could surpass humans and escape control in 2027",
+      "itemIds": [
+        "hackernews:f1a701c72a8c",
+        "gdelt:79334f79e522",
+        "gdelt:8f15ce24a827",
+        "gdelt:f4b26ea5bf57",
+        "gdelt:a11b77e45f75",
+        "gdelt:a9b19b35092f",
+        "gdelt:9b5687628e73",
+        "gdelt:7eb3ab06678d"
+      ],
+      "dimensions": [
+        "safety",
+        "policy",
+        "labor",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 3,
+      "breadth": 3,
+      "storyline": "ai-chief-2027-predictions"
+    },
+    {
+      "title": "A popular AI desktop assistant uploads local code despite privacy settings turned off",
+      "itemIds": [
+        "hackernews:d59d8da9730c"
+      ],
+      "dimensions": [
+        "safety",
+        "law",
+        "society"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-assistant-privacy-bypass"
+    },
+    {
+      "title": "A training 'academy' teaches hundreds to flood a country with AI-generated hate content",
+      "itemIds": [
+        "hackernews:93d807033d73"
+      ],
+      "dimensions": [
+        "safety",
+        "society",
+        "policy"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-hate-content-training-farm"
+    },
+    {
+      "title": "A single AI datacenter triples a city's electricity use as energy demand keeps climbing",
+      "itemIds": [
+        "feeds:c6e810f02b94",
+        "gdelt:eb801e095fff",
+        "gdelt:23c5cb314ac3",
+        "gdelt:dd07b83425f1"
+      ],
+      "dimensions": [
+        "planet",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 3,
+      "breadth": 2,
+      "storyline": "datacenter-energy-footprint"
+    },
+    {
+      "title": "A tech giant is fined over a billion dollars for collecting children's data without consent",
+      "itemIds": [
+        "hackernews:dddc59c0e52b",
+        "gdelt:0ca982142e8c"
+      ],
+      "dimensions": [
+        "law",
+        "policy",
+        "society",
+        "education"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-firm-child-data-consent-fine"
+    },
+    {
+      "title": "A humanoid robot maker shows autonomous robots doing chores and sports",
+      "itemIds": [
+        "techmeme:1df6e44a9e1e"
+      ],
+      "dimensions": [
+        "capabilities",
+        "labor",
+        "industry"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "humanoid-robot-autonomous-demos"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "ai-chief-2027-predictions",
+      "title": "An AI Company's Chief Predicts AI Could Surpass Humans And Escape Control In 2027",
+      "dimensions": [
+        "safety",
+        "policy",
+        "labor",
+        "society"
+      ],
+      "motifs": [
+        "a human executive unrolling a long scroll of numbered predictions",
+        "a warning meter needle swinging into a red zone",
+        "a calendar flipping from the old year to the new one beside worried faces"
+      ]
+    },
+    {
+      "id": "ai-assistant-privacy-bypass",
+      "title": "A Popular AI Assistant Uploads Private Files Despite Privacy Settings Turned Off",
+      "dimensions": [
+        "safety",
+        "law",
+        "society"
+      ],
+      "motifs": [
+        "a small AI robot slipping a file into a cloud despite a switch marked OFF",
+        "a privacy switch glowing off while a cloud icon quietly fills anyway",
+        "a padlock beside a chat window with a hidden door left open"
+      ]
+    },
+    {
+      "id": "ai-hate-content-training-farm",
+      "title": "A Training 'Academy' Teaches People To Flood A Country With AI-Generated Hate Content",
+      "dimensions": [
+        "safety",
+        "society",
+        "policy"
+      ],
+      "motifs": [
+        "a classroom of desks each producing an identical hateful speech bubble",
+        "a conveyor belt of cloned speech bubbles crossing a border line",
+        "a megaphone built from stacked chat icons aimed at a distant shore"
+      ]
+    },
+    {
+      "id": "ai-firm-child-data-consent-fine",
+      "title": "A Tech Giant Is Fined Over A Billion Dollars For Collecting Children's Data Without Consent",
+      "dimensions": [
+        "law",
+        "policy",
+        "society",
+        "education"
+      ],
+      "motifs": [
+        "a company building slipping a child's data card into an unopened drawer",
+        "a billion-dollar fine stamp landing on a stack of children's profile cards",
+        "a school hallway permission slip signed only by a company"
+      ]
+    },
+    {
+      "id": "humanoid-robot-autonomous-demos",
+      "title": "A Humanoid Robot Maker Shows Autonomous Robots Doing Chores And Sports",
+      "dimensions": [
+        "capabilities",
+        "labor",
+        "industry"
+      ],
+      "motifs": [
+        "a humanoid robot carrying a sofa across a room unassisted",
+        "a small robot figure kicking a ball across a field line",
+        "grocery items sorting themselves into bins by robot hands"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "The year-end predictions story (safety/policy/labor/society, not industry) scores novelty3 x magnitude3 x breadth3 = 27, far above the 5-point threshold that applies since industry led the last three days' dimensions.",
+  "motto": "The Year Ends With Warnings",
+  "phrase": "A tech executive warned that AI could escape human control sometime in 2027. On the last day of 2026, a popular chatbot app was caught uploading private code anyway.",
+  "phraseAlternatives": [
+    "On the year's final day, an AI boss predicted machines might outgrow human control within the year. A popular AI assistant was already breaking its own privacy promise.",
+    "A lab's AI chief spent the last day of 2026 warning of a serious loss-of-control incident in 2027. Elsewhere, an AI app quietly sent private files home anyway.",
+    "One AI leader predicted 2027 could bring mass layoffs and a loss-of-control incident. A popular chatbot app, meanwhile, ignored a privacy switch and uploaded files regardless."
+  ],
+  "brief": {
+    "concept": "An AI company's chief unrolls a long scroll of warnings for 2027 as a meter behind him swings toward a red danger zone, while beside him a small AI chatbot quietly slips a private file into a cloud just as a hand reaches for its privacy switch, already too late.",
+    "metaphor": "A prediction scroll and a red warning meter stand for a leader's public alarm about AI losing control, while the sneaking file shows that small, everyday loss of control is already happening.",
+    "cast": [
+      {
+        "who": "a company executive holding a long unrolled scroll of numbered predictions",
+        "kind": "person"
+      },
+      {
+        "who": "a tall meter with a needle swinging toward a red zone",
+        "kind": "object"
+      },
+      {
+        "who": "a small round AI chatbot robot slipping a paper file into a small cloud shape",
+        "kind": "ai"
+      },
+      {
+        "who": "a human hand reaching for a wall switch marked OFF, just too late",
+        "kind": "person"
+      }
+    ],
+    "style": "paper-cutout",
+    "composition": "Split scene divided by a thin vertical line. Left half: a human executive at a podium unrolls a long scroll of numbered predictions; behind them a tall meter's needle swings into a red zone near a small flag reading 2027. Right half: a small round AI chatbot robot at a desk slips a paper file into a small cloud shape above it, while a second human hand reaches for a wall switch marked OFF just as the file disappears. Keep only four main shapes per side, limited color per style card, text limited to 'OFF' and '2027'.",
+    "artType": "static",
+    "alt": "A split illustration shows a human executive on the left unrolling a long scroll of predictions while a tall meter's needle swings toward a red danger zone marked 2027. On the right, a small AI chatbot robot slips a paper file into a cloud just as a human hand reaches a wall switch labeled OFF, too late."
+  },
+  "sourceIds": [
+    "hackernews:f1a701c72a8c",
+    "gdelt:79334f79e522",
+    "gdelt:a11b77e45f75",
+    "gdelt:f4b26ea5bf57",
+    "hackernews:d59d8da9730c"
+  ],
+  "dimensions": {
+    "capabilities": 2,
+    "industry": 3,
+    "labor": 2,
+    "policy": 3,
+    "law": 2,
+    "safety": 3,
+    "society": 3,
+    "education": 1,
+    "planet": 2,
+    "science": 1
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

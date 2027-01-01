@@ -1,0 +1,17 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "Phrase: \"a popular chatbot app was caught uploading private code anyway\" vs source title \"ChatGPT Desktop uploads local code with training and analytics off\"",
+          "suggestion": "Replace 'private code' with 'local code' (or 'code from people's computers') to track the source wording more closely and avoid implying an intent-to-conceal angle not in the source.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "harness": "0.2.0",
+  "style": "paper-cutout",
+  "background": {
+    "type": "split",
+    "horizon": 0.72
+  },
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 960
+      },
+      "svg": "<rect x='0' y='0' width='10' height='960' class='r-ink'/>"
+    },
+    {
+      "id": "gauge",
+      "component": "meter",
+      "at": {
+        "x": 0.247,
+        "y": 0.5
+      },
+      "scale": 1.3,
+      "props": {
+        "kind": "thermometer",
+        "level": 0.88,
+        "color": "accent"
+      }
+    },
+    {
+      "id": "podium",
+      "component": "raw",
+      "attachTo": "exec",
+      "side": "bottom",
+      "offset": [
+        15,
+        -25
+      ],
+      "scale": 1,
+      "props": {
+        "width": 220,
+        "height": 180
+      },
+      "svg": "<path d='M50 8 H170 L198 170 H22 Z' class='r-body-alt'/><rect x='40' y='0' width='140' height='24' rx='8' class='r-paper'/><rect x='76' y='58' width='68' height='12' class='r-shade'/>"
+    },
+    {
+      "id": "exec",
+      "component": "human",
+      "at": "ground",
+      "offset": [
+        -370,
+        0
+      ],
+      "scale": 1,
+      "props": {
+        "mood": "worried",
+        "pose": "stand",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "scroll",
+      "component": "raw",
+      "attachTo": "exec",
+      "side": "right",
+      "offset": [
+        162,
+        -82
+      ],
+      "scale": 1,
+      "props": {
+        "width": 140,
+        "height": 300
+      },
+      "svg": "<rect x='10' y='0' width='120' height='300' rx='10' class='r-paper'/><circle cx='70' cy='30' r='26' class='r-accent'/><rect x='30' y='80' width='80' height='10' class='r-shade'/><rect x='30' y='110' width='80' height='10' class='r-shade'/><rect x='30' y='140' width='80' height='10' class='r-shade'/><rect x='30' y='170' width='60' height='10' class='r-shade'/><rect x='30' y='200' width='80' height='10' class='r-shade'/>"
+    },
+    {
+      "id": "year",
+      "component": "label",
+      "attachTo": "gauge",
+      "side": "top",
+      "offset": [
+        0,
+        -55
+      ],
+      "scale": 1,
+      "props": {
+        "text": "2027",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "bot1",
+      "component": "robot",
+      "at": "ground",
+      "offset": [
+        194,
+        0
+      ],
+      "scale": 0.62,
+      "props": {
+        "mood": "happy",
+        "arms": "up",
+        "color": "body"
+      }
+    },
+    {
+      "id": "cloud1",
+      "component": "cloud",
+      "at": {
+        "x": 0.7,
+        "y": 0.24
+      },
+      "scale": 1,
+      "props": {
+        "mood": "neutral",
+        "size": "sm"
+      }
+    },
+    {
+      "id": "file1",
+      "component": "raw",
+      "attachTo": "bot1",
+      "side": "top",
+      "offset": [
+        10,
+        -80
+      ],
+      "scale": 1,
+      "props": {
+        "width": 90,
+        "height": 60
+      },
+      "svg": "<rect x='8' y='10' width='74' height='44' rx='7' class='r-paper'/><rect x='20' y='2' width='40' height='16' rx='5' class='r-accent-2'/><rect x='18' y='30' width='50' height='7' class='r-shade'/><rect x='18' y='42' width='36' height='7' class='r-shade'/>"
+    },
+    {
+      "id": "switchhand",
+      "component": "raw",
+      "at": {
+        "x": 0.861,
+        "y": 0.463
+      },
+      "scale": 0.8,
+      "props": {
+        "width": 170,
+        "height": 140
+      },
+      "svg": "<rect x='15' y='5' width='70' height='130' rx='14' class='r-paper'/><rect x='38' y='45' width='24' height='50' rx='10' class='r-accent'/><rect x='95' y='58' width='55' height='28' rx='14' class='r-body-alt'/><circle cx='150' cy='50' r='11' class='r-body-alt'/><circle cx='155' cy='64' r='11' class='r-body-alt'/><circle cx='150' cy='78' r='11' class='r-body-alt'/>"
+    },
+    {
+      "id": "offlabel",
+      "component": "label",
+      "attachTo": "switchhand",
+      "side": "top",
+      "offset": [
+        0,
+        -45
+      ],
+      "scale": 1,
+      "props": {
+        "text": "OFF",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A split paper-cutout scene. On the left, a worried executive stands at a podium unrolling a long scroll of predictions beside a tall red meter tagged 2027. On the right, a small robot slips a paper file into a cloud above its head while a hand reaches a wall switch labeled OFF, clearly too late, with a thin line dividing the two stories."
+}

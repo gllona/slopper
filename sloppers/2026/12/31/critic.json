@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "bestIteration": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 4
+        },
+        "verdict": "The paper-cutout style and cast are fine, but the punchline is missing (no hand/OFF switch, no visible scroll, cloud disconnected from the robot's hand) and the center of the frame is a cluttered overlap that obscures the '2027' label — this doesn't read as the intended joke and should not publish as is.",
+        "revisionNotes": [
+          "Add the human hand reaching for the OFF switch next to the robot — it's the 'too late' punchline and is currently missing entirely, so the joke of being caught anyway doesn't land.",
+          "Separate the cluster in the center: move the '2027' tag fully clear of the exec's arm (offset it up and right) so the text isn't cut off/overlapped and reads as a whole number.",
+          "Show the scroll explicitly in the exec's hands (raw paper shape with visible rolled ends) at left-third — it's specified in the brief but not legible in the frame.",
+          "Connect cloud1 and file1 visually: bring the cloud down closer to bot1's raised hand (reduce the vertical gap) so the file appears to be slipping into it, not floating disconnected near the top of the canvas.",
+          "Clean up the loose dots/card shapes by the robot's lower arm; they read as stray debris rather than a deliberate prop — consolidate into one clear file/paper component.",
+          "Use the empty lower two-thirds of the frame: bring exec, gauge, and robot up and add ground props (podium, desk) so the composition isn't just flat color bands under a crowded top strip."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"switchhand\" (raw) was moved -18 px, 0 px to stay inside the artboard",
+          "\"offlabel\" (label) was moved -42 px, 0 px to stay inside the safe area",
+          "\"switchhand\" extends outside the safe area in the final frame (x 921…1072, y 382…512)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 2,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 2,
+          "novelty": 3,
+          "kindness": 5
+        },
+        "verdict": "Fails: the split-scene concept loses its dividing line and the two halves collide — the scroll overlaps the robot's arm, the '2027' tag is half-hidden, the file never becomes visible against the cloud, and the switch hand is clipped outside the safe area, so the key 'too late' beat doesn't read.",
+        "revisionNotes": [
+          "Add the brief's thin vertical divider line down the center; without it the two storylines (public scroll/meter vs. quiet cloud leak) visually merge into one cluttered scene.",
+          "Reposition 'scroll' (attachTo exec, side right) further away from bot1 — its rolled ends and the '2027' tag currently land on top of the robot's raised arm and are unreadable.",
+          "Pull 'file1' forward or offset it further below cloud1 so it is actually visible — right now it's fully hidden behind the cloud/robot merge, losing the 'slips file into cloud' beat the joke depends on.",
+          "Shrink cloud1 or raise its offset so it sits clearly above bot1's head instead of reading as the robot's head itself.",
+          "Move 'switchhand' left and/or scale it down to ~1.1; lint confirms it clips the safe area (x 921-1072) and the hand/fingers are cut off at the canvas edge, breaking the 'just too late' gesture.",
+          "Trim total element count toward the brief's 3-4 per side (podium+scroll+exec+meter / desk+bot+cloud+file+switch is crowding past that) to give the two beats breathing room."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 3,
+          "novelty": 4,
+          "kindness": 5
+        },
+        "verdict": "Casting and palette are solid and the metaphor holds together conceptually, but several props (the floating scroll, the happy-not-sneaky robot, the disconnected file/cloud, the ambiguous switch-hand) don't visually enact the actions the brief describes, so the joke needs a second look rather than landing instantly — it passes, but only just.",
+        "revisionNotes": [
+          "Anchor 'scroll' to exec's hands/grip instead of floating beside the divider, so he's visibly unrolling it rather than standing next to an unrelated paper column.",
+          "Change bot1's props from mood 'happy'/arms 'up' to something sneakier (mood 'sly' or 'focused', arms 'down' or 'reach') so the file-slipping reads as covert, not a celebration.",
+          "Overlap file1 into cloud1's lower edge (reduce the -80 offset) so the file visibly enters the cloud instead of floating in a gap above the robot.",
+          "Redesign the switchhand raw shape with a clearer thumb/finger silhouette — right now it reads as an abstract blob next to a pill shape, not a hand reaching for a switch.",
+          "Nudge gauge scale down slightly or shift offset right so the thermometer bulb stops overlapping exec's arm/glove.",
+          "Try a non-divided composition next round; several recent pieces already use a vertical split line, so this layout choice repeats a recent device."
+        ]
+      },
+      "average": 3.71,
+      "passed": true
+    }
+  ]
+}
