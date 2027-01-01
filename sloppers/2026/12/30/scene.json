@@ -1,0 +1,169 @@
+{
+  "harness": "0.2.0",
+  "style": "riso-duotone",
+  "background": {},
+  "elements": [
+    {
+      "id": "divider",
+      "component": "raw",
+      "at": {
+        "x": 0.685,
+        "y": 0.5
+      },
+      "scale": 1,
+      "props": {
+        "width": 10,
+        "height": 940
+      },
+      "svg": "<line class=\"r-line\" x1=\"5\" y1=\"0\" x2=\"5\" y2=\"940\"/>"
+    },
+    {
+      "id": "spokesperson",
+      "component": "human",
+      "at": {
+        "x": 0.15,
+        "y": 0.78
+      },
+      "scale": 0.88,
+      "props": {
+        "mood": "happy",
+        "pose": "stand",
+        "color": "body",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "podium",
+      "component": "raw",
+      "attachTo": "spokesperson",
+      "side": "bottom",
+      "offset": [
+        0,
+        -244
+      ],
+      "scale": 1,
+      "props": {
+        "width": 160,
+        "height": 210
+      },
+      "svg": "<path class=\"r-paper\" d=\"M25 0 L135 0 L160 210 L0 210 Z\"/><line class=\"r-thin\" x1=\"18\" y1=\"34\" x2=\"142\" y2=\"34\"/><line class=\"r-thin\" x1=\"80\" y1=\"34\" x2=\"80\" y2=\"210\"/>"
+    },
+    {
+      "id": "insult-bubble",
+      "component": "speech-bubble",
+      "at": {
+        "x": 0.2,
+        "y": 0.24
+      },
+      "scale": 1,
+      "props": {
+        "text": "STUPID",
+        "kind": "shout",
+        "tail": "bottom-left",
+        "size": "md"
+      }
+    },
+    {
+      "id": "sorry-sign",
+      "component": "label",
+      "at": {
+        "x": 0.344,
+        "y": 0.706
+      },
+      "scale": 1,
+      "props": {
+        "text": "SORRY",
+        "size": "md",
+        "kind": "sign",
+        "color": "text"
+      }
+    },
+    {
+      "id": "wincing-person-1",
+      "component": "human",
+      "at": {
+        "x": 0.511,
+        "y": 0.78
+      },
+      "scale": 0.5,
+      "props": {
+        "mood": "worried",
+        "pose": "sit",
+        "color": "body",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "wincing-person-2",
+      "component": "human",
+      "at": {
+        "x": 0.62,
+        "y": 0.78
+      },
+      "scale": 0.5,
+      "props": {
+        "mood": "worried",
+        "pose": "sit",
+        "color": "body",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "mountain-ridge",
+      "component": "raw",
+      "at": {
+        "x": 0.819,
+        "y": 0.678
+      },
+      "scale": 0.85,
+      "props": {
+        "width": 300,
+        "height": 260
+      },
+      "svg": "<path class=\"r-body\" d=\"M0 260 L70 80 L110 160 L160 40 L210 150 L260 90 L300 260 Z\"/><path class=\"r-paper\" d=\"M160 40 L182 72 L138 72 Z\"/>"
+    },
+    {
+      "id": "ai-sensor",
+      "component": "robot",
+      "at": {
+        "x": 0.819,
+        "y": 0.575
+      },
+      "scale": 0.6,
+      "props": {
+        "mood": "proud",
+        "color": "accent",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bell",
+      "component": "raw",
+      "at": {
+        "x": 0.819,
+        "y": 0.298
+      },
+      "scale": 1,
+      "props": {
+        "width": 70,
+        "height": 70
+      },
+      "svg": "<path class=\"r-accent\" d=\"M35 6 C50 6 58 22 58 38 L62 54 L8 54 L12 38 C12 22 20 6 35 6 Z\"/><circle class=\"r-ink\" cx=\"35\" cy=\"60\" r=\"6\"/>"
+    },
+    {
+      "id": "village",
+      "component": "raw",
+      "at": {
+        "x": 0.819,
+        "y": 0.873
+      },
+      "scale": 0.95,
+      "props": {
+        "width": 260,
+        "height": 130
+      },
+      "svg": "<rect class=\"r-body-alt\" x=\"10\" y=\"80\" width=\"70\" height=\"50\"/><path class=\"r-ink\" d=\"M10 80 L45 30 L80 80 Z\"/><rect class=\"r-body-alt\" x=\"100\" y=\"85\" width=\"70\" height=\"45\"/><path class=\"r-ink\" d=\"M100 85 L135 35 L170 85 Z\"/><rect class=\"r-body-alt\" x=\"190\" y=\"90\" width=\"65\" height=\"40\"/><path class=\"r-ink\" d=\"M190 90 L222 45 L255 90 Z\"/>"
+    }
+  ],
+  "alt": "Split scene. Left: a smiling spokesperson stands behind a lectern beside a small SORRY sign, while a jagged speech bubble reading STUPID hovers above two people wincing in their seats, its tail trailing back toward the lectern. A thin vertical line divides it from the right side, where a small robot sensor on a mountain ridge rings a bell above sleeping rooftops on open ground below."
+}
