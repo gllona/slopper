@@ -1,0 +1,665 @@
+{
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-02T11:08:14.228Z",
+  "sources": [
+    {
+      "source": "feeds",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "techmeme",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "count": 22
+    },
+    {
+      "source": "gdelt",
+      "ok": false,
+      "count": 0,
+      "error": "all GDELT queries failed"
+    },
+    {
+      "source": "huggingface",
+      "ok": true,
+      "count": 24
+    },
+    {
+      "source": "arxiv",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "feeds:2e1d2af36023",
+      "source": "feeds",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "snippet": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "publisher": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:a6bf70dcb215",
+      "source": "feeds",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "snippet": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands…",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:370867f0ec60",
+      "source": "feeds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "snippet": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and…",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "score": 69,
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:051a73eec8c9",
+      "source": "feeds",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "title": "Meet the new tech laws of 2027",
+      "snippet": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model…",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "publisher": "The Verge",
+      "lang": "en"
+    },
+    {
+      "id": "feeds:ab2c18cb3db2",
+      "source": "feeds",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "snippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "publisher": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:f4fed2de906d",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p15",
+      "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "snippet": "The Guardian : China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing",
+      "publishedAt": "2027-01-01T23:50:02.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:f26f3e864e96",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p14",
+      "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "snippet": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in the fourth quarter …",
+      "publishedAt": "2027-01-01T22:10:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:68e16569f7d0",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p13",
+      "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+      "snippet": "Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our training pipeline…",
+      "publishedAt": "2027-01-01T20:45:45.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:27b127de4ce2",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p12",
+      "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "snippet": "The Verge : A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York — As of today, AI and social media users in many states are living under new rules meant to limit online mental health…",
+      "publishedAt": "2027-01-01T19:15:36.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:f0eb84d73c5d",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p11",
+      "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+      "snippet": "Cheyenne MacDonald / Engadget : AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 — The AI notetaking company said it is notifying affected customers by email. — Keep up with Engadget:",
+      "publishedAt": "2027-01-01T18:01:42.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:da9a2d8bcb03",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p10",
+      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+      "snippet": "Claude Support : Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases — We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to…",
+      "publishedAt": "2027-01-01T17:35:01.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:586c4ed9feec",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p9",
+      "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+      "snippet": "Financial Times : Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity” — Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+      "publishedAt": "2027-01-01T16:45:31.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "techmeme:b9ea6b6b18b5",
+      "source": "techmeme",
+      "url": "https://www.techmeme.com/270101/p8",
+      "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+      "snippet": "Daniel Arkin / NBC News : Virginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard — Virginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or…",
+      "publishedAt": "2027-01-01T16:15:46.000Z",
+      "publisher": "Techmeme",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:845a16820c09",
+      "source": "hackernews",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "snippet": "972 points and 2 comments on Hacker News (https://news.ycombinator.com/item?id=51143884).",
+      "publishedAt": "2027-01-01T07:21:10.000Z",
+      "score": 972,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0e36a018a7a9",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "snippet": "574 points and 503 comments on Hacker News (https://news.ycombinator.com/item?id=51147014).",
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "score": 574,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:6eb3248358fc",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "snippet": "564 points and 1101 comments on Hacker News (https://news.ycombinator.com/item?id=51146328).",
+      "publishedAt": "2027-01-01T13:04:49.000Z",
+      "score": 564,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:76827ba18788",
+      "source": "hackernews",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "snippet": "457 points and 402 comments on Hacker News (https://news.ycombinator.com/item?id=51147543).",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "score": 457,
+      "publisher": "thereader.mitpress.mit.edu",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:4d7a162c8dec",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "snippet": "426 points and 290 comments on Hacker News (https://news.ycombinator.com/item?id=51145835).",
+      "publishedAt": "2027-01-01T12:02:37.000Z",
+      "score": 426,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:4db3c5b99318",
+      "source": "hackernews",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "title": "The frustrations of Show HN in the AI age",
+      "snippet": "399 points and 237 comments on Hacker News (https://news.ycombinator.com/item?id=51147905).",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "score": 399,
+      "publisher": "timjansen.id",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:7128eb069081",
+      "source": "hackernews",
+      "url": "https://ooopsie.dev/",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "snippet": "246 points and 104 comments on Hacker News (https://news.ycombinator.com/item?id=51146566).",
+      "publishedAt": "2027-01-01T13:29:19.000Z",
+      "score": 246,
+      "publisher": "ooopsie.dev",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0869366599d4",
+      "source": "hackernews",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "snippet": "240 points and 46 comments on Hacker News (https://news.ycombinator.com/item?id=51152038).",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "score": 240,
+      "publisher": "arxiv.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:b6778c55dd7a",
+      "source": "hackernews",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "title": "AI isn't out of control. Its CEOs are",
+      "snippet": "195 points and 49 comments on Hacker News (https://news.ycombinator.com/item?id=51141318).",
+      "publishedAt": "2027-01-01T01:20:18.000Z",
+      "score": 195,
+      "publisher": "broligarchy.substack.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:9cec3e486167",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "title": "Tell HN: Today I have some hope about programming",
+      "snippet": "159 points and 78 comments on Hacker News (https://news.ycombinator.com/item?id=51142125).",
+      "publishedAt": "2027-01-01T02:45:08.000Z",
+      "score": 159,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:9f820c21494a",
+      "source": "hackernews",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "title": "Crusader Kings III and AI Use",
+      "snippet": "114 points and 154 comments on Hacker News (https://news.ycombinator.com/item?id=51148392).",
+      "publishedAt": "2027-01-01T16:24:32.000Z",
+      "score": 114,
+      "publisher": "forum.paradoxplaza.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:c2c6c554baa6",
+      "source": "hackernews",
+      "url": "https://opengamemaster.com/",
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "snippet": "77 points and 62 comments on Hacker News (https://news.ycombinator.com/item?id=51141341).",
+      "publishedAt": "2027-01-01T01:22:38.000Z",
+      "score": 77,
+      "publisher": "opengamemaster.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:0287d6921bde",
+      "source": "hackernews",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "snippet": "54 points and 5 comments on Hacker News (https://news.ycombinator.com/item?id=51143447).",
+      "publishedAt": "2027-01-01T06:00:27.000Z",
+      "score": 54,
+      "publisher": "henrygetz.github.io",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:7ebc79783228",
+      "source": "hackernews",
+      "url": "https://manycopies.org/",
+      "title": "Many Copies: Distributed Anna's Archive",
+      "snippet": "43 points and 3 comments on Hacker News (https://news.ycombinator.com/item?id=51143183).",
+      "publishedAt": "2027-01-01T05:16:56.000Z",
+      "score": 43,
+      "publisher": "manycopies.org",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:a6201793f587",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "snippet": "41 points and 7 comments on Hacker News (https://news.ycombinator.com/item?id=51153304).",
+      "publishedAt": "2027-01-01T22:47:43.000Z",
+      "score": 41,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:48ada5bac604",
+      "source": "hackernews",
+      "url": "https://xusheng.dev/posts/atsc3-hackrf/",
+      "title": "Dumping ATSC 3.0 keys and watching encrypted NextGen TV with a HackRF (almost)",
+      "snippet": "28 points and 2 comments on Hacker News (https://news.ycombinator.com/item?id=51142754).",
+      "publishedAt": "2027-01-01T04:07:34.000Z",
+      "score": 28,
+      "publisher": "xusheng.dev",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:af687730c6b4",
+      "source": "hackernews",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+      "snippet": "27 points and 2 comments on Hacker News (https://news.ycombinator.com/item?id=51148773).",
+      "publishedAt": "2027-01-01T16:56:17.000Z",
+      "score": 27,
+      "publisher": "github.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:273a3deb0a70",
+      "source": "hackernews",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "snippet": "26 points and 7 comments on Hacker News (https://news.ycombinator.com/item?id=51153982).",
+      "publishedAt": "2027-01-01T23:49:39.000Z",
+      "score": 26,
+      "publisher": "reuters.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:2705a425c8b3",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51148198",
+      "title": "Ask HN: Would you buy your own slop?",
+      "snippet": "25 points and 16 comments on Hacker News (https://news.ycombinator.com/item?id=51148198).",
+      "publishedAt": "2027-01-01T16:09:09.000Z",
+      "score": 25,
+      "publisher": "news.ycombinator.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:bb67d3bd0528",
+      "source": "hackernews",
+      "url": "https://porkbun.com/tld/web",
+      "title": "Porkbun's AI-generated blog post shilling for .web",
+      "snippet": "23 points and 8 comments on Hacker News (https://news.ycombinator.com/item?id=51153249).",
+      "publishedAt": "2027-01-01T22:43:18.000Z",
+      "score": 23,
+      "publisher": "porkbun.com",
+      "lang": "en"
+    },
+    {
+      "id": "hackernews:41ffe5e5f918",
+      "source": "hackernews",
+      "url": "https://whimsy.fm/archive",
+      "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+      "snippet": "22 points and 21 comments on Hacker News (https://news.ycombinator.com/item?id=51147606).",
+      "publishedAt": "2027-01-01T15:11:35.000Z",
+      "score": 22,
+      "publisher": "whimsy.fm",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:b9374b63065b",
+      "source": "huggingface",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "title": "Trending open model: openbmb/MiniCPM-o-5_5",
+      "snippet": "Task: any-to-any. 1132 likes, 6204 downloads.",
+      "publishedAt": "2026-12-28T07:14:29.000Z",
+      "score": 933,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:b0752e714401",
+      "source": "huggingface",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "title": "Trending open model: sand-ai/MAGI-2",
+      "snippet": "Task: text-to-video. 778 likes, 3198 downloads.",
+      "publishedAt": "2026-12-20T10:55:29.000Z",
+      "score": 600,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:d40e14f8f813",
+      "source": "huggingface",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "title": "Trending open model: FermionResearch/Neutrino-2",
+      "snippet": "Task: text-generation. 1350 likes, 22745 downloads.",
+      "publishedAt": "2026-12-23T13:48:21.000Z",
+      "score": 444,
+      "publisher": "Hugging Face",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:921f0cac7155",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "snippet": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 48,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:30d12586463b",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "snippet": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 41,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:b86b60ec6e6c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "snippet": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 40,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:4c6591e5b3ff",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "snippet": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 28,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:81db4dac9ac5",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "snippet": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 25,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:76a68b9b68c7",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "snippet": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 13,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:dabfdb52c6a1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "snippet": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 9,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:8e10bf06bb03",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "snippet": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 9,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:ec681c923e85",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "snippet": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 6,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:fbf66a0130fe",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "snippet": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 5,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:020fd17f3740",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "snippet": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 4,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1f146d51a5e7",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "snippet": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 3,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:54e604c3fdc1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "snippet": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 3,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:5903fe9facae",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.51060",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "snippet": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 2,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:1bda9b5369a8",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "snippet": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 2,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:604d4526c220",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "snippet": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 2,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:e6ff78b8aa97",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.49288",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "snippet": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 1,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:7d746fd655b8",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.41929",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "snippet": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 1,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:e452ceb87c5c",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "snippet": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 1,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:b1c9265015c3",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.49350",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "snippet": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 1,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    },
+    {
+      "id": "huggingface:3babb4edab2d",
+      "source": "huggingface",
+      "url": "https://huggingface.co/papers/2612.36489",
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "snippet": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical…",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0,
+      "publisher": "Hugging Face Daily Papers",
+      "lang": "en"
+    }
+  ]
+}

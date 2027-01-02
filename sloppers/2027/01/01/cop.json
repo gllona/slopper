@@ -1,0 +1,29 @@
+{
+  "verdict": "pass",
+  "rounds": [
+    {
+      "verdict": "revise",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "medium",
+          "evidence": "Phrase: \"One chatbot had quietly leaked chat and location data for two years\" — sources describe Anthropic as having 'unintentionally'/'mistakenly' sent the data to a vendor (Sift) and self-disclosing this in a public update; they do not describe a secret or covert 'leak'. 'Quietly leaked' implies concealment/a breach, changing the nature of the event from a disclosed, unintentional over-sharing mistake.",
+          "suggestion": "Replace 'quietly leaked' with wording matching the sources, e.g. 'had unintentionally sent chat and location data to an outside vendor for two years', and adjust the motto (e.g. 'New Laws, Old Leaks') to avoid the word 'leaks' implying a covert breach — e.g. 'New Laws, Old Oversharing' or 'New Laws, Old Slip-Ups'.",
+          "stage": "curate"
+        }
+      ]
+    },
+    {
+      "verdict": "pass",
+      "findings": [
+        {
+          "check": "defamation",
+          "severity": "low",
+          "evidence": "phrase: 'sent chat and location data to a vendor for two years'",
+          "suggestion": "Source states 'for more than two years' (June 2024 to December 2026); change to 'more than two years' for precision.",
+          "stage": "curate"
+        }
+      ]
+    }
+  ]
+}

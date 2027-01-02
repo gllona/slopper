@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "bestIteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"signpost\" (label) was moved 11 px, -24 px to stay inside the safe area",
+          "\"switch-label\" (label) was moved -3 px, 0 px to stay inside the safe area",
+          "\"bot-right\" extends outside the safe area in the final frame (x 842…1037, y 575…842)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 3,
+          "style": 4,
+          "polish": 2,
+          "novelty": 2,
+          "kindness": 5
+        },
+        "verdict": "The casting and concept are sound, but an accidental overlap obscures the sign's year, the OFF label floats away from its switch, and a robot clips the safe area — these polish and composition slips, plus heavy overlap with recent blueprint-style pieces, keep it below the bar.",
+        "revisionNotes": [
+          "Shift the watcher human right or move the signpost so the figure's legs stop crossing through the \"2027\" digits — right now it reads \"NEW LAWS  7\".",
+          "Re-attach the OFF label directly under/on the switch component (scene called for side: bottom on switch) instead of floating it beside the cloud; right now OFF reads as if it belongs to the cloud, not the switch, which muddies the punchline.",
+          "Scale bot-right down to ~0.45 or shift its anchor left; lint flags it extending past the safe area (x 842-1037), and its raised arm sits right at the canvas edge.",
+          "Redraw the switch as a simple wall lever (flat plate + tilted toggle) per the brief instead of the current power-button/remote look, so it reads as a switch at a glance.",
+          "Blueprint grid-on-blue is already the backdrop for several recent pieces (CASE BACKLOG, AI SAFETY, SAFETY) — vary the palette tint or add a distinct foreground color block so this one doesn't blend into the set.",
+          "Left-third is mostly empty space above the sign; consider raising the signpost or adding a faint blueprint annotation there to balance the heavy right side."
+        ]
+      },
+      "average": 3.29,
+      "passed": false
+    },
+    {
+      "iteration": 2,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "\"bot-right\" extends outside the safe area in the final frame (x 876…1036, y 580…799)"
+        ]
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 4,
+          "composition": 2,
+          "style": 3,
+          "polish": 2,
+          "novelty": 1,
+          "kindness": 5
+        },
+        "verdict": "The cast and joke mechanism are coherent, but an unreadable switch icon, a lopsided composition crammed into the right third, a safe-area breach, and a near-repeat of a very recent slopper's signpost/switch/robot setup add up to a clear fail.",
+        "revisionNotes": [
+          "Redesign the switch raw-shape so it reads unmistakably as a wall toggle/lever, not a card with a diagonal pencil mark; the current icon doesn't parse as a switch even with the OFF tag beneath it.",
+          "Show the file props actually mid-transfer into the cloud, attached near the robots' raised hands — right now the papers sit baked inside the cloud's outline, so the 'oversharing in progress' action isn't legible.",
+          "Rebalance composition across the full square: the left two-thirds (signpost, annotation) is nearly empty while switch+cloud+robots are crammed into one right-side panel. Move signpost to scale 1.3 and shift the whole right cluster left so it isn't walled off.",
+          "Pull bot-right in from x:0.885 to about x:0.83 and/or drop its scale to 0.4 so its raised arm stays inside the safe area (lint flags it extending to x1036, y580-799).",
+          "This same trio — a year signpost, an OFF switch, and a small robot ignoring it — appeared in the immediately preceding slopper; swap one anchor prop (e.g. a padlock or dial instead of the switch) and consider a non-blueprint palette, since blueprint has run three times in the recent set already.",
+          "Give the watcher the arms-crossed pose called for in the brief; as rendered the arms hang at the sides, losing the 'disapproving witness' beat."
+        ]
+      },
+      "average": 2.86,
+      "passed": false
+    },
+    {
+      "iteration": 3,
+      "lint": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      },
+      "review": {
+        "scores": {
+          "clarity": 3,
+          "coherence": 3,
+          "composition": 2,
+          "style": 4,
+          "polish": 4,
+          "novelty": 1,
+          "kindness": 4
+        },
+        "verdict": "Fails: the OFF 'switch' reads as a padlock (secured, not ignored), the layout leaves the top-left empty, and the overall composition is a near-repeat of a very recent slopper (2027 tag, cloud, OFF label, robot, human, sign).",
+        "revisionNotes": [
+          "The wall switch renders as a padlock icon, not the lever switch the brief calls for; a locked padlock reads as 'secured', which undercuts the 'OFF but ignored' joke. Rebuild it as a raised switch plate with a visible lever toggled down, OFF tag beside it.",
+          "Composition is bottom-heavy: the top-left and mid-left are nearly empty except a tiny ruler-tick annotation. Move the signpost up to roughly x0.2/y0.55 and rebalance the cluster vertically so the square isn't half-blank.",
+          "This layout (2027 tag + cloud + OFF label + robot + human + sign) is almost a direct reskin of the top-left slopper in recent.png. Recompose the left/right arrangement and swap the cloud-and-files gag for a different visual so it doesn't read as a repeat.",
+          "The paper-file props anchored to the bots render as small flaps tucked under the cloud rather than visibly moving from robot hands to cloud. Scale file props to ~0.8 and offset them closer to the bots' raised arms so the 'feeding the cloud' action is legible.",
+          "The isolated ruler-mark annotation top-left is too small to anchor that empty corner; scale it up or replace it with a prop that reinforces the joke (e.g., a second small file or a calendar page)."
+        ]
+      },
+      "average": 3,
+      "passed": false
+    }
+  ]
+}

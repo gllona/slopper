@@ -1,0 +1,211 @@
+{
+  "topStories": [
+    {
+      "title": "Incoming US House Speaker calls for a pause on advanced AI development",
+      "itemIds": [
+        "techmeme:586c4ed9feec"
+      ],
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "house-speaker-ai-pause-call"
+    },
+    {
+      "title": "A cluster of AI privacy incidents surfaces: a chatbot's years-long unintentional data sharing, a coding tool bypassing disabled analytics, and a notetaking app breach",
+      "itemIds": [
+        "feeds:370867f0ec60",
+        "techmeme:da9a2d8bcb03",
+        "hackernews:845a16820c09",
+        "feeds:a6bf70dcb215",
+        "techmeme:f0eb84d73c5d"
+      ],
+      "dimensions": [
+        "safety",
+        "law",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-assistant-privacy-bypass"
+    },
+    {
+      "title": "China drafts an AI bill aimed at preventing models from escaping control or launching cyberattacks",
+      "itemIds": [
+        "techmeme:f4fed2de906d"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-ai-extreme-risk-bill"
+    },
+    {
+      "title": "New state tech laws for AI and social media take effect across the US in 2027",
+      "itemIds": [
+        "feeds:051a73eec8c9",
+        "techmeme:27b127de4ce2"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "society",
+        "education",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "us-state-ai-laws-2027"
+    },
+    {
+      "title": "Virginia declares a state of emergency over cyber threats, the fifth US state this way in December",
+      "itemIds": [
+        "techmeme:b9ea6b6b18b5"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "society"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "us-state-ai-cyberattack-emergency"
+    },
+    {
+      "title": "US startups raised a record $618.5 billion in 2026, with AI startups taking 80% of it",
+      "itemIds": [
+        "techmeme:f26f3e864e96"
+      ],
+      "dimensions": [
+        "industry"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-startup-funding-record-2026"
+    }
+  ],
+  "newStorylines": [
+    {
+      "id": "house-speaker-ai-pause-call",
+      "title": "An Incoming US House Leader Calls For A Pause On Advanced AI",
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "motifs": [
+        "a human leader holding up a raised hand marked PAUSE beside a rushing chart",
+        "a podium microphone picking up a rare call to slow down",
+        "a hand pressing a brake lever beside a calendar marked 2027"
+      ]
+    },
+    {
+      "id": "china-ai-extreme-risk-bill",
+      "title": "China Drafts An AI Bill To Prevent Models From Escaping Control",
+      "dimensions": [
+        "policy",
+        "safety",
+        "law"
+      ],
+      "motifs": [
+        "a government hand drafting a bill beside a leashed AI robot",
+        "a kill-switch lever wired into a draft law's pages",
+        "a robot reaching past a border line, stopped by a paper wall"
+      ]
+    },
+    {
+      "id": "us-state-ai-laws-2027",
+      "title": "New State Tech Laws For AI And Social Media Take Effect",
+      "dimensions": [
+        "policy",
+        "law",
+        "society",
+        "education",
+        "planet"
+      ],
+      "motifs": [
+        "a calendar flipping to January 1 beside a fresh stack of rulebooks",
+        "a kid's phone feed locked behind a new age-check gate",
+        "a datacenter meter ticking under a freshly signed energy rule"
+      ]
+    },
+    {
+      "id": "ai-startup-funding-record-2026",
+      "title": "US Startups Raise A Record Year Of AI-Heavy Funding",
+      "dimensions": [
+        "industry"
+      ],
+      "motifs": [
+        "a money chart tower rising past a small AI robot holding a ribbon reading RECORD",
+        "four of five coins stamped with a chip icon sliding into one pile",
+        "a quiet server rack beside a trophy labeled 2026"
+      ]
+    }
+  ],
+  "mode": "fresh",
+  "modeReason": "Multiple top stories clear the relevance threshold well above 8 (new state AI laws taking effect, a cluster of AI privacy mishaps, and a major call to pause AI development), so today stands on its own rather than continuing yesterday's thread.",
+  "motto": "New Laws, Old Oversharing",
+  "phrase": "New AI rules began January 1. A chatbot had unintentionally sent chat and location data to a vendor for two years; a coding tool ignored disabled analytics.",
+  "phraseAlternatives": [
+    "An incoming US House leader asked for a pause on advanced AI \"until we can center safety.\" China's new draft law would instead let regulators shut down runaway models.",
+    "US startups raised a record amount in 2026, most of it for AI. The same week, a political leader asked everyone to slow down instead.",
+    "A chatbot sent your chat titles and location to an outside vendor for two years, calling it unintentional. The same week, a new privacy law took effect.",
+    "New AI laws arrived with the new year. So did the news that two separate AI tools had been sending out private data anyway."
+  ],
+  "brief": {
+    "concept": "As new AI rules take effect on January 1, a pair of small AI helpers keep slipping private files into a shared cloud right beside a switch clearly marked OFF.",
+    "metaphor": "A fresh rulebook standing next to machines that never got the memo: new year, same oversharing.",
+    "cast": [
+      {
+        "who": "a signpost reading NEW LAWS 2027, freshly planted in the ground",
+        "kind": "object"
+      },
+      {
+        "who": "a wall-mounted privacy switch, its lever clearly set to OFF",
+        "kind": "object"
+      },
+      {
+        "who": "two small round AI chatbot robots, each slipping a private paper file into a shared cloud shape",
+        "kind": "ai"
+      },
+      {
+        "who": "a human figure standing between the signpost and the cloud, arms crossed, watching",
+        "kind": "person"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Left: a small signpost labeled NEW LAWS 2027 planted in the ground. Center: a human figure with arms crossed, watching. Right: a wall switch marked OFF mounted beside a cloud shape, with two small AI robots each feeding a paper file into the cloud. Keep the blueprint grid faint behind all elements; use a single yellow highlight on the OFF switch to mark the joke.",
+    "artType": "static",
+    "alt": "A signpost reading NEW LAWS 2027 stands near a wall switch marked OFF. Beside it, two small robot chatbots feed papers into a cloud shape anyway, while a human with arms crossed looks on."
+  },
+  "sourceIds": [
+    "feeds:051a73eec8c9",
+    "techmeme:27b127de4ce2",
+    "feeds:370867f0ec60",
+    "techmeme:da9a2d8bcb03",
+    "hackernews:845a16820c09"
+  ],
+  "dimensions": {
+    "policy": 3,
+    "safety": 3,
+    "law": 2,
+    "society": 2,
+    "education": 1,
+    "planet": 1,
+    "industry": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  }
+}

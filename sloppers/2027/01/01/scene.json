@@ -1,0 +1,131 @@
+{
+  "harness": "0.2.0",
+  "style": "blueprint",
+  "background": {},
+  "elements": [
+    {
+      "id": "signpost",
+      "component": "label",
+      "at": "left-third",
+      "scale": 1,
+      "props": {
+        "text": "NEW LAWS 2027",
+        "size": "lg",
+        "kind": "sign",
+        "color": "text"
+      }
+    },
+    {
+      "id": "watcher",
+      "component": "human",
+      "at": "center-third",
+      "scale": 1,
+      "props": {
+        "pose": "stand",
+        "mood": "worried",
+        "holds": "none"
+      }
+    },
+    {
+      "id": "cloud",
+      "component": "cloud",
+      "at": {
+        "x": 0.76,
+        "y": 0.42
+      },
+      "scale": 1,
+      "props": {
+        "size": "md",
+        "mood": "none"
+      }
+    },
+    {
+      "id": "bot-left",
+      "component": "robot",
+      "at": {
+        "x": 0.7,
+        "y": 0.78
+      },
+      "scale": 0.55,
+      "props": {
+        "mood": "happy",
+        "arms": "up",
+        "antenna": true
+      }
+    },
+    {
+      "id": "bot-right",
+      "component": "robot",
+      "at": {
+        "x": 0.87,
+        "y": 0.78
+      },
+      "scale": 0.55,
+      "props": {
+        "mood": "happy",
+        "arms": "up",
+        "antenna": true
+      }
+    },
+    {
+      "id": "file-left",
+      "component": "raw",
+      "attachTo": "bot-left",
+      "side": "top",
+      "offset": [
+        18,
+        -8
+      ],
+      "scale": 0.75,
+      "props": {
+        "width": 70,
+        "height": 90
+      },
+      "svg": "<rect x=\"5\" y=\"5\" width=\"60\" height=\"80\" rx=\"4\" class=\"r-body\"/><path d=\"M45 5 L65 25 L45 25 Z\" class=\"r-paper\"/><line x1=\"15\" y1=\"42\" x2=\"55\" y2=\"42\" class=\"r-line\"/><line x1=\"15\" y1=\"58\" x2=\"55\" y2=\"58\" class=\"r-line\"/><line x1=\"15\" y1=\"74\" x2=\"45\" y2=\"74\" class=\"r-line\"/>"
+    },
+    {
+      "id": "file-right",
+      "component": "raw",
+      "attachTo": "bot-right",
+      "side": "top",
+      "offset": [
+        -18,
+        -8
+      ],
+      "scale": 0.75,
+      "props": {
+        "width": 70,
+        "height": 90
+      },
+      "svg": "<rect x=\"5\" y=\"5\" width=\"60\" height=\"80\" rx=\"4\" class=\"r-body\"/><path d=\"M45 5 L65 25 L45 25 Z\" class=\"r-paper\"/><line x1=\"15\" y1=\"42\" x2=\"55\" y2=\"42\" class=\"r-line\"/><line x1=\"15\" y1=\"58\" x2=\"55\" y2=\"58\" class=\"r-line\"/><line x1=\"15\" y1=\"74\" x2=\"45\" y2=\"74\" class=\"r-line\"/>"
+    },
+    {
+      "id": "switch",
+      "component": "raw",
+      "at": {
+        "x": 0.885,
+        "y": 0.22
+      },
+      "scale": 1,
+      "props": {
+        "width": 120,
+        "height": 160
+      },
+      "svg": "<rect x=\"10\" y=\"10\" width=\"100\" height=\"140\" rx=\"10\" class=\"r-paper\"/><circle cx=\"60\" cy=\"55\" r=\"10\" class=\"r-ink\"/><rect x=\"40\" y=\"70\" width=\"40\" height=\"70\" rx=\"8\" class=\"r-accent\"/>"
+    },
+    {
+      "id": "switch-label",
+      "component": "label",
+      "attachTo": "switch",
+      "side": "bottom",
+      "scale": 1,
+      "props": {
+        "text": "OFF",
+        "size": "md",
+        "kind": "tag",
+        "color": "accent"
+      }
+    }
+  ],
+  "alt": "A signpost reading NEW LAWS 2027 stands on the left while a worried human watches in the middle. On the right, a switch labeled OFF sits beside a cloud, and two small happy robots each lift a paper file up toward it anyway."
+}

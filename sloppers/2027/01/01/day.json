@@ -1,0 +1,218 @@
+{
+  "date": "2027-01-01",
+  "number": 94,
+  "mode": "fresh",
+  "motto": "New Laws, Old Oversharing",
+  "phrase": "New AI rules began January 1. A chatbot had unintentionally sent chat and location data to a vendor for two years; a coding tool ignored disabled analytics.",
+  "phraseAlternatives": [
+    "An incoming US House leader asked for a pause on advanced AI \"until we can center safety.\" China's new draft law would instead let regulators shut down runaway models.",
+    "US startups raised a record amount in 2026, most of it for AI. The same week, a political leader asked everyone to slow down instead.",
+    "A chatbot sent your chat titles and location to an outside vendor for two years, calling it unintentional. The same week, a new privacy law took effect.",
+    "New AI laws arrived with the new year. So did the news that two separate AI tools had been sending out private data anyway."
+  ],
+  "alt": "A signpost reading NEW LAWS 2027 stands on the left while a worried human watches in the middle. On the right, a switch labeled OFF sits beside a cloud, and two small happy robots each lift a paper file up toward it anyway.",
+  "artType": "static",
+  "style": "blueprint",
+  "dimensions": {
+    "policy": 3,
+    "safety": 3,
+    "law": 2,
+    "society": 2,
+    "education": 1,
+    "planet": 1,
+    "industry": 2
+  },
+  "mood": {
+    "hype_doom": -1,
+    "calm_frantic": 1
+  },
+  "storylines": [
+    "house-speaker-ai-pause-call",
+    "ai-assistant-privacy-bypass",
+    "china-ai-extreme-risk-bill",
+    "us-state-ai-laws-2027",
+    "us-state-ai-cyberattack-emergency",
+    "ai-startup-funding-record-2026"
+  ],
+  "topStories": [
+    {
+      "title": "Incoming US House Speaker calls for a pause on advanced AI development",
+      "itemIds": [
+        "techmeme:586c4ed9feec"
+      ],
+      "dimensions": [
+        "policy",
+        "safety"
+      ],
+      "novelty": 3,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "house-speaker-ai-pause-call"
+    },
+    {
+      "title": "A cluster of AI privacy incidents surfaces: a chatbot's years-long unintentional data sharing, a coding tool bypassing disabled analytics, and a notetaking app breach",
+      "itemIds": [
+        "feeds:370867f0ec60",
+        "techmeme:da9a2d8bcb03",
+        "hackernews:845a16820c09",
+        "feeds:a6bf70dcb215",
+        "techmeme:f0eb84d73c5d"
+      ],
+      "dimensions": [
+        "safety",
+        "law",
+        "society"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "ai-assistant-privacy-bypass"
+    },
+    {
+      "title": "China drafts an AI bill aimed at preventing models from escaping control or launching cyberattacks",
+      "itemIds": [
+        "techmeme:f4fed2de906d"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "law"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "china-ai-extreme-risk-bill"
+    },
+    {
+      "title": "New state tech laws for AI and social media take effect across the US in 2027",
+      "itemIds": [
+        "feeds:051a73eec8c9",
+        "techmeme:27b127de4ce2"
+      ],
+      "dimensions": [
+        "policy",
+        "law",
+        "society",
+        "education",
+        "planet"
+      ],
+      "novelty": 2,
+      "magnitude": 2,
+      "breadth": 3,
+      "storyline": "us-state-ai-laws-2027"
+    },
+    {
+      "title": "Virginia declares a state of emergency over cyber threats, the fifth US state this way in December",
+      "itemIds": [
+        "techmeme:b9ea6b6b18b5"
+      ],
+      "dimensions": [
+        "policy",
+        "safety",
+        "society"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "us-state-ai-cyberattack-emergency"
+    },
+    {
+      "title": "US startups raised a record $618.5 billion in 2026, with AI startups taking 80% of it",
+      "itemIds": [
+        "techmeme:f26f3e864e96"
+      ],
+      "dimensions": [
+        "industry"
+      ],
+      "novelty": 1,
+      "magnitude": 2,
+      "breadth": 2,
+      "storyline": "ai-startup-funding-record-2026"
+    }
+  ],
+  "brief": {
+    "concept": "As new AI rules take effect on January 1, a pair of small AI helpers keep slipping private files into a shared cloud right beside a switch clearly marked OFF.",
+    "metaphor": "A fresh rulebook standing next to machines that never got the memo: new year, same oversharing.",
+    "cast": [
+      {
+        "who": "a signpost reading NEW LAWS 2027, freshly planted in the ground",
+        "kind": "object"
+      },
+      {
+        "who": "a wall-mounted privacy switch, its lever clearly set to OFF",
+        "kind": "object"
+      },
+      {
+        "who": "two small round AI chatbot robots, each slipping a private paper file into a shared cloud shape",
+        "kind": "ai"
+      },
+      {
+        "who": "a human figure standing between the signpost and the cloud, arms crossed, watching",
+        "kind": "person"
+      }
+    ],
+    "style": "blueprint",
+    "composition": "Left: a small signpost labeled NEW LAWS 2027 planted in the ground. Center: a human figure with arms crossed, watching. Right: a wall switch marked OFF mounted beside a cloud shape, with two small AI robots each feeding a paper file into the cloud. Keep the blueprint grid faint behind all elements; use a single yellow highlight on the OFF switch to mark the joke.",
+    "artType": "static",
+    "alt": "A signpost reading NEW LAWS 2027 stands near a wall switch marked OFF. Beside it, two small robot chatbots feed papers into a cloud shape anyway, while a human with arms crossed looks on."
+  },
+  "sources": [
+    {
+      "id": "feeds:051a73eec8c9",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "id": "techmeme:27b127de4ce2",
+      "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "url": "https://www.techmeme.com/270101/p12",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2027-01-01T19:15:36.000Z"
+    },
+    {
+      "id": "feeds:370867f0ec60",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "feeds",
+      "publisher": "The Verge",
+      "publishedAt": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "id": "techmeme:da9a2d8bcb03",
+      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+      "url": "https://www.techmeme.com/270101/p10",
+      "source": "techmeme",
+      "publisher": "Techmeme",
+      "publishedAt": "2027-01-01T17:35:01.000Z"
+    },
+    {
+      "id": "hackernews:845a16820c09",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "hackernews",
+      "publisher": "github.com",
+      "publishedAt": "2027-01-01T07:21:10.000Z"
+    }
+  ],
+  "critic": {
+    "passed": false,
+    "average": 3.29,
+    "iterations": 3
+  },
+  "cop": {
+    "verdict": "pass"
+  },
+  "versions": {
+    "harness": "0.2.0",
+    "prompts": "2.3.1.1",
+    "ontology": "1",
+    "rubricArt": "2",
+    "rubricCop": "2",
+    "styleCard": "1"
+  },
+  "generatedAt": "2027-01-02T11:46:48.788Z"
+}
